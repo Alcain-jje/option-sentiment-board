@@ -1,55 +1,50 @@
 {
  "ticker": "ITW",
  "name": "일리노이툴웍스",
- "price": 285.08,
- "dataAsOf": "2026-11-27",
- "score": 3,
- "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 6.2배 — 평소보다 뚜렷한 약세",
+ "price": 284.95,
+ "dataAsOf": "2026-12-01",
+ "score": 43,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 236.2,
+   "strike": 236.1,
    "callOi": 23,
-   "putOi": 272
+   "putOi": 45
   },
   {
-   "strike": 252.5,
-   "callOi": 170,
-   "putOi": 2142
-  },
-  {
-   "strike": 268.8,
-   "callOi": 219,
-   "putOi": 1376
-  },
-  {
-   "strike": 285.1,
-   "callOi": 1526,
-   "putOi": 1361
-  },
-  {
-   "strike": 301.4,
-   "callOi": 888,
-   "putOi": 100
-  },
-  {
-   "strike": 317.7,
-   "callOi": 1094,
+   "strike": 252.4,
+   "callOi": 30,
    "putOi": 0
   },
   {
-   "strike": 334.0,
-   "callOi": 42,
+   "strike": 268.7,
+   "callOi": 0,
+   "putOi": 0
+  },
+  {
+   "strike": 285.0,
+   "callOi": 0,
+   "putOi": 0
+  },
+  {
+   "strike": 301.2,
+   "callOi": 0,
+   "putOi": 0
+  },
+  {
+   "strike": 317.5,
+   "callOi": 0,
+   "putOi": 0
+  },
+  {
+   "strike": 333.8,
+   "callOi": 0,
    "putOi": 0
   }
  ],
- "maxPain": 280.0,
+ "maxPain": 200.0,
  "trend": [
-  {
-   "date": "2026-07-09",
-   "score": 90,
-   "price": 265.48
-  },
   {
    "date": "2026-07-16",
    "score": 90,
@@ -194,6 +189,11 @@
    "date": "2026-11-27",
    "score": 3,
    "price": 285.08
+  },
+  {
+   "date": "2026-12-01",
+   "score": 43,
+   "price": 284.95
   }
  ]
 }

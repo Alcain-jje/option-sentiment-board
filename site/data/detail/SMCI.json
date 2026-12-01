@@ -1,55 +1,50 @@
 {
  "ticker": "SMCI",
  "name": "슈퍼마이크로",
- "price": 23.76,
- "dataAsOf": "2026-11-28",
- "score": 93,
- "label": "매우 강세",
- "ratioText": "상승 베팅이 하락의 4.8배 — 평소보다 훨씬 강세",
+ "price": 23.78,
+ "dataAsOf": "2026-12-01",
+ "score": 13,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 0.5배 — 약세 우위",
  "buckets": [
   {
    "strike": 19.7,
-   "callOi": 4023,
-   "putOi": 44172
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 21.0,
-   "callOi": 25929,
-   "putOi": 11937
+   "strike": 21.1,
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 22.4,
-   "callOi": 8100,
-   "putOi": 18737
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 23.8,
-   "callOi": 17505,
-   "putOi": 6610
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 25.1,
-   "callOi": 9762,
-   "putOi": 2242
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 26.5,
-   "callOi": 15735,
-   "putOi": 14814
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 27.8,
-   "callOi": 5037,
-   "putOi": 17111
+   "strike": 27.9,
+   "callOi": 0,
+   "putOi": 0
   }
  ],
- "maxPain": 28.0,
+ "maxPain": 5.0,
  "trend": [
-  {
-   "date": "2026-10-16",
-   "score": 7,
-   "price": 31.63
-  },
   {
    "date": "2026-10-20",
    "score": 99,
@@ -194,6 +189,11 @@
    "date": "2026-11-28",
    "score": 93,
    "price": 23.76
+  },
+  {
+   "date": "2026-12-01",
+   "score": 13,
+   "price": 23.78
   }
  ]
 }

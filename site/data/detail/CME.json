@@ -1,55 +1,50 @@
 {
  "ticker": "CME",
  "name": "CME그룹",
- "price": 313.1,
- "dataAsOf": "2026-11-28",
- "score": 56,
- "label": "중립",
- "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+ "price": 317.17,
+ "dataAsOf": "2026-12-01",
+ "score": 73,
+ "label": "강세",
+ "ratioText": "상승 베팅이 하락의 1.6배 — 강세 우위",
  "buckets": [
   {
-   "strike": 259.4,
-   "callOi": 340,
-   "putOi": 299
+   "strike": 262.8,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 277.3,
-   "callOi": 561,
-   "putOi": 1784
+   "strike": 280.9,
+   "callOi": 5,
+   "putOi": 0
   },
   {
-   "strike": 295.2,
-   "callOi": 1989,
-   "putOi": 2200
+   "strike": 299.0,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 313.1,
-   "callOi": 1760,
-   "putOi": 1167
+   "strike": 317.2,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 331.0,
-   "callOi": 1656,
-   "putOi": 27
+   "strike": 335.3,
+   "callOi": 0,
+   "putOi": 7
   },
   {
-   "strike": 348.9,
-   "callOi": 1111,
-   "putOi": 10
+   "strike": 353.4,
+   "callOi": 0,
+   "putOi": 22
   },
   {
-   "strike": 366.8,
-   "callOi": 121,
-   "putOi": 21
+   "strike": 371.5,
+   "callOi": 45,
+   "putOi": 0
   }
  ],
- "maxPain": 300.0,
+ "maxPain": 195.0,
  "trend": [
-  {
-   "date": "2026-10-16",
-   "score": 85,
-   "price": 293.87
-  },
   {
    "date": "2026-10-20",
    "score": 24,
@@ -194,6 +189,11 @@
    "date": "2026-11-28",
    "score": 56,
    "price": 313.1
+  },
+  {
+   "date": "2026-12-01",
+   "score": 73,
+   "price": 317.17
   }
  ]
 }

@@ -1,55 +1,50 @@
 {
  "ticker": "CI",
  "name": "시그나",
- "price": 272.12,
- "dataAsOf": "2026-11-28",
- "score": 79,
+ "price": 271.29,
+ "dataAsOf": "2026-12-01",
+ "score": 71,
  "label": "강세",
- "ratioText": "상승 베팅이 하락의 1.5배 — 강세 우위",
+ "ratioText": "상승 베팅이 하락의 1.3배 — 강세 우위",
  "buckets": [
   {
-   "strike": 225.5,
-   "callOi": 167,
-   "putOi": 361
+   "strike": 224.8,
+   "callOi": 10,
+   "putOi": 0
   },
   {
-   "strike": 241.0,
+   "strike": 240.3,
    "callOi": 0,
-   "putOi": 849
+   "putOi": 0
   },
   {
-   "strike": 256.6,
-   "callOi": 5204,
-   "putOi": 4554
+   "strike": 255.8,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 272.1,
-   "callOi": 1660,
-   "putOi": 3054
+   "strike": 271.3,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 287.7,
-   "callOi": 4565,
-   "putOi": 802
+   "strike": 286.8,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 303.2,
-   "callOi": 4955,
-   "putOi": 247
+   "strike": 302.3,
+   "callOi": 0,
+   "putOi": 1
   },
   {
-   "strike": 318.8,
-   "callOi": 945,
-   "putOi": 181
+   "strike": 317.8,
+   "callOi": 0,
+   "putOi": 0
   }
  ],
- "maxPain": 180.0,
+ "maxPain": 210.0,
  "trend": [
-  {
-   "date": "2026-10-16",
-   "score": 96,
-   "price": 302.3
-  },
   {
    "date": "2026-10-20",
    "score": 38,
@@ -194,6 +189,11 @@
    "date": "2026-11-28",
    "score": 79,
    "price": 272.12
+  },
+  {
+   "date": "2026-12-01",
+   "score": 71,
+   "price": 271.29
   }
  ]
 }

@@ -1,55 +1,50 @@
 {
  "ticker": "PFE",
  "name": "화이자",
- "price": 28.52,
- "dataAsOf": "2026-11-28",
- "score": 14,
+ "price": 28.59,
+ "dataAsOf": "2026-12-01",
+ "score": 17,
  "label": "매우 약세",
  "ratioText": "하락 베팅이 상승의 0.9배 — 약세 우위",
  "buckets": [
   {
-   "strike": 23.6,
-   "callOi": 4187,
-   "putOi": 38273
+   "strike": 23.7,
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 25.3,
-   "callOi": 9011,
-   "putOi": 112287
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 26.9,
-   "callOi": 69690,
-   "putOi": 66827
+   "strike": 27.0,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 28.5,
-   "callOi": 79777,
-   "putOi": 58566
+   "strike": 28.6,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 30.1,
-   "callOi": 78102,
-   "putOi": 13952
+   "strike": 30.2,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 31.8,
-   "callOi": 75083,
-   "putOi": 93
+   "strike": 31.9,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 33.4,
-   "callOi": 5380,
+   "strike": 33.5,
+   "callOi": 0,
    "putOi": 0
   }
  ],
- "maxPain": 27.0,
+ "maxPain": 13.0,
  "trend": [
-  {
-   "date": "2026-10-16",
-   "score": 92,
-   "price": 29.58
-  },
   {
    "date": "2026-10-20",
    "score": 6,
@@ -194,6 +189,11 @@
    "date": "2026-11-28",
    "score": 14,
    "price": 28.52
+  },
+  {
+   "date": "2026-12-01",
+   "score": 17,
+   "price": 28.59
   }
  ]
 }

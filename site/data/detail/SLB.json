@@ -1,55 +1,50 @@
 {
  "ticker": "SLB",
  "name": "슐럼버거",
- "price": 49.62,
- "dataAsOf": "2026-11-28",
- "score": 35,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 0.6배 — 약세 우위",
+ "price": 49.42,
+ "dataAsOf": "2026-12-01",
+ "score": 0,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 1.5배 — 평소보다 뚜렷한 약세",
  "buckets": [
   {
-   "strike": 41.1,
-   "callOi": 4096,
-   "putOi": 12293
+   "strike": 40.9,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 43.9,
-   "callOi": 4626,
-   "putOi": 26137
+   "strike": 43.8,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 46.8,
-   "callOi": 6782,
-   "putOi": 14385
+   "strike": 46.6,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 49.6,
-   "callOi": 23272,
-   "putOi": 11054
+   "strike": 49.4,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 52.5,
-   "callOi": 8762,
-   "putOi": 4527
+   "strike": 52.2,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 55.3,
-   "callOi": 14951,
-   "putOi": 772
+   "strike": 55.1,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 58.1,
-   "callOi": 8249,
-   "putOi": 877
+   "strike": 57.9,
+   "callOi": 0,
+   "putOi": 0
   }
  ],
- "maxPain": 47.5,
+ "maxPain": 32.5,
  "trend": [
-  {
-   "date": "2026-10-16",
-   "score": 24,
-   "price": 49.5
-  },
   {
    "date": "2026-10-20",
    "score": 56,
@@ -194,6 +189,11 @@
    "date": "2026-11-28",
    "score": 35,
    "price": 49.62
+  },
+  {
+   "date": "2026-12-01",
+   "score": 0,
+   "price": 49.42
   }
  ]
 }

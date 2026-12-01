@@ -1,55 +1,50 @@
 {
  "ticker": "UNP",
  "name": "유니온퍼시픽",
- "price": 297.89,
- "dataAsOf": "2026-11-28",
- "score": 32,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 0.7배 — 약세 우위",
+ "price": 299.06,
+ "dataAsOf": "2026-12-01",
+ "score": 3,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 1.4배 — 평소보다 뚜렷한 약세",
  "buckets": [
   {
-   "strike": 246.8,
-   "callOi": 1143,
-   "putOi": 4592
-  },
-  {
-   "strike": 263.8,
-   "callOi": 1247,
-   "putOi": 2874
-  },
-  {
-   "strike": 280.9,
-   "callOi": 2038,
-   "putOi": 1780
-  },
-  {
-   "strike": 297.9,
-   "callOi": 5749,
-   "putOi": 1347
-  },
-  {
-   "strike": 314.9,
-   "callOi": 10404,
-   "putOi": 182
-  },
-  {
-   "strike": 331.9,
-   "callOi": 1193,
+   "strike": 247.8,
+   "callOi": 0,
    "putOi": 0
   },
   {
-   "strike": 349.0,
-   "callOi": 242,
+   "strike": 264.9,
+   "callOi": 0,
+   "putOi": 1
+  },
+  {
+   "strike": 282.0,
+   "callOi": 0,
+   "putOi": 0
+  },
+  {
+   "strike": 299.1,
+   "callOi": 0,
+   "putOi": 0
+  },
+  {
+   "strike": 316.1,
+   "callOi": 0,
+   "putOi": 0
+  },
+  {
+   "strike": 333.2,
+   "callOi": 0,
+   "putOi": 0
+  },
+  {
+   "strike": 350.3,
+   "callOi": 0,
    "putOi": 1
   }
  ],
- "maxPain": 275.0,
+ "maxPain": 195.0,
  "trend": [
-  {
-   "date": "2026-10-16",
-   "score": 45,
-   "price": 289.04
-  },
   {
    "date": "2026-10-20",
    "score": 3,
@@ -194,6 +189,11 @@
    "date": "2026-11-28",
    "score": 32,
    "price": 297.89
+  },
+  {
+   "date": "2026-12-01",
+   "score": 3,
+   "price": 299.06
   }
  ]
 }

@@ -1,55 +1,50 @@
 {
  "ticker": "DASH",
  "name": "도어대시",
- "price": 167.9,
- "dataAsOf": "2026-11-28",
- "score": 38,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 1.0배 — 약세 우위",
+ "price": 168.12,
+ "dataAsOf": "2026-12-01",
+ "score": 70,
+ "label": "강세",
+ "ratioText": "상승 베팅이 하락의 1.5배 — 강세 우위",
  "buckets": [
   {
-   "strike": 139.1,
-   "callOi": 1027,
-   "putOi": 2659
+   "strike": 139.3,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 148.7,
-   "callOi": 42,
-   "putOi": 3532
+   "strike": 148.9,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 158.3,
-   "callOi": 450,
-   "putOi": 2331
+   "strike": 158.5,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 167.9,
-   "callOi": 2545,
-   "putOi": 757
+   "strike": 168.1,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 177.5,
-   "callOi": 1844,
-   "putOi": 2697
+   "strike": 177.7,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 187.1,
-   "callOi": 2441,
-   "putOi": 1480
+   "strike": 187.3,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 196.7,
-   "callOi": 169,
-   "putOi": 1920
+   "strike": 196.9,
+   "callOi": 0,
+   "putOi": 0
   }
  ],
- "maxPain": 175.0,
+ "maxPain": 85.0,
  "trend": [
-  {
-   "date": "2026-10-16",
-   "score": 68,
-   "price": 189.15
-  },
   {
    "date": "2026-10-20",
    "score": 53,
@@ -194,6 +189,11 @@
    "date": "2026-11-28",
    "score": 38,
    "price": 167.9
+  },
+  {
+   "date": "2026-12-01",
+   "score": 70,
+   "price": 168.12
   }
  ]
 }

@@ -1,55 +1,50 @@
 {
  "ticker": "LULU",
  "name": "룰루레몬",
- "price": 108.01,
- "dataAsOf": "2026-11-28",
- "score": 49,
+ "price": 101.06,
+ "dataAsOf": "2026-12-01",
+ "score": 43,
  "label": "중립",
  "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
+   "strike": 83.7,
+   "callOi": 1,
+   "putOi": 0
+  },
+  {
    "strike": 89.5,
-   "callOi": 379,
-   "putOi": 5720
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 95.7,
-   "callOi": 44,
-   "putOi": 7974
+   "strike": 95.3,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 101.8,
-   "callOi": 3061,
-   "putOi": 6165
+   "strike": 101.1,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 108.0,
-   "callOi": 6994,
-   "putOi": 8342
+   "strike": 106.8,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 114.2,
-   "callOi": 1677,
-   "putOi": 2289
+   "strike": 112.6,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 120.4,
-   "callOi": 7860,
-   "putOi": 2504
-  },
-  {
-   "strike": 126.5,
-   "callOi": 266,
-   "putOi": 1098
+   "strike": 118.4,
+   "callOi": 0,
+   "putOi": 0
   }
  ],
- "maxPain": 110.0,
+ "maxPain": 330.0,
  "trend": [
-  {
-   "date": "2026-10-16",
-   "score": 14,
-   "price": 97.1
-  },
   {
    "date": "2026-10-20",
    "score": 1,
@@ -194,6 +189,11 @@
    "date": "2026-11-28",
    "score": 49,
    "price": 108.01
+  },
+  {
+   "date": "2026-12-01",
+   "score": 43,
+   "price": 101.06
   }
  ]
 }

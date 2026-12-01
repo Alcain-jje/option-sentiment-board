@@ -1,55 +1,50 @@
 {
  "ticker": "PYPL",
  "name": "페이팔",
- "price": 59.14,
- "dataAsOf": "2026-11-28",
- "score": 92,
- "label": "매우 강세",
- "ratioText": "상승 베팅이 하락의 7.0배 — 평소보다 훨씬 강세",
+ "price": 59.16,
+ "dataAsOf": "2026-12-01",
+ "score": 2,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 1.1배 — 평소보다 뚜렷한 약세",
  "buckets": [
   {
    "strike": 49.0,
-   "callOi": 19450,
-   "putOi": 31114
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 52.4,
-   "callOi": 7087,
-   "putOi": 13107
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 55.8,
-   "callOi": 22018,
-   "putOi": 9855
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 59.1,
-   "callOi": 28658,
-   "putOi": 17828
+   "strike": 59.2,
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 62.5,
-   "callOi": 2400,
-   "putOi": 10
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 65.9,
-   "callOi": 7918,
-   "putOi": 11115
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 69.3,
-   "callOi": 356,
-   "putOi": 167
+   "callOi": 0,
+   "putOi": 0
   }
  ],
- "maxPain": 52.5,
+ "maxPain": 32.5,
  "trend": [
-  {
-   "date": "2026-10-16",
-   "score": 97,
-   "price": 56.7
-  },
   {
    "date": "2026-10-20",
    "score": 69,
@@ -194,6 +189,11 @@
    "date": "2026-11-28",
    "score": 92,
    "price": 59.14
+  },
+  {
+   "date": "2026-12-01",
+   "score": 2,
+   "price": 59.16
   }
  ]
 }

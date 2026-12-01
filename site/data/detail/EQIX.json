@@ -1,55 +1,50 @@
 {
  "ticker": "EQIX",
  "name": "에퀴닉스",
- "price": 984.87,
- "dataAsOf": "2026-11-28",
+ "price": 983.3,
+ "dataAsOf": "2026-12-01",
  "score": 38,
  "label": "약세",
  "ratioText": "하락 베팅이 상승의 0.7배 — 약세 우위",
  "buckets": [
   {
-   "strike": 816.0,
-   "callOi": 2,
-   "putOi": 627
+   "strike": 814.7,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 872.3,
-   "callOi": 113,
-   "putOi": 1654
+   "strike": 870.9,
+   "callOi": 8,
+   "putOi": 0
   },
   {
-   "strike": 928.6,
-   "callOi": 120,
-   "putOi": 89
+   "strike": 927.1,
+   "callOi": 0,
+   "putOi": 1
   },
   {
-   "strike": 984.9,
-   "callOi": 85,
-   "putOi": 456
+   "strike": 983.3,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 1041.1,
-   "callOi": 120,
-   "putOi": 147
+   "strike": 1039.5,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 1097.4,
-   "callOi": 268,
-   "putOi": 9
+   "strike": 1095.7,
+   "callOi": 0,
+   "putOi": 6
   },
   {
-   "strike": 1153.7,
-   "callOi": 700,
+   "strike": 1151.9,
+   "callOi": 0,
    "putOi": 2
   }
  ],
- "maxPain": 1000.0,
+ "maxPain": 560.0,
  "trend": [
-  {
-   "date": "2026-09-23",
-   "score": 2,
-   "price": 1037.66
-  },
   {
    "date": "2026-09-24",
    "score": 2,
@@ -194,6 +189,11 @@
    "date": "2026-11-28",
    "score": 38,
    "price": 984.87
+  },
+  {
+   "date": "2026-12-01",
+   "score": 38,
+   "price": 983.3
   }
  ]
 }

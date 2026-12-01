@@ -1,55 +1,50 @@
 {
  "ticker": "USB",
  "name": "US뱅코프",
- "price": 59.29,
- "dataAsOf": "2026-11-28",
- "score": 76,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 2.1배 — 강세 우위",
+ "price": 58.68,
+ "dataAsOf": "2026-12-01",
+ "score": 9,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 1.6배 — 평소보다 뚜렷한 약세",
  "buckets": [
   {
-   "strike": 49.1,
-   "callOi": 1504,
-   "putOi": 1044
-  },
-  {
-   "strike": 52.5,
-   "callOi": 689,
-   "putOi": 2560
-  },
-  {
-   "strike": 55.9,
-   "callOi": 5076,
-   "putOi": 4141
-  },
-  {
-   "strike": 59.3,
-   "callOi": 7421,
-   "putOi": 127
-  },
-  {
-   "strike": 62.7,
-   "callOi": 1685,
-   "putOi": 22
-  },
-  {
-   "strike": 66.1,
-   "callOi": 10404,
-   "putOi": 11
-  },
-  {
-   "strike": 69.5,
-   "callOi": 4540,
+   "strike": 48.6,
+   "callOi": 0,
    "putOi": 0
+  },
+  {
+   "strike": 52.0,
+   "callOi": 0,
+   "putOi": 0
+  },
+  {
+   "strike": 55.3,
+   "callOi": 0,
+   "putOi": 0
+  },
+  {
+   "strike": 58.7,
+   "callOi": 0,
+   "putOi": 0
+  },
+  {
+   "strike": 62.0,
+   "callOi": 0,
+   "putOi": 0
+  },
+  {
+   "strike": 65.4,
+   "callOi": 0,
+   "putOi": 0
+  },
+  {
+   "strike": 68.7,
+   "callOi": 0,
+   "putOi": 11
   }
  ],
- "maxPain": 52.5,
+ "maxPain": 35.0,
  "trend": [
-  {
-   "date": "2026-10-16",
-   "score": 42,
-   "price": 58.73
-  },
   {
    "date": "2026-10-20",
    "score": 71,
@@ -194,6 +189,11 @@
    "date": "2026-11-28",
    "score": 76,
    "price": 59.29
+  },
+  {
+   "date": "2026-12-01",
+   "score": 9,
+   "price": 58.68
   }
  ]
 }
