@@ -1,55 +1,50 @@
 {
  "ticker": "AVGO",
  "name": "브로드컴",
- "price": 324.3,
- "dataAsOf": "2026-12-01",
- "score": 47,
- "label": "중립",
- "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+ "price": 338.62,
+ "dataAsOf": "2026-12-02",
+ "score": 5,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 1.0배 — 평소보다 뚜렷한 약세",
  "buckets": [
   {
-   "strike": 268.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 280.6,
+   "callOi": 9909,
+   "putOi": 55278
   },
   {
-   "strike": 287.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 299.9,
+   "callOi": 21561,
+   "putOi": 55150
   },
   {
-   "strike": 305.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 319.3,
+   "callOi": 36764,
+   "putOi": 65764
   },
   {
-   "strike": 324.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 338.6,
+   "callOi": 64691,
+   "putOi": 50226
   },
   {
-   "strike": 342.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 358.0,
+   "callOi": 82766,
+   "putOi": 35924
   },
   {
-   "strike": 361.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 377.3,
+   "callOi": 67256,
+   "putOi": 21612
   },
   {
-   "strike": 379.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 396.7,
+   "callOi": 58664,
+   "putOi": 12235
   }
  ],
- "maxPain": 138.0,
+ "maxPain": 330.0,
  "trend": [
-  {
-   "date": "2026-10-20",
-   "score": 44,
-   "price": 334.37
-  },
   {
    "date": "2026-10-21",
    "score": 26,
@@ -194,6 +189,11 @@
    "date": "2026-12-01",
    "score": 47,
    "price": 324.3
+  },
+  {
+   "date": "2026-12-02",
+   "score": 5,
+   "price": 338.62
   }
  ]
 }

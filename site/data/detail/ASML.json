@@ -1,55 +1,50 @@
 {
  "ticker": "ASML",
  "name": "ASML",
- "price": 1316.13,
- "dataAsOf": "2026-12-01",
- "score": 50,
- "label": "중립",
- "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+ "price": 1312.38,
+ "dataAsOf": "2026-12-02",
+ "score": 72,
+ "label": "강세",
+ "ratioText": "상승 베팅이 하락의 1.0배 — 강세 우위",
  "buckets": [
   {
-   "strike": 1090.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 1087.4,
+   "callOi": 552,
+   "putOi": 3148
   },
   {
-   "strike": 1165.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 1162.4,
+   "callOi": 570,
+   "putOi": 5445
   },
   {
-   "strike": 1240.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 1237.4,
+   "callOi": 1328,
+   "putOi": 8067
   },
   {
-   "strike": 1316.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 1312.4,
+   "callOi": 3018,
+   "putOi": 6348
   },
   {
-   "strike": 1391.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 1387.4,
+   "callOi": 4429,
+   "putOi": 5861
   },
   {
-   "strike": 1466.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 1462.4,
+   "callOi": 4398,
+   "putOi": 2773
   },
   {
-   "strike": 1541.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 1537.4,
+   "callOi": 5680,
+   "putOi": 3830
   }
  ],
- "maxPain": 370.0,
+ "maxPain": 1370.0,
  "trend": [
-  {
-   "date": "2026-10-20",
-   "score": 78,
-   "price": 1630.84
-  },
   {
    "date": "2026-10-21",
    "score": 88,
@@ -194,6 +189,11 @@
    "date": "2026-12-01",
    "score": 50,
    "price": 1316.13
+  },
+  {
+   "date": "2026-12-02",
+   "score": 72,
+   "price": 1312.38
   }
  ]
 }

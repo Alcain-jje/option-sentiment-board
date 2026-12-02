@@ -1,55 +1,50 @@
 {
  "ticker": "CHWY",
  "name": "츄이",
- "price": 19.94,
- "dataAsOf": "2026-12-01",
- "score": 15,
+ "price": 19.6,
+ "dataAsOf": "2026-12-02",
+ "score": 9,
  "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 1.2배 — 약세 우위",
+ "ratioText": "하락 베팅이 상승의 1.5배 — 평소보다 뚜렷한 약세",
  "buckets": [
   {
-   "strike": 16.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 16.2,
+   "callOi": 5,
+   "putOi": 243
   },
   {
-   "strike": 17.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 17.4,
+   "callOi": 1999,
+   "putOi": 12115
   },
   {
-   "strike": 18.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 18.5,
+   "callOi": 187,
+   "putOi": 3085
   },
   {
-   "strike": 19.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 19.6,
+   "callOi": 11541,
+   "putOi": 13481
   },
   {
-   "strike": 21.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 20.7,
+   "callOi": 2904,
+   "putOi": 621
   },
   {
-   "strike": 22.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 21.8,
+   "callOi": 1926,
+   "putOi": 3400
   },
   {
-   "strike": 23.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 23.0,
+   "callOi": 8714,
+   "putOi": 4396
   }
  ],
- "maxPain": 55.0,
+ "maxPain": 20.5,
  "trend": [
-  {
-   "date": "2026-10-20",
-   "score": 38,
-   "price": 21.53
-  },
   {
    "date": "2026-10-21",
    "score": 88,
@@ -194,6 +189,11 @@
    "date": "2026-12-01",
    "score": 15,
    "price": 19.94
+  },
+  {
+   "date": "2026-12-02",
+   "score": 9,
+   "price": 19.6
   }
  ]
 }

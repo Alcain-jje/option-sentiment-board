@@ -1,55 +1,50 @@
 {
  "ticker": "DELL",
  "name": "델",
- "price": 328.4,
- "dataAsOf": "2026-12-01",
- "score": 91,
- "label": "매우 강세",
- "ratioText": "상승 베팅이 하락의 1.7배 — 평소보다 훨씬 강세",
+ "price": 353.11,
+ "dataAsOf": "2026-12-02",
+ "score": 58,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 272.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 292.6,
+   "callOi": 9372,
+   "putOi": 17339
   },
   {
-   "strike": 290.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 312.8,
+   "callOi": 8307,
+   "putOi": 16128
   },
   {
-   "strike": 309.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 332.9,
+   "callOi": 12129,
+   "putOi": 9556
   },
   {
-   "strike": 328.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 353.1,
+   "callOi": 14558,
+   "putOi": 9822
   },
   {
-   "strike": 347.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 373.3,
+   "callOi": 9832,
+   "putOi": 4153
   },
   {
-   "strike": 365.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 393.5,
+   "callOi": 13794,
+   "putOi": 8222
   },
   {
-   "strike": 384.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 413.6,
+   "callOi": 7085,
+   "putOi": 2558
   }
  ],
- "maxPain": 50.0,
+ "maxPain": 310.0,
  "trend": [
-  {
-   "date": "2026-10-20",
-   "score": 85,
-   "price": 461.56
-  },
   {
    "date": "2026-10-21",
    "score": 81,
@@ -194,6 +189,11 @@
    "date": "2026-12-01",
    "score": 91,
    "price": 328.4
+  },
+  {
+   "date": "2026-12-02",
+   "score": 58,
+   "price": 353.11
   }
  ]
 }

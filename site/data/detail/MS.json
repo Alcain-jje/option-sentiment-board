@@ -1,55 +1,50 @@
 {
  "ticker": "MS",
  "name": "모건스탠리",
- "price": 172.13,
- "dataAsOf": "2026-12-01",
- "score": 67,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 2.1배 — 강세 우위",
+ "price": 176.16,
+ "dataAsOf": "2026-12-02",
+ "score": 33,
+ "label": "약세",
+ "ratioText": "하락 베팅이 상승의 0.8배 — 약세 우위",
  "buckets": [
   {
-   "strike": 142.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 146.0,
+   "callOi": 4630,
+   "putOi": 12003
   },
   {
-   "strike": 152.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 156.0,
+   "callOi": 3076,
+   "putOi": 20596
   },
   {
-   "strike": 162.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 166.1,
+   "callOi": 2844,
+   "putOi": 16180
   },
   {
-   "strike": 172.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 176.2,
+   "callOi": 11497,
+   "putOi": 14333
   },
   {
-   "strike": 182.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 186.2,
+   "callOi": 18565,
+   "putOi": 7919
   },
   {
-   "strike": 191.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 196.3,
+   "callOi": 28284,
+   "putOi": 5333
   },
   {
-   "strike": 201.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 206.4,
+   "callOi": 7770,
+   "putOi": 952
   }
  ],
- "maxPain": 97.5,
+ "maxPain": 180.0,
  "trend": [
-  {
-   "date": "2026-10-20",
-   "score": 71,
-   "price": 180.4
-  },
   {
    "date": "2026-10-21",
    "score": 99,
@@ -194,6 +189,11 @@
    "date": "2026-12-01",
    "score": 67,
    "price": 172.13
+  },
+  {
+   "date": "2026-12-02",
+   "score": 33,
+   "price": 176.16
   }
  ]
 }

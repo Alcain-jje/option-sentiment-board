@@ -1,55 +1,50 @@
 {
  "ticker": "ABBV",
  "name": "애브비",
- "price": 291.1,
- "dataAsOf": "2026-12-01",
- "score": 23,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 0.8배 — 약세 우위",
+ "price": 288.16,
+ "dataAsOf": "2026-12-02",
+ "score": 17,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 0.9배 — 약세 우위",
  "buckets": [
   {
-   "strike": 241.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 238.8,
+   "callOi": 2434,
+   "putOi": 5560
   },
   {
-   "strike": 257.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 255.2,
+   "callOi": 9244,
+   "putOi": 9559
   },
   {
-   "strike": 274.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 271.7,
+   "callOi": 3624,
+   "putOi": 7993
   },
   {
-   "strike": 291.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 288.2,
+   "callOi": 12860,
+   "putOi": 12617
   },
   {
-   "strike": 307.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 304.6,
+   "callOi": 31962,
+   "putOi": 639
   },
   {
-   "strike": 324.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 321.1,
+   "callOi": 5993,
+   "putOi": 21
   },
   {
-   "strike": 341.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 337.6,
+   "callOi": 3093,
+   "putOi": 37
   }
  ],
- "maxPain": 85.0,
+ "maxPain": 260.0,
  "trend": [
-  {
-   "date": "2026-10-20",
-   "score": 35,
-   "price": 289.08
-  },
   {
    "date": "2026-10-21",
    "score": 15,
@@ -194,6 +189,11 @@
    "date": "2026-12-01",
    "score": 23,
    "price": 291.1
+  },
+  {
+   "date": "2026-12-02",
+   "score": 17,
+   "price": 288.16
   }
  ]
 }

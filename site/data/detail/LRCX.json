@@ -1,55 +1,50 @@
 {
  "ticker": "LRCX",
  "name": "램리서치",
- "price": 198.08,
- "dataAsOf": "2026-12-01",
- "score": 72,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 1.3배 — 강세 우위",
+ "price": 199.82,
+ "dataAsOf": "2026-12-02",
+ "score": 58,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 164.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 165.6,
+   "callOi": 3641,
+   "putOi": 13878
   },
   {
-   "strike": 175.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 177.0,
+   "callOi": 2070,
+   "putOi": 29657
   },
   {
-   "strike": 186.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 188.4,
+   "callOi": 9117,
+   "putOi": 12087
   },
   {
-   "strike": 198.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 199.8,
+   "callOi": 12594,
+   "putOi": 13966
   },
   {
-   "strike": 209.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 211.2,
+   "callOi": 12400,
+   "putOi": 8117
   },
   {
-   "strike": 220.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 222.7,
+   "callOi": 7851,
+   "putOi": 4061
   },
   {
-   "strike": 232.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 234.1,
+   "callOi": 7665,
+   "putOi": 7174
   }
  ],
- "maxPain": 118.0,
+ "maxPain": 200.0,
  "trend": [
-  {
-   "date": "2026-10-20",
-   "score": 33,
-   "price": 263.45
-  },
   {
    "date": "2026-10-21",
    "score": 79,
@@ -194,6 +189,11 @@
    "date": "2026-12-01",
    "score": 72,
    "price": 198.08
+  },
+  {
+   "date": "2026-12-02",
+   "score": 58,
+   "price": 199.82
   }
  ]
 }

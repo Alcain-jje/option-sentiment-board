@@ -1,55 +1,50 @@
 {
  "ticker": "UNH",
  "name": "유나이티드헬스",
- "price": 355.13,
- "dataAsOf": "2026-12-01",
- "score": 37,
+ "price": 357.58,
+ "dataAsOf": "2026-12-02",
+ "score": 25,
  "label": "약세",
- "ratioText": "하락 베팅이 상승의 0.8배 — 약세 우위",
+ "ratioText": "하락 베팅이 상승의 0.9배 — 약세 우위",
  "buckets": [
   {
-   "strike": 294.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 296.3,
+   "callOi": 17310,
+   "putOi": 30472
   },
   {
-   "strike": 314.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 316.7,
+   "callOi": 4750,
+   "putOi": 17475
   },
   {
-   "strike": 334.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 337.1,
+   "callOi": 10361,
+   "putOi": 21346
   },
   {
-   "strike": 355.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 357.6,
+   "callOi": 32566,
+   "putOi": 23795
   },
   {
-   "strike": 375.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 378.0,
+   "callOi": 20027,
+   "putOi": 13819
   },
   {
-   "strike": 395.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 398.4,
+   "callOi": 22593,
+   "putOi": 19578
   },
   {
-   "strike": 416.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 418.9,
+   "callOi": 23684,
+   "putOi": 5861
   }
  ],
- "maxPain": 160.0,
+ "maxPain": 350.0,
  "trend": [
-  {
-   "date": "2026-10-20",
-   "score": 76,
-   "price": 419.26
-  },
   {
    "date": "2026-10-21",
    "score": 52,
@@ -194,6 +189,11 @@
    "date": "2026-12-01",
    "score": 37,
    "price": 355.13
+  },
+  {
+   "date": "2026-12-02",
+   "score": 25,
+   "price": 357.58
   }
  ]
 }

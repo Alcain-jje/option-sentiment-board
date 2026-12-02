@@ -1,55 +1,50 @@
 {
  "ticker": "RIOT",
  "name": "라이엇",
- "price": 18.83,
- "dataAsOf": "2026-12-01",
- "score": 61,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 2.7배 — 강세 우위",
+ "price": 20.31,
+ "dataAsOf": "2026-12-02",
+ "score": 96,
+ "label": "매우 강세",
+ "ratioText": "상승 베팅이 하락의 8.5배 — 평소보다 훨씬 강세",
  "buckets": [
   {
-   "strike": 15.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 16.8,
+   "callOi": 24709,
+   "putOi": 24238
   },
   {
-   "strike": 16.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 18.0,
+   "callOi": 117467,
+   "putOi": 23458
   },
   {
-   "strike": 17.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 19.1,
+   "callOi": 44490,
+   "putOi": 9194
   },
   {
-   "strike": 18.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 20.3,
+   "callOi": 154927,
+   "putOi": 10233
   },
   {
-   "strike": 19.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 21.5,
+   "callOi": 227988,
+   "putOi": 12781
   },
   {
-   "strike": 21.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 22.6,
+   "callOi": 80168,
+   "putOi": 4360
   },
   {
-   "strike": 22.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 23.8,
+   "callOi": 12669,
+   "putOi": 2769
   }
  ],
- "maxPain": 39.0,
+ "maxPain": 17.0,
  "trend": [
-  {
-   "date": "2026-10-20",
-   "score": 85,
-   "price": 13.77
-  },
   {
    "date": "2026-10-21",
    "score": 99,
@@ -194,6 +189,11 @@
    "date": "2026-12-01",
    "score": 61,
    "price": 18.83
+  },
+  {
+   "date": "2026-12-02",
+   "score": 96,
+   "price": 20.31
   }
  ]
 }

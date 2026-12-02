@@ -1,55 +1,50 @@
 {
  "ticker": "TEAM",
  "name": "아틀라시안",
- "price": 144.98,
- "dataAsOf": "2026-12-01",
- "score": 32,
+ "price": 147.49,
+ "dataAsOf": "2026-12-02",
+ "score": 36,
  "label": "약세",
- "ratioText": "하락 베팅이 상승의 1.2배 — 약세 우위",
+ "ratioText": "하락 베팅이 상승의 1.1배 — 약세 우위",
  "buckets": [
   {
-   "strike": 120.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 122.2,
+   "callOi": 1017,
+   "putOi": 2034
   },
   {
-   "strike": 128.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 130.6,
+   "callOi": 786,
+   "putOi": 2267
   },
   {
-   "strike": 136.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 139.1,
+   "callOi": 2140,
+   "putOi": 3922
   },
   {
-   "strike": 145.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 147.5,
+   "callOi": 9065,
+   "putOi": 5639
   },
   {
-   "strike": 153.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 155.9,
+   "callOi": 2962,
+   "putOi": 2083
   },
   {
-   "strike": 161.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 164.3,
+   "callOi": 1510,
+   "putOi": 346
   },
   {
-   "strike": 169.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 172.8,
+   "callOi": 1943,
+   "putOi": 1671
   }
  ],
- "maxPain": 50.0,
+ "maxPain": 140.0,
  "trend": [
-  {
-   "date": "2026-10-20",
-   "score": 47,
-   "price": 221.11
-  },
   {
    "date": "2026-10-21",
    "score": 37,
@@ -194,6 +189,11 @@
    "date": "2026-12-01",
    "score": 32,
    "price": 144.98
+  },
+  {
+   "date": "2026-12-02",
+   "score": 36,
+   "price": 147.49
   }
  ]
 }

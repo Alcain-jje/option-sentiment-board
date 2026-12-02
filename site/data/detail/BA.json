@@ -1,55 +1,50 @@
 {
  "ticker": "BA",
  "name": "보잉",
- "price": 171.02,
- "dataAsOf": "2026-12-01",
- "score": 32,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 0.8배 — 약세 우위",
+ "price": 173.88,
+ "dataAsOf": "2026-12-02",
+ "score": 6,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 2.5배 — 평소보다 뚜렷한 약세",
  "buckets": [
   {
-   "strike": 141.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 144.1,
+   "callOi": 1517,
+   "putOi": 10883
   },
   {
-   "strike": 151.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 154.0,
+   "callOi": 4441,
+   "putOi": 52644
   },
   {
-   "strike": 161.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 163.9,
+   "callOi": 16299,
+   "putOi": 36445
   },
   {
-   "strike": 171.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 173.9,
+   "callOi": 31156,
+   "putOi": 21655
   },
   {
-   "strike": 180.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 183.8,
+   "callOi": 28469,
+   "putOi": 15261
   },
   {
-   "strike": 190.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 193.8,
+   "callOi": 25716,
+   "putOi": 11160
   },
   {
-   "strike": 200.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 203.7,
+   "callOi": 39073,
+   "putOi": 6634
   }
  ],
- "maxPain": 75.0,
+ "maxPain": 175.0,
  "trend": [
-  {
-   "date": "2026-10-20",
-   "score": 72,
-   "price": 190.47
-  },
   {
    "date": "2026-10-21",
    "score": 85,
@@ -194,6 +189,11 @@
    "date": "2026-12-01",
    "score": 32,
    "price": 171.02
+  },
+  {
+   "date": "2026-12-02",
+   "score": 6,
+   "price": 173.88
   }
  ]
 }

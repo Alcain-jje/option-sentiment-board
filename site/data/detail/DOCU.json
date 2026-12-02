@@ -1,55 +1,50 @@
 {
  "ticker": "DOCU",
  "name": "도큐사인",
- "price": 77.35,
- "dataAsOf": "2026-12-01",
- "score": 43,
- "label": "중립",
- "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+ "price": 79.84,
+ "dataAsOf": "2026-12-02",
+ "score": 25,
+ "label": "약세",
+ "ratioText": "하락 베팅이 상승의 1.6배 — 약세 우위",
  "buckets": [
   {
-   "strike": 64.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 66.2,
+   "callOi": 4134,
+   "putOi": 2173
   },
   {
-   "strike": 68.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 70.7,
+   "callOi": 1842,
+   "putOi": 6320
   },
   {
-   "strike": 72.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 75.3,
+   "callOi": 3035,
+   "putOi": 4438
   },
   {
-   "strike": 77.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 79.8,
+   "callOi": 5012,
+   "putOi": 2127
   },
   {
-   "strike": 81.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 84.4,
+   "callOi": 3182,
+   "putOi": 224
   },
   {
-   "strike": 86.2,
-   "callOi": 0,
-   "putOi": 3
+   "strike": 89.0,
+   "callOi": 4463,
+   "putOi": 183
   },
   {
-   "strike": 90.6,
-   "callOi": 0,
-   "putOi": 24
+   "strike": 93.5,
+   "callOi": 4306,
+   "putOi": 32
   }
  ],
- "maxPain": 37.5,
+ "maxPain": 70.0,
  "trend": [
-  {
-   "date": "2026-10-20",
-   "score": 65,
-   "price": 80.28
-  },
   {
    "date": "2026-10-21",
    "score": 29,
@@ -194,6 +189,11 @@
    "date": "2026-12-01",
    "score": 43,
    "price": 77.35
+  },
+  {
+   "date": "2026-12-02",
+   "score": 25,
+   "price": 79.84
   }
  ]
 }

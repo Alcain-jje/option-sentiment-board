@@ -1,55 +1,50 @@
 {
  "ticker": "ADBE",
  "name": "어도비",
- "price": 226.43,
- "dataAsOf": "2026-12-01",
- "score": 26,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 1.1배 — 약세 우위",
+ "price": 221.74,
+ "dataAsOf": "2026-12-02",
+ "score": 59,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 187.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 183.7,
+   "callOi": 566,
+   "putOi": 10659
   },
   {
-   "strike": 200.6,
-   "callOi": 29,
-   "putOi": 0
+   "strike": 196.4,
+   "callOi": 1017,
+   "putOi": 9179
   },
   {
-   "strike": 213.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 209.1,
+   "callOi": 4170,
+   "putOi": 12779
   },
   {
-   "strike": 226.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 221.7,
+   "callOi": 3514,
+   "putOi": 15191
   },
   {
-   "strike": 239.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 234.4,
+   "callOi": 15025,
+   "putOi": 16733
   },
   {
-   "strike": 252.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 247.1,
+   "callOi": 15106,
+   "putOi": 11297
   },
   {
-   "strike": 265.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 259.8,
+   "callOi": 11748,
+   "putOi": 6485
   }
  ],
- "maxPain": 165.0,
+ "maxPain": 245.0,
  "trend": [
-  {
-   "date": "2026-10-20",
-   "score": 40,
-   "price": 256.73
-  },
   {
    "date": "2026-10-21",
    "score": 71,
@@ -194,6 +189,11 @@
    "date": "2026-12-01",
    "score": 26,
    "price": 226.43
+  },
+  {
+   "date": "2026-12-02",
+   "score": 59,
+   "price": 221.74
   }
  ]
 }

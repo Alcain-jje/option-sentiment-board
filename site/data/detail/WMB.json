@@ -1,55 +1,50 @@
 {
  "ticker": "WMB",
  "name": "윌리엄스",
- "price": 67.66,
- "dataAsOf": "2026-12-01",
- "score": 65,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 2.0배 — 강세 우위",
+ "price": 72.43,
+ "dataAsOf": "2026-12-02",
+ "score": 42,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 56.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 60.0,
+   "callOi": 952,
+   "putOi": 14462
   },
   {
-   "strike": 59.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 64.2,
+   "callOi": 3925,
+   "putOi": 19960
   },
   {
-   "strike": 63.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 68.3,
+   "callOi": 11616,
+   "putOi": 4227
   },
   {
-   "strike": 67.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 72.4,
+   "callOi": 8924,
+   "putOi": 22
   },
   {
-   "strike": 71.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 76.6,
+   "callOi": 14999,
+   "putOi": 3559
   },
   {
-   "strike": 75.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 80.7,
+   "callOi": 12457,
+   "putOi": 85
   },
   {
-   "strike": 79.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 84.8,
+   "callOi": 3889,
+   "putOi": 4
   }
  ],
- "maxPain": 47.0,
+ "maxPain": 70.0,
  "trend": [
-  {
-   "date": "2026-10-20",
-   "score": 58,
-   "price": 70.33
-  },
   {
    "date": "2026-10-21",
    "score": 95,
@@ -194,6 +189,11 @@
    "date": "2026-12-01",
    "score": 65,
    "price": 67.66
+  },
+  {
+   "date": "2026-12-02",
+   "score": 42,
+   "price": 72.43
   }
  ]
 }

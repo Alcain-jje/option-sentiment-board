@@ -1,55 +1,50 @@
 {
  "ticker": "DHR",
  "name": "다나허",
- "price": 228.98,
- "dataAsOf": "2026-12-01",
- "score": 94,
- "label": "매우 강세",
- "ratioText": "상승 베팅이 하락의 3.5배 — 평소보다 훨씬 강세",
+ "price": 229.84,
+ "dataAsOf": "2026-12-02",
+ "score": 38,
+ "label": "약세",
+ "ratioText": "하락 베팅이 상승의 0.9배 — 약세 우위",
  "buckets": [
   {
-   "strike": 189.7,
-   "callOi": 66,
-   "putOi": 0
+   "strike": 190.4,
+   "callOi": 1251,
+   "putOi": 3161
   },
   {
-   "strike": 202.8,
-   "callOi": 1,
-   "putOi": 0
+   "strike": 203.6,
+   "callOi": 4973,
+   "putOi": 9996
   },
   {
-   "strike": 215.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 216.7,
+   "callOi": 2206,
+   "putOi": 3181
   },
   {
-   "strike": 229.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 229.8,
+   "callOi": 3692,
+   "putOi": 1905
   },
   {
-   "strike": 242.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 243.0,
+   "callOi": 9612,
+   "putOi": 475
   },
   {
-   "strike": 255.1,
-   "callOi": 0,
-   "putOi": 3
+   "strike": 256.1,
+   "callOi": 10846,
+   "putOi": 74
   },
   {
-   "strike": 268.2,
-   "callOi": 0,
+   "strike": 269.2,
+   "callOi": 1209,
    "putOi": 0
   }
  ],
- "maxPain": 140.0,
+ "maxPain": 210.0,
  "trend": [
-  {
-   "date": "2026-10-20",
-   "score": 25,
-   "price": 224.24
-  },
   {
    "date": "2026-10-21",
    "score": 26,
@@ -194,6 +189,11 @@
    "date": "2026-12-01",
    "score": 94,
    "price": 228.98
+  },
+  {
+   "date": "2026-12-02",
+   "score": 38,
+   "price": 229.84
   }
  ]
 }

@@ -1,55 +1,50 @@
 {
  "ticker": "EOG",
  "name": "EOG리소시스",
- "price": 151.52,
- "dataAsOf": "2026-12-01",
- "score": 84,
- "label": "매우 강세",
- "ratioText": "상승 베팅이 하락의 3.5배 — 강세 우위",
+ "price": 155.36,
+ "dataAsOf": "2026-12-02",
+ "score": 55,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 125.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 128.7,
+   "callOi": 2542,
+   "putOi": 3820
   },
   {
-   "strike": 134.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 137.6,
+   "callOi": 3089,
+   "putOi": 2361
   },
   {
-   "strike": 142.9,
-   "callOi": 1,
-   "putOi": 0
+   "strike": 146.5,
+   "callOi": 5521,
+   "putOi": 1492
   },
   {
-   "strike": 151.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 155.4,
+   "callOi": 3626,
+   "putOi": 744
   },
   {
-   "strike": 160.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 164.2,
+   "callOi": 6500,
+   "putOi": 556
   },
   {
-   "strike": 168.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 173.1,
+   "callOi": 3001,
+   "putOi": 30
   },
   {
-   "strike": 177.5,
-   "callOi": 0,
-   "putOi": 4
+   "strike": 182.0,
+   "callOi": 867,
+   "putOi": 0
   }
  ],
- "maxPain": 105.0,
+ "maxPain": 135.0,
  "trend": [
-  {
-   "date": "2026-10-20",
-   "score": 82,
-   "price": 157.91
-  },
   {
    "date": "2026-10-21",
    "score": 85,
@@ -194,6 +189,11 @@
    "date": "2026-12-01",
    "score": 84,
    "price": 151.52
+  },
+  {
+   "date": "2026-12-02",
+   "score": 55,
+   "price": 155.36
   }
  ]
 }

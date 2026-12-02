@@ -1,55 +1,50 @@
 {
  "ticker": "MMM",
  "name": "3M",
- "price": 190.04,
- "dataAsOf": "2026-12-01",
- "score": 57,
+ "price": 191.09,
+ "dataAsOf": "2026-12-02",
+ "score": 42,
  "label": "중립",
  "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 157.5,
-   "callOi": 0,
+   "strike": 158.3,
+   "callOi": 1246,
+   "putOi": 5151
+  },
+  {
+   "strike": 169.3,
+   "callOi": 3047,
+   "putOi": 3950
+  },
+  {
+   "strike": 180.2,
+   "callOi": 12651,
+   "putOi": 6302
+  },
+  {
+   "strike": 191.1,
+   "callOi": 7219,
+   "putOi": 1817
+  },
+  {
+   "strike": 202.0,
+   "callOi": 7815,
+   "putOi": 67
+  },
+  {
+   "strike": 212.9,
+   "callOi": 1455,
    "putOi": 0
   },
   {
-   "strike": 168.3,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": 179.2,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": 190.0,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": 200.9,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": 211.8,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": 222.6,
-   "callOi": 0,
+   "strike": 223.8,
+   "callOi": 2087,
    "putOi": 0
   }
  ],
- "maxPain": 85.0,
+ "maxPain": 175.0,
  "trend": [
-  {
-   "date": "2026-10-20",
-   "score": 71,
-   "price": 171.37
-  },
   {
    "date": "2026-10-21",
    "score": 11,
@@ -194,6 +189,11 @@
    "date": "2026-12-01",
    "score": 57,
    "price": 190.04
+  },
+  {
+   "date": "2026-12-02",
+   "score": 42,
+   "price": 191.09
   }
  ]
 }

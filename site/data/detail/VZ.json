@@ -1,55 +1,50 @@
 {
  "ticker": "VZ",
  "name": "버라이즌",
- "price": 47.25,
- "dataAsOf": "2026-12-01",
- "score": 31,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 0.9배 — 약세 우위",
+ "price": 47.51,
+ "dataAsOf": "2026-12-02",
+ "score": 13,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 1.3배 — 약세 우위",
  "buckets": [
   {
-   "strike": 39.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 39.4,
+   "callOi": 8758,
+   "putOi": 33136
   },
   {
-   "strike": 41.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 42.1,
+   "callOi": 14454,
+   "putOi": 57543
   },
   {
-   "strike": 44.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 44.8,
+   "callOi": 67674,
+   "putOi": 60362
   },
   {
-   "strike": 47.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 47.5,
+   "callOi": 57202,
+   "putOi": 19960
   },
   {
-   "strike": 50.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 50.2,
+   "callOi": 80039,
+   "putOi": 8245
   },
   {
-   "strike": 52.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 52.9,
+   "callOi": 25398,
+   "putOi": 489
   },
   {
-   "strike": 55.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 55.6,
+   "callOi": 21523,
+   "putOi": 944
   }
  ],
- "maxPain": 25.0,
+ "maxPain": 45.0,
  "trend": [
-  {
-   "date": "2026-10-20",
-   "score": 6,
-   "price": 44.54
-  },
   {
    "date": "2026-10-21",
    "score": 40,
@@ -194,6 +189,11 @@
    "date": "2026-12-01",
    "score": 31,
    "price": 47.25
+  },
+  {
+   "date": "2026-12-02",
+   "score": 13,
+   "price": 47.51
   }
  ]
 }

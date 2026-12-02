@@ -1,55 +1,50 @@
 {
  "ticker": "UBER",
  "name": "우버",
- "price": 65.84,
- "dataAsOf": "2026-12-01",
- "score": 47,
+ "price": 66.21,
+ "dataAsOf": "2026-12-02",
+ "score": 45,
  "label": "중립",
  "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 54.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 54.9,
+   "callOi": 1270,
+   "putOi": 55119
   },
   {
-   "strike": 58.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 58.6,
+   "callOi": 4102,
+   "putOi": 81258
   },
   {
-   "strike": 62.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 62.4,
+   "callOi": 9317,
+   "putOi": 24864
   },
   {
-   "strike": 65.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 66.2,
+   "callOi": 51934,
+   "putOi": 59656
   },
   {
-   "strike": 69.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 70.0,
+   "callOi": 73867,
+   "putOi": 23921
   },
   {
-   "strike": 73.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 73.8,
+   "callOi": 68516,
+   "putOi": 29537
   },
   {
-   "strike": 77.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 77.6,
+   "callOi": 18617,
+   "putOi": 12588
   }
  ],
- "maxPain": 140.0,
+ "maxPain": 68.0,
  "trend": [
-  {
-   "date": "2026-10-20",
-   "score": 0,
-   "price": 68.94
-  },
   {
    "date": "2026-10-21",
    "score": 1,
@@ -194,6 +189,11 @@
    "date": "2026-12-01",
    "score": 47,
    "price": 65.84
+  },
+  {
+   "date": "2026-12-02",
+   "score": 45,
+   "price": 66.21
   }
  ]
 }

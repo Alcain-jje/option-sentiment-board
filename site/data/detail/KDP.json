@@ -1,55 +1,50 @@
 {
  "ticker": "KDP",
  "name": "큐리그닥터페퍼",
- "price": 34.11,
- "dataAsOf": "2026-12-01",
- "score": 12,
+ "price": 35.07,
+ "dataAsOf": "2026-12-02",
+ "score": 3,
  "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 1.7배 — 약세 우위",
+ "ratioText": "하락 베팅이 상승의 2.4배 — 평소보다 뚜렷한 약세",
  "buckets": [
   {
-   "strike": 28.3,
-   "callOi": 0,
+   "strike": 29.1,
+   "callOi": 920,
+   "putOi": 1829
+  },
+  {
+   "strike": 31.1,
+   "callOi": 946,
+   "putOi": 1270
+  },
+  {
+   "strike": 33.1,
+   "callOi": 7021,
+   "putOi": 2143
+  },
+  {
+   "strike": 35.1,
+   "callOi": 7961,
+   "putOi": 1510
+  },
+  {
+   "strike": 37.1,
+   "callOi": 13277,
+   "putOi": 398
+  },
+  {
+   "strike": 39.1,
+   "callOi": 2064,
    "putOi": 0
   },
   {
-   "strike": 30.2,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": 32.2,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": 34.1,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": 36.1,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": 38.0,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": 40.0,
-   "callOi": 0,
+   "strike": 41.1,
+   "callOi": 502,
    "putOi": 0
   }
  ],
- "maxPain": 27.0,
+ "maxPain": 33.0,
  "trend": [
-  {
-   "date": "2026-10-01",
-   "score": 86,
-   "price": NaN
-  },
   {
    "date": "2026-10-02",
    "score": 63,
@@ -194,6 +189,11 @@
    "date": "2026-12-01",
    "score": 12,
    "price": 34.11
+  },
+  {
+   "date": "2026-12-02",
+   "score": 3,
+   "price": 35.07
   }
  ]
 }

@@ -1,55 +1,50 @@
 {
  "ticker": "KHC",
  "name": "크래프트하인즈",
- "price": 25.35,
- "dataAsOf": "2026-12-01",
- "score": 33,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 0.5배 — 약세 우위",
+ "price": 25.41,
+ "dataAsOf": "2026-12-02",
+ "score": 89,
+ "label": "매우 강세",
+ "ratioText": "상승 베팅이 하락의 23.5배 — 강세 우위",
  "buckets": [
   {
    "strike": 21.0,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 125,
+   "putOi": 1106
   },
   {
    "strike": 22.5,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 5798,
+   "putOi": 22012
   },
   {
-   "strike": 23.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 24.0,
+   "callOi": 1307,
+   "putOi": 4035
   },
   {
    "strike": 25.4,
-   "callOi": 0,
+   "callOi": 86496,
+   "putOi": 20060
+  },
+  {
+   "strike": 26.9,
+   "callOi": 36453,
+   "putOi": 3892
+  },
+  {
+   "strike": 28.3,
+   "callOi": 920,
    "putOi": 0
   },
   {
-   "strike": 26.8,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": 28.2,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": 29.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 29.8,
+   "callOi": 17238,
+   "putOi": 2359
   }
  ],
- "maxPain": 42.5,
+ "maxPain": 25.0,
  "trend": [
-  {
-   "date": "2026-10-20",
-   "score": 65,
-   "price": 23.83
-  },
   {
    "date": "2026-10-21",
    "score": 44,
@@ -194,6 +189,11 @@
    "date": "2026-12-01",
    "score": 33,
    "price": 25.35
+  },
+  {
+   "date": "2026-12-02",
+   "score": 89,
+   "price": 25.41
   }
  ]
 }

@@ -1,55 +1,50 @@
 {
  "ticker": "EMR",
  "name": "에머슨",
- "price": 162.72,
- "dataAsOf": "2026-12-01",
- "score": 14,
+ "price": 169.41,
+ "dataAsOf": "2026-12-02",
+ "score": 12,
  "label": "매우 약세",
  "ratioText": "하락 베팅이 상승의 0.8배 — 약세 우위",
  "buckets": [
   {
-   "strike": 134.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 140.4,
+   "callOi": 657,
+   "putOi": 5203
   },
   {
-   "strike": 144.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 150.1,
+   "callOi": 2043,
+   "putOi": 2037
   },
   {
-   "strike": 153.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 159.7,
+   "callOi": 3661,
+   "putOi": 1346
   },
   {
-   "strike": 162.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 169.4,
+   "callOi": 9901,
+   "putOi": 885
   },
   {
-   "strike": 172.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 179.1,
+   "callOi": 6692,
+   "putOi": 93
   },
   {
-   "strike": 181.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 188.8,
+   "callOi": 3743,
+   "putOi": 8
   },
   {
-   "strike": 190.6,
-   "callOi": 0,
+   "strike": 198.5,
+   "callOi": 1223,
    "putOi": 0
   }
  ],
- "maxPain": 110.0,
+ "maxPain": 150.0,
  "trend": [
-  {
-   "date": "2026-10-20",
-   "score": 21,
-   "price": 160.46
-  },
   {
    "date": "2026-10-21",
    "score": 18,
@@ -194,6 +189,11 @@
    "date": "2026-12-01",
    "score": 14,
    "price": 162.72
+  },
+  {
+   "date": "2026-12-02",
+   "score": 12,
+   "price": 169.41
   }
  ]
 }

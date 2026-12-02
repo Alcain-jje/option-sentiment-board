@@ -1,55 +1,50 @@
 {
  "ticker": "MU",
  "name": "마이크론",
- "price": 690.46,
- "dataAsOf": "2026-12-01",
- "score": 76,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 1.5배 — 강세 우위",
+ "price": 729.14,
+ "dataAsOf": "2026-12-02",
+ "score": 88,
+ "label": "매우 강세",
+ "ratioText": "상승 베팅이 하락의 1.6배 — 강세 우위",
  "buckets": [
   {
-   "strike": 572.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 604.1,
+   "callOi": 24717,
+   "putOi": 52655
   },
   {
-   "strike": 611.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 645.8,
+   "callOi": 29749,
+   "putOi": 54783
   },
   {
-   "strike": 651.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 687.5,
+   "callOi": 57446,
+   "putOi": 60452
   },
   {
-   "strike": 690.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 729.1,
+   "callOi": 54225,
+   "putOi": 31205
   },
   {
-   "strike": 729.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 770.8,
+   "callOi": 57738,
+   "putOi": 29429
   },
   {
-   "strike": 769.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 812.5,
+   "callOi": 63464,
+   "putOi": 34580
   },
   {
-   "strike": 808.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 854.1,
+   "callOi": 41456,
+   "putOi": 21545
   }
  ],
- "maxPain": 60.0,
+ "maxPain": 700.0,
  "trend": [
-  {
-   "date": "2026-10-20",
-   "score": 38,
-   "price": 896.07
-  },
   {
    "date": "2026-10-21",
    "score": 52,
@@ -194,6 +189,11 @@
    "date": "2026-12-01",
    "score": 76,
    "price": 690.46
+  },
+  {
+   "date": "2026-12-02",
+   "score": 88,
+   "price": 729.14
   }
  ]
 }

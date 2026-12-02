@@ -1,55 +1,50 @@
 {
  "ticker": "PINS",
  "name": "핀터레스트",
- "price": 20.07,
- "dataAsOf": "2026-12-01",
- "score": 12,
- "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 1.6배 — 약세 우위",
+ "price": 21.77,
+ "dataAsOf": "2026-12-02",
+ "score": 97,
+ "label": "매우 강세",
+ "ratioText": "상승 베팅이 하락의 3.7배 — 평소보다 훨씬 강세",
  "buckets": [
   {
-   "strike": 16.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 18.0,
+   "callOi": 4508,
+   "putOi": 20848
   },
   {
-   "strike": 17.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 19.3,
+   "callOi": 2673,
+   "putOi": 5615
   },
   {
-   "strike": 18.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 20.5,
+   "callOi": 28409,
+   "putOi": 16532
   },
   {
-   "strike": 20.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 21.8,
+   "callOi": 13460,
+   "putOi": 1034
   },
   {
-   "strike": 21.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 23.0,
+   "callOi": 15037,
+   "putOi": 2261
   },
   {
-   "strike": 22.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 24.3,
+   "callOi": 4368,
+   "putOi": 15
   },
   {
-   "strike": 23.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 25.5,
+   "callOi": 20155,
+   "putOi": 451
   }
  ],
- "maxPain": 10.0,
+ "maxPain": 20.0,
  "trend": [
-  {
-   "date": "2026-10-20",
-   "score": 43,
-   "price": 22.98
-  },
   {
    "date": "2026-10-21",
    "score": 95,
@@ -194,6 +189,11 @@
    "date": "2026-12-01",
    "score": 12,
    "price": 20.07
+  },
+  {
+   "date": "2026-12-02",
+   "score": 97,
+   "price": 21.77
   }
  ]
 }

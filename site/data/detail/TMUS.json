@@ -1,55 +1,50 @@
 {
  "ticker": "TMUS",
  "name": "T모바일",
- "price": 169.1,
- "dataAsOf": "2026-12-01",
- "score": 91,
+ "price": 172.1,
+ "dataAsOf": "2026-12-02",
+ "score": 83,
  "label": "매우 강세",
- "ratioText": "상승 베팅이 하락의 3.3배 — 평소보다 훨씬 강세",
+ "ratioText": "상승 베팅이 하락의 2.6배 — 강세 우위",
  "buckets": [
   {
-   "strike": 140.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 142.6,
+   "callOi": 207,
+   "putOi": 4970
   },
   {
-   "strike": 149.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 152.4,
+   "callOi": 2903,
+   "putOi": 4665
   },
   {
-   "strike": 159.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 162.3,
+   "callOi": 4302,
+   "putOi": 3963
   },
   {
-   "strike": 169.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 172.1,
+   "callOi": 8261,
+   "putOi": 5126
   },
   {
-   "strike": 178.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 181.9,
+   "callOi": 5973,
+   "putOi": 2051
   },
   {
-   "strike": 188.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 191.8,
+   "callOi": 2785,
+   "putOi": 1121
   },
   {
-   "strike": 198.1,
-   "callOi": 0,
-   "putOi": 156
+   "strike": 201.6,
+   "callOi": 6941,
+   "putOi": 714
   }
  ],
- "maxPain": 280.0,
+ "maxPain": 170.0,
  "trend": [
-  {
-   "date": "2026-10-20",
-   "score": 17,
-   "price": 157.75
-  },
   {
    "date": "2026-10-21",
    "score": 8,
@@ -194,6 +189,11 @@
    "date": "2026-12-01",
    "score": 91,
    "price": 169.1
+  },
+  {
+   "date": "2026-12-02",
+   "score": 83,
+   "price": 172.1
   }
  ]
 }

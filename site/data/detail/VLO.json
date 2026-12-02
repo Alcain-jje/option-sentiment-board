@@ -1,55 +1,50 @@
 {
  "ticker": "VLO",
  "name": "발레로",
- "price": 339.65,
- "dataAsOf": "2026-12-01",
+ "price": 353.28,
+ "dataAsOf": "2026-12-02",
  "score": 100,
  "label": "매우 강세",
- "ratioText": "상승 베팅이 하락의 4.6배 — 평소보다 훨씬 강세",
+ "ratioText": "상승 베팅이 하락의 6.0배 — 평소보다 훨씬 강세",
  "buckets": [
   {
-   "strike": 281.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 292.7,
+   "callOi": 915,
+   "putOi": 5419
   },
   {
-   "strike": 300.8,
-   "callOi": 1,
-   "putOi": 0
+   "strike": 312.9,
+   "callOi": 5527,
+   "putOi": 15493
   },
   {
-   "strike": 320.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 333.1,
+   "callOi": 3186,
+   "putOi": 9897
   },
   {
-   "strike": 339.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 353.3,
+   "callOi": 9001,
+   "putOi": 5181
   },
   {
-   "strike": 359.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 373.5,
+   "callOi": 3561,
+   "putOi": 2560
   },
   {
-   "strike": 378.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 393.7,
+   "callOi": 11310,
+   "putOi": 6097
   },
   {
-   "strike": 397.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 413.8,
+   "callOi": 4248,
+   "putOi": 1094
   }
  ],
- "maxPain": 540.0,
+ "maxPain": 340.0,
  "trend": [
-  {
-   "date": "2026-10-20",
-   "score": 25,
-   "price": 433.42
-  },
   {
    "date": "2026-10-21",
    "score": 38,
@@ -194,6 +189,11 @@
    "date": "2026-12-01",
    "score": 100,
    "price": 339.65
+  },
+  {
+   "date": "2026-12-02",
+   "score": 100,
+   "price": 353.28
   }
  ]
 }

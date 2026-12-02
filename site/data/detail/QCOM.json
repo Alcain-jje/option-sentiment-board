@@ -1,55 +1,50 @@
 {
  "ticker": "QCOM",
  "name": "퀄컴",
- "price": 170.73,
- "dataAsOf": "2026-12-01",
- "score": 27,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 0.7배 — 약세 우위",
+ "price": 168.06,
+ "dataAsOf": "2026-12-02",
+ "score": 3,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 1.1배 — 평소보다 뚜렷한 약세",
  "buckets": [
   {
-   "strike": 141.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 139.2,
+   "callOi": 1243,
+   "putOi": 22230
   },
   {
-   "strike": 151.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 148.9,
+   "callOi": 3700,
+   "putOi": 24619
   },
   {
-   "strike": 161.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 158.5,
+   "callOi": 10052,
+   "putOi": 20972
   },
   {
-   "strike": 170.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 168.1,
+   "callOi": 30398,
+   "putOi": 26178
   },
   {
-   "strike": 180.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 177.7,
+   "callOi": 29900,
+   "putOi": 14789
   },
   {
-   "strike": 190.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 187.3,
+   "callOi": 31243,
+   "putOi": 8749
   },
   {
-   "strike": 200.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 196.9,
+   "callOi": 54861,
+   "putOi": 23187
   }
  ],
- "maxPain": 340.0,
+ "maxPain": 175.0,
  "trend": [
-  {
-   "date": "2026-10-20",
-   "score": 81,
-   "price": 175.71
-  },
   {
    "date": "2026-10-21",
    "score": 79,
@@ -194,6 +189,11 @@
    "date": "2026-12-01",
    "score": 27,
    "price": 170.73
+  },
+  {
+   "date": "2026-12-02",
+   "score": 3,
+   "price": 168.06
   }
  ]
 }

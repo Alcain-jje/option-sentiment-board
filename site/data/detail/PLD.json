@@ -1,55 +1,50 @@
 {
  "ticker": "PLD",
  "name": "프로로지스",
- "price": 126.68,
- "dataAsOf": "2026-12-01",
- "score": 68,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 1.3배 — 강세 우위",
+ "price": 128.17,
+ "dataAsOf": "2026-12-02",
+ "score": 2,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 6.1배 — 평소보다 뚜렷한 약세",
  "buckets": [
   {
-   "strike": 105.0,
+   "strike": 106.2,
    "callOi": 27,
-   "putOi": 0
+   "putOi": 521
   },
   {
-   "strike": 112.2,
-   "callOi": 5,
-   "putOi": 0
+   "strike": 113.5,
+   "callOi": 248,
+   "putOi": 3016
   },
   {
-   "strike": 119.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 120.8,
+   "callOi": 2162,
+   "putOi": 2938
   },
   {
-   "strike": 126.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 128.2,
+   "callOi": 3775,
+   "putOi": 4135
   },
   {
-   "strike": 133.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 135.5,
+   "callOi": 2712,
+   "putOi": 743
   },
   {
-   "strike": 141.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 142.8,
+   "callOi": 3295,
+   "putOi": 510
   },
   {
-   "strike": 148.4,
-   "callOi": 0,
+   "strike": 150.1,
+   "callOi": 2057,
    "putOi": 331
   }
  ],
- "maxPain": 150.0,
+ "maxPain": 125.0,
  "trend": [
-  {
-   "date": "2026-09-22",
-   "score": 22,
-   "price": 135.88
-  },
   {
    "date": "2026-09-23",
    "score": 22,
@@ -194,6 +189,11 @@
    "date": "2026-12-01",
    "score": 68,
    "price": 126.68
+  },
+  {
+   "date": "2026-12-02",
+   "score": 2,
+   "price": 128.17
   }
  ]
 }

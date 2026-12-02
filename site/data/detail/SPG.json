@@ -1,55 +1,50 @@
 {
  "ticker": "SPG",
  "name": "사이먼프로퍼티",
- "price": 233.24,
- "dataAsOf": "2026-12-01",
- "score": 80,
+ "price": 233.37,
+ "dataAsOf": "2026-12-02",
+ "score": 94,
  "label": "매우 강세",
- "ratioText": "상승 베팅이 하락의 5.2배 — 강세 우위",
+ "ratioText": "상승 베팅이 하락의 8.6배 — 평소보다 훨씬 강세",
  "buckets": [
   {
-   "strike": 193.3,
-   "callOi": 58,
-   "putOi": 0
+   "strike": 193.4,
+   "callOi": 643,
+   "putOi": 2192
   },
   {
-   "strike": 206.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 206.7,
+   "callOi": 1097,
+   "putOi": 1185
   },
   {
-   "strike": 219.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 220.0,
+   "callOi": 1339,
+   "putOi": 769
   },
   {
-   "strike": 233.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 233.4,
+   "callOi": 3486,
+   "putOi": 621
   },
   {
-   "strike": 246.6,
-   "callOi": 0,
+   "strike": 246.7,
+   "callOi": 948,
    "putOi": 1
   },
   {
-   "strike": 259.9,
-   "callOi": 0,
+   "strike": 260.0,
+   "callOi": 928,
    "putOi": 17
   },
   {
-   "strike": 273.2,
-   "callOi": 0,
+   "strike": 273.4,
+   "callOi": 371,
    "putOi": 10
   }
  ],
- "maxPain": 165.0,
+ "maxPain": 210.0,
  "trend": [
-  {
-   "date": "2026-08-29",
-   "score": 35,
-   "price": 214.56
-  },
   {
    "date": "2026-09-01",
    "score": 62,
@@ -194,6 +189,11 @@
    "date": "2026-12-01",
    "score": 80,
    "price": 233.24
+  },
+  {
+   "date": "2026-12-02",
+   "score": 94,
+   "price": 233.37
   }
  ]
 }
