@@ -1,55 +1,50 @@
 {
  "ticker": "NOC",
  "name": "노스럽그러먼",
- "price": 563.12,
- "dataAsOf": "2026-12-02",
- "score": 51,
- "label": "중립",
- "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+ "price": 585.6,
+ "dataAsOf": "2026-12-03",
+ "score": 75,
+ "label": "강세",
+ "ratioText": "상승 베팅이 하락의 1.3배 — 강세 우위",
  "buckets": [
   {
-   "strike": 466.6,
-   "callOi": 50,
-   "putOi": 819
+   "strike": 485.2,
+   "callOi": 272,
+   "putOi": 1408
   },
   {
-   "strike": 498.8,
-   "callOi": 557,
-   "putOi": 1209
+   "strike": 518.7,
+   "callOi": 809,
+   "putOi": 2341
   },
   {
-   "strike": 530.9,
-   "callOi": 774,
-   "putOi": 2274
+   "strike": 552.1,
+   "callOi": 1052,
+   "putOi": 561
   },
   {
-   "strike": 563.1,
-   "callOi": 1195,
-   "putOi": 516
+   "strike": 585.6,
+   "callOi": 1882,
+   "putOi": 150
   },
   {
-   "strike": 595.3,
-   "callOi": 1760,
-   "putOi": 98
+   "strike": 619.1,
+   "callOi": 710,
+   "putOi": 17
   },
   {
-   "strike": 627.5,
-   "callOi": 532,
-   "putOi": 47
+   "strike": 652.5,
+   "callOi": 641,
+   "putOi": 101
   },
   {
-   "strike": 659.7,
-   "callOi": 325,
-   "putOi": 62
+   "strike": 686.0,
+   "callOi": 443,
+   "putOi": 27
   }
  ],
  "maxPain": 530.0,
  "trend": [
-  {
-   "date": "2026-10-21",
-   "score": 62,
-   "price": NaN
-  },
   {
    "date": "2026-10-22",
    "score": 65,
@@ -194,6 +189,11 @@
    "date": "2026-12-02",
    "score": 51,
    "price": 563.12
+  },
+  {
+   "date": "2026-12-03",
+   "score": 75,
+   "price": 585.6
   }
  ]
 }

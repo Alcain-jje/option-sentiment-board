@@ -1,55 +1,50 @@
 {
  "ticker": "CSCO",
  "name": "시스코",
- "price": 101.51,
- "dataAsOf": "2026-12-02",
- "score": 16,
- "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 1.0배 — 약세 우위",
+ "price": 109.03,
+ "dataAsOf": "2026-12-03",
+ "score": 94,
+ "label": "매우 강세",
+ "ratioText": "상승 베팅이 하락의 4.0배 — 평소보다 훨씬 강세",
  "buckets": [
   {
-   "strike": 84.1,
-   "callOi": 10351,
-   "putOi": 28746
+   "strike": 90.3,
+   "callOi": 16688,
+   "putOi": 52731
   },
   {
-   "strike": 89.9,
-   "callOi": 16335,
-   "putOi": 51937
+   "strike": 96.6,
+   "callOi": 19241,
+   "putOi": 21089
   },
   {
-   "strike": 95.7,
-   "callOi": 18469,
-   "putOi": 20626
+   "strike": 102.8,
+   "callOi": 43345,
+   "putOi": 31579
   },
   {
-   "strike": 101.5,
-   "callOi": 25317,
-   "putOi": 17731
+   "strike": 109.0,
+   "callOi": 17776,
+   "putOi": 8972
   },
   {
-   "strike": 107.3,
-   "callOi": 35598,
-   "putOi": 22977
+   "strike": 115.3,
+   "callOi": 17178,
+   "putOi": 4477
   },
   {
-   "strike": 113.1,
-   "callOi": 17049,
-   "putOi": 4480
-  },
-  {
-   "strike": 118.9,
-   "callOi": 20543,
+   "strike": 121.5,
+   "callOi": 20541,
    "putOi": 3002
+  },
+  {
+   "strike": 127.7,
+   "callOi": 19939,
+   "putOi": 534
   }
  ],
  "maxPain": 95.0,
  "trend": [
-  {
-   "date": "2026-10-21",
-   "score": 36,
-   "price": 107.26
-  },
   {
    "date": "2026-10-22",
    "score": 5,
@@ -194,6 +189,11 @@
    "date": "2026-12-02",
    "score": 16,
    "price": 101.51
+  },
+  {
+   "date": "2026-12-03",
+   "score": 94,
+   "price": 109.03
   }
  ]
 }

@@ -1,55 +1,50 @@
 {
  "ticker": "TWLO",
  "name": "트윌리오",
- "price": 192.14,
- "dataAsOf": "2026-12-02",
- "score": 25,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 1.2배 — 약세 우위",
+ "price": 192.5,
+ "dataAsOf": "2026-12-03",
+ "score": 4,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 1.9배 — 평소보다 뚜렷한 약세",
  "buckets": [
   {
-   "strike": 159.2,
+   "strike": 159.5,
    "callOi": 508,
-   "putOi": 818
+   "putOi": 829
   },
   {
-   "strike": 170.2,
+   "strike": 170.5,
    "callOi": 1494,
-   "putOi": 3591
+   "putOi": 4200
   },
   {
-   "strike": 181.2,
-   "callOi": 862,
-   "putOi": 3018
+   "strike": 181.5,
+   "callOi": 861,
+   "putOi": 3576
   },
   {
-   "strike": 192.1,
-   "callOi": 2730,
-   "putOi": 2655
+   "strike": 192.5,
+   "callOi": 2890,
+   "putOi": 2745
   },
   {
-   "strike": 203.1,
-   "callOi": 2313,
-   "putOi": 1351
+   "strike": 203.5,
+   "callOi": 2296,
+   "putOi": 1401
   },
   {
-   "strike": 214.1,
-   "callOi": 2174,
+   "strike": 214.5,
+   "callOi": 2424,
    "putOi": 1058
   },
   {
-   "strike": 225.1,
-   "callOi": 3396,
-   "putOi": 1848
+   "strike": 225.5,
+   "callOi": 3388,
+   "putOi": 1836
   }
  ],
  "maxPain": 190.0,
  "trend": [
-  {
-   "date": "2026-10-21",
-   "score": 47,
-   "price": NaN
-  },
   {
    "date": "2026-10-22",
    "score": 45,
@@ -194,6 +189,11 @@
    "date": "2026-12-02",
    "score": 25,
    "price": 192.14
+  },
+  {
+   "date": "2026-12-03",
+   "score": 4,
+   "price": 192.5
   }
  ]
 }

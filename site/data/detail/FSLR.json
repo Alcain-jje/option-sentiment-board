@@ -1,55 +1,50 @@
 {
  "ticker": "FSLR",
  "name": "퍼스트솔라",
- "price": 153.82,
- "dataAsOf": "2026-12-02",
- "score": 16,
- "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 1.0배 — 약세 우위",
+ "price": 153.34,
+ "dataAsOf": "2026-12-03",
+ "score": 31,
+ "label": "약세",
+ "ratioText": "하락 베팅이 상승의 0.8배 — 약세 우위",
  "buckets": [
   {
-   "strike": 127.5,
+   "strike": 127.1,
    "callOi": 916,
-   "putOi": 7442
+   "putOi": 7467
   },
   {
-   "strike": 136.2,
-   "callOi": 1369,
-   "putOi": 14956
+   "strike": 135.8,
+   "callOi": 1368,
+   "putOi": 15140
   },
   {
-   "strike": 145.0,
-   "callOi": 2460,
-   "putOi": 11410
+   "strike": 144.6,
+   "callOi": 2265,
+   "putOi": 11573
   },
   {
-   "strike": 153.8,
-   "callOi": 7790,
-   "putOi": 14506
+   "strike": 153.3,
+   "callOi": 8485,
+   "putOi": 15231
   },
   {
-   "strike": 162.6,
-   "callOi": 10149,
-   "putOi": 11041
+   "strike": 162.1,
+   "callOi": 9176,
+   "putOi": 11110
   },
   {
-   "strike": 171.4,
-   "callOi": 17516,
-   "putOi": 7506
+   "strike": 170.9,
+   "callOi": 17788,
+   "putOi": 7322
   },
   {
-   "strike": 180.2,
-   "callOi": 6859,
-   "putOi": 9551
+   "strike": 179.6,
+   "callOi": 6865,
+   "putOi": 9536
   }
  ],
  "maxPain": 170.0,
  "trend": [
-  {
-   "date": "2026-10-21",
-   "score": 59,
-   "price": NaN
-  },
   {
    "date": "2026-10-22",
    "score": 12,
@@ -194,6 +189,11 @@
    "date": "2026-12-02",
    "score": 16,
    "price": 153.82
+  },
+  {
+   "date": "2026-12-03",
+   "score": 31,
+   "price": 153.34
   }
  ]
 }

@@ -1,55 +1,50 @@
 {
  "ticker": "FDX",
  "name": "페덱스",
- "price": 324.73,
- "dataAsOf": "2026-12-02",
- "score": 84,
- "label": "매우 강세",
- "ratioText": "상승 베팅이 하락의 1.8배 — 강세 우위",
+ "price": 325.37,
+ "dataAsOf": "2026-12-03",
+ "score": 76,
+ "label": "강세",
+ "ratioText": "상승 베팅이 하락의 1.5배 — 강세 우위",
  "buckets": [
   {
-   "strike": 269.1,
-   "callOi": 102,
-   "putOi": 1699
+   "strike": 269.6,
+   "callOi": 86,
+   "putOi": 715
   },
   {
-   "strike": 287.6,
+   "strike": 288.2,
    "callOi": 593,
-   "putOi": 4038
+   "putOi": 4022
   },
   {
-   "strike": 306.2,
-   "callOi": 2104,
-   "putOi": 3860
+   "strike": 306.8,
+   "callOi": 2117,
+   "putOi": 3891
   },
   {
-   "strike": 324.7,
-   "callOi": 6816,
-   "putOi": 1827
+   "strike": 325.4,
+   "callOi": 6904,
+   "putOi": 1902
   },
   {
-   "strike": 343.3,
-   "callOi": 5487,
-   "putOi": 160
+   "strike": 344.0,
+   "callOi": 5252,
+   "putOi": 172
   },
   {
-   "strike": 361.8,
-   "callOi": 865,
+   "strike": 362.6,
+   "callOi": 864,
    "putOi": 68
   },
   {
-   "strike": 380.4,
-   "callOi": 142,
-   "putOi": 147
+   "strike": 381.1,
+   "callOi": 421,
+   "putOi": 158
   }
  ],
  "maxPain": 310.0,
  "trend": [
-  {
-   "date": "2026-10-21",
-   "score": 14,
-   "price": NaN
-  },
   {
    "date": "2026-10-22",
    "score": 100,
@@ -194,6 +189,11 @@
    "date": "2026-12-02",
    "score": 84,
    "price": 324.73
+  },
+  {
+   "date": "2026-12-03",
+   "score": 76,
+   "price": 325.37
   }
  ]
 }
