@@ -1,55 +1,50 @@
 {
  "ticker": "FCX",
  "name": "프리포트맥모란",
- "price": 53.83,
- "dataAsOf": "2026-12-03",
- "score": 67,
+ "price": 53.82,
+ "dataAsOf": "2026-12-04",
+ "score": 69,
  "label": "강세",
  "ratioText": "상승 베팅이 하락의 1.9배 — 강세 우위",
  "buckets": [
   {
    "strike": 44.6,
-   "callOi": 6199,
-   "putOi": 30386
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 47.7,
-   "callOi": 3738,
-   "putOi": 18556
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 50.8,
-   "callOi": 24274,
-   "putOi": 31828
+   "strike": 50.7,
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 53.8,
-   "callOi": 41958,
-   "putOi": 33368
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 56.9,
-   "callOi": 13536,
-   "putOi": 2763
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 60.0,
-   "callOi": 42893,
-   "putOi": 27802
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 63.1,
-   "callOi": 5903,
-   "putOi": 3319
+   "strike": 63.0,
+   "callOi": 0,
+   "putOi": 0
   }
  ],
- "maxPain": 55.0,
+ "maxPain": 20.0,
  "trend": [
-  {
-   "date": "2026-10-22",
-   "score": 0,
-   "price": NaN
-  },
   {
    "date": "2026-10-23",
    "score": 25,
@@ -194,6 +189,11 @@
    "date": "2026-12-03",
    "score": 67,
    "price": 53.83
+  },
+  {
+   "date": "2026-12-04",
+   "score": 69,
+   "price": 53.82
   }
  ]
 }

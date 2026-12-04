@@ -1,55 +1,50 @@
 {
  "ticker": "COST",
  "name": "코스트코",
- "price": 1095.36,
- "dataAsOf": "2026-12-03",
+ "price": 1095.26,
+ "dataAsOf": "2026-12-04",
  "score": 12,
  "label": "매우 약세",
  "ratioText": "하락 베팅이 상승의 2.0배 — 약세 우위",
  "buckets": [
   {
-   "strike": 907.6,
-   "callOi": 4603,
-   "putOi": 10247
+   "strike": 907.5,
+   "callOi": 1019,
+   "putOi": 236
   },
   {
-   "strike": 970.2,
-   "callOi": 9644,
-   "putOi": 19460
+   "strike": 970.1,
+   "callOi": 771,
+   "putOi": 50
   },
   {
-   "strike": 1032.8,
-   "callOi": 8743,
-   "putOi": 14678
+   "strike": 1032.7,
+   "callOi": 1,
+   "putOi": 0
   },
   {
-   "strike": 1095.4,
-   "callOi": 16162,
-   "putOi": 13159
+   "strike": 1095.3,
+   "callOi": 846,
+   "putOi": 294
   },
   {
-   "strike": 1158.0,
-   "callOi": 11512,
-   "putOi": 977
+   "strike": 1157.8,
+   "callOi": 1252,
+   "putOi": 355
   },
   {
-   "strike": 1220.5,
-   "callOi": 6942,
-   "putOi": 266
+   "strike": 1220.4,
+   "callOi": 1034,
+   "putOi": 150
   },
   {
-   "strike": 1283.1,
-   "callOi": 3983,
-   "putOi": 22
+   "strike": 1283.0,
+   "callOi": 1964,
+   "putOi": 21
   }
  ],
- "maxPain": 1020.0,
+ "maxPain": 800.0,
  "trend": [
-  {
-   "date": "2026-10-22",
-   "score": 97,
-   "price": 1018.21
-  },
   {
    "date": "2026-10-23",
    "score": 21,
@@ -194,6 +189,11 @@
    "date": "2026-12-03",
    "score": 12,
    "price": 1095.36
+  },
+  {
+   "date": "2026-12-04",
+   "score": 12,
+   "price": 1095.26
   }
  ]
 }

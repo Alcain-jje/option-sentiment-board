@@ -1,40 +1,40 @@
 {
  "ticker": "CSX",
  "name": "CSX",
- "price": 52.67,
- "dataAsOf": "2026-12-03",
- "score": 9,
+ "price": 52.68,
+ "dataAsOf": "2026-12-04",
+ "score": 10,
  "label": "매우 약세",
  "ratioText": "하락 베팅이 상승의 0.9배 — 평소보다 뚜렷한 약세",
  "buckets": [
   {
    "strike": 43.6,
-   "callOi": 6158,
-   "putOi": 7375
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 46.7,
-   "callOi": 1173,
-   "putOi": 4762
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 49.7,
-   "callOi": 3725,
-   "putOi": 5965
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 52.7,
-   "callOi": 16757,
-   "putOi": 2898
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 55.7,
-   "callOi": 25300,
-   "putOi": 1131
+   "callOi": 60,
+   "putOi": 0
   },
   {
    "strike": 58.7,
-   "callOi": 20900,
+   "callOi": 0,
    "putOi": 0
   },
   {
@@ -43,13 +43,8 @@
    "putOi": 0
   }
  ],
- "maxPain": 47.5,
+ "maxPain": 32.5,
  "trend": [
-  {
-   "date": "2026-10-22",
-   "score": 95,
-   "price": NaN
-  },
   {
    "date": "2026-10-23",
    "score": 40,
@@ -194,6 +189,11 @@
    "date": "2026-12-03",
    "score": 9,
    "price": 52.67
+  },
+  {
+   "date": "2026-12-04",
+   "score": 10,
+   "price": 52.68
   }
  ]
 }

@@ -1,55 +1,50 @@
 {
  "ticker": "WFC",
  "name": "웰스파고",
- "price": 81.15,
- "dataAsOf": "2026-12-03",
+ "price": 81.06,
+ "dataAsOf": "2026-12-04",
  "score": 25,
  "label": "약세",
  "ratioText": "하락 베팅이 상승의 1.2배 — 약세 우위",
  "buckets": [
   {
    "strike": 67.2,
-   "callOi": 2131,
-   "putOi": 33479
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 71.9,
-   "callOi": 7671,
-   "putOi": 48810
+   "strike": 71.8,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 76.5,
-   "callOi": 6819,
-   "putOi": 53793
+   "strike": 76.4,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 81.2,
-   "callOi": 26204,
-   "putOi": 105556
+   "strike": 81.1,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 85.8,
-   "callOi": 63955,
-   "putOi": 29105
+   "strike": 85.7,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 90.4,
-   "callOi": 40229,
-   "putOi": 4971
+   "strike": 90.3,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 95.1,
-   "callOi": 14710,
-   "putOi": 114
+   "strike": 95.0,
+   "callOi": 0,
+   "putOi": 0
   }
  ],
- "maxPain": 82.5,
+ "maxPain": 110.0,
  "trend": [
-  {
-   "date": "2026-10-22",
-   "score": 62,
-   "price": 83.01
-  },
   {
    "date": "2026-10-23",
    "score": 29,
@@ -194,6 +189,11 @@
    "date": "2026-12-03",
    "score": 25,
    "price": 81.15
+  },
+  {
+   "date": "2026-12-04",
+   "score": 25,
+   "price": 81.06
   }
  ]
 }

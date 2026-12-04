@@ -1,55 +1,50 @@
 {
  "ticker": "AIG",
  "name": "AIG",
- "price": 79.62,
- "dataAsOf": "2026-12-03",
- "score": 6,
+ "price": 79.56,
+ "dataAsOf": "2026-12-04",
+ "score": 2,
  "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 1.9배 — 평소보다 뚜렷한 약세",
+ "ratioText": "하락 베팅이 상승의 2.0배 — 평소보다 뚜렷한 약세",
  "buckets": [
   {
-   "strike": 66.0,
-   "callOi": 643,
-   "putOi": 2799
+   "strike": 65.9,
+   "callOi": 534,
+   "putOi": 0
   },
   {
    "strike": 70.5,
-   "callOi": 187,
-   "putOi": 4065
+   "callOi": 4,
+   "putOi": 1
   },
   {
-   "strike": 75.1,
-   "callOi": 3175,
-   "putOi": 4610
+   "strike": 75.0,
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 79.6,
-   "callOi": 2029,
-   "putOi": 2598
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 84.2,
-   "callOi": 3490,
-   "putOi": 859
+   "strike": 84.1,
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 88.7,
-   "callOi": 4059,
+   "callOi": 0,
    "putOi": 5
   },
   {
-   "strike": 93.3,
-   "callOi": 972,
+   "strike": 93.2,
+   "callOi": 0,
    "putOi": 41
   }
  ],
- "maxPain": 75.0,
+ "maxPain": 65.0,
  "trend": [
-  {
-   "date": "2026-10-22",
-   "score": 82,
-   "price": NaN
-  },
   {
    "date": "2026-10-23",
    "score": 59,
@@ -194,6 +189,11 @@
    "date": "2026-12-03",
    "score": 6,
    "price": 79.62
+  },
+  {
+   "date": "2026-12-04",
+   "score": 2,
+   "price": 79.56
   }
  ]
 }

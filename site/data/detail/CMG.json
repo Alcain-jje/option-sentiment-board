@@ -1,55 +1,50 @@
 {
  "ticker": "CMG",
  "name": "치폴레",
- "price": 38.58,
- "dataAsOf": "2026-12-03",
- "score": 31,
+ "price": 38.6,
+ "dataAsOf": "2026-12-04",
+ "score": 34,
  "label": "약세",
  "ratioText": "하락 베팅이 상승의 0.8배 — 약세 우위",
  "buckets": [
   {
    "strike": 32.0,
-   "callOi": 10646,
-   "putOi": 24640
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 34.2,
-   "callOi": 15333,
-   "putOi": 16844
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 36.4,
-   "callOi": 20527,
-   "putOi": 17620
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 38.6,
-   "callOi": 47567,
-   "putOi": 10556
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 40.8,
-   "callOi": 29275,
-   "putOi": 3026
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 43.0,
-   "callOi": 10305,
-   "putOi": 128
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 45.2,
-   "callOi": 12656,
-   "putOi": 1518
+   "callOi": 0,
+   "putOi": 0
   }
  ],
- "maxPain": 36.0,
+ "maxPain": 64.2,
  "trend": [
-  {
-   "date": "2026-10-22",
-   "score": 61,
-   "price": 28.14
-  },
   {
    "date": "2026-10-23",
    "score": 8,
@@ -194,6 +189,11 @@
    "date": "2026-12-03",
    "score": 31,
    "price": 38.58
+  },
+  {
+   "date": "2026-12-04",
+   "score": 34,
+   "price": 38.6
   }
  ]
 }

@@ -1,55 +1,50 @@
 {
  "ticker": "NKE",
  "name": "나이키",
- "price": 36.08,
- "dataAsOf": "2026-12-03",
- "score": 0,
+ "price": 36.07,
+ "dataAsOf": "2026-12-04",
+ "score": 1,
  "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 2.1배 — 평소보다 뚜렷한 약세",
+ "ratioText": "하락 베팅이 상승의 2.0배 — 평소보다 뚜렷한 약세",
  "buckets": [
   {
    "strike": 29.9,
-   "callOi": 4103,
-   "putOi": 25145
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 32.0,
-   "callOi": 4779,
-   "putOi": 47415
+   "strike": 31.9,
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 34.0,
-   "callOi": 22425,
-   "putOi": 74529
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 36.1,
-   "callOi": 23066,
-   "putOi": 29066
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 38.1,
-   "callOi": 45755,
-   "putOi": 19034
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 40.2,
-   "callOi": 72497,
-   "putOi": 45917
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 42.3,
-   "callOi": 30493,
-   "putOi": 14877
+   "callOi": 0,
+   "putOi": 0
   }
  ],
- "maxPain": 39.0,
+ "maxPain": 115.0,
  "trend": [
-  {
-   "date": "2026-10-22",
-   "score": 45,
-   "price": 38.32
-  },
   {
    "date": "2026-10-23",
    "score": 17,
@@ -194,6 +189,11 @@
    "date": "2026-12-03",
    "score": 0,
    "price": 36.08
+  },
+  {
+   "date": "2026-12-04",
+   "score": 1,
+   "price": 36.07
   }
  ]
 }
