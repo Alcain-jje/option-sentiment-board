@@ -1,55 +1,50 @@
 {
  "ticker": "ETN",
  "name": "이튼",
- "price": 356.01,
- "dataAsOf": "2026-12-04",
- "score": 33,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 1.7배 — 약세 우위",
+ "price": 342.78,
+ "dataAsOf": "2026-12-05",
+ "score": 15,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 2.5배 — 약세 우위",
  "buckets": [
   {
-   "strike": 295.0,
-   "callOi": 1,
-   "putOi": 0
+   "strike": 284.0,
+   "callOi": 85,
+   "putOi": 2049
   },
   {
-   "strike": 315.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 303.6,
+   "callOi": 399,
+   "putOi": 6778
   },
   {
-   "strike": 335.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 323.2,
+   "callOi": 847,
+   "putOi": 2586
   },
   {
-   "strike": 356.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 342.8,
+   "callOi": 1944,
+   "putOi": 4073
   },
   {
-   "strike": 376.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 362.4,
+   "callOi": 2916,
+   "putOi": 2177
   },
   {
-   "strike": 396.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 382.0,
+   "callOi": 2008,
+   "putOi": 3975
   },
   {
-   "strike": 417.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 401.5,
+   "callOi": 3427,
+   "putOi": 1238
   }
  ],
- "maxPain": 470.0,
+ "maxPain": 370.0,
  "trend": [
-  {
-   "date": "2026-10-23",
-   "score": 97,
-   "price": 366.11
-  },
   {
    "date": "2026-10-27",
    "score": 61,
@@ -194,6 +189,11 @@
    "date": "2026-12-04",
    "score": 33,
    "price": 356.01
+  },
+  {
+   "date": "2026-12-05",
+   "score": 15,
+   "price": 342.78
   }
  ]
 }

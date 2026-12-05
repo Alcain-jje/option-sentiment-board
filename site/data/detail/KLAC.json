@@ -1,55 +1,50 @@
 {
  "ticker": "KLAC",
  "name": "KLA",
- "price": 154.29,
- "dataAsOf": "2026-12-04",
- "score": 95,
- "label": "매우 강세",
- "ratioText": "상승 베팅이 하락의 2.3배 — 평소보다 훨씬 강세",
+ "price": 145.65,
+ "dataAsOf": "2026-12-05",
+ "score": 36,
+ "label": "약세",
+ "ratioText": "하락 베팅이 상승의 1.6배 — 약세 우위",
  "buckets": [
   {
-   "strike": 127.8,
-   "callOi": 243,
-   "putOi": 0
+   "strike": 120.7,
+   "callOi": 1219,
+   "putOi": 5757
   },
   {
-   "strike": 136.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 129.0,
+   "callOi": 2548,
+   "putOi": 12217
   },
   {
-   "strike": 145.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 137.3,
+   "callOi": 3308,
+   "putOi": 13739
   },
   {
-   "strike": 154.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 145.6,
+   "callOi": 8904,
+   "putOi": 6791
   },
   {
-   "strike": 163.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 154.0,
+   "callOi": 11443,
+   "putOi": 13776
   },
   {
-   "strike": 171.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 162.3,
+   "callOi": 15926,
+   "putOi": 9793
   },
   {
-   "strike": 180.7,
-   "callOi": 0,
-   "putOi": 48
+   "strike": 170.6,
+   "callOi": 4918,
+   "putOi": 4183
   }
  ],
- "maxPain": 660.0,
+ "maxPain": 160.0,
  "trend": [
-  {
-   "date": "2026-10-23",
-   "score": 3,
-   "price": 145.61
-  },
   {
    "date": "2026-10-27",
    "score": 72,
@@ -194,6 +189,11 @@
    "date": "2026-12-04",
    "score": 95,
    "price": 154.29
+  },
+  {
+   "date": "2026-12-05",
+   "score": 36,
+   "price": 145.65
   }
  ]
 }

@@ -1,55 +1,50 @@
 {
  "ticker": "AAL",
  "name": "아메리칸항공",
- "price": 12.55,
- "dataAsOf": "2026-12-04",
- "score": 76,
+ "price": 12.26,
+ "dataAsOf": "2026-12-05",
+ "score": 70,
  "label": "강세",
- "ratioText": "상승 베팅이 하락의 1.5배 — 강세 우위",
+ "ratioText": "상승 베팅이 하락의 1.3배 — 강세 우위",
  "buckets": [
   {
-   "strike": 10.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 10.2,
+   "callOi": 8500,
+   "putOi": 115892
   },
   {
-   "strike": 11.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 10.9,
+   "callOi": 1492,
+   "putOi": 21769
   },
   {
-   "strike": 11.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 11.6,
+   "callOi": 181,
+   "putOi": 4643
   },
   {
-   "strike": 12.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 12.3,
+   "callOi": 25468,
+   "putOi": 104304
   },
   {
-   "strike": 13.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 13.0,
+   "callOi": 32482,
+   "putOi": 24601
   },
   {
-   "strike": 14.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 13.7,
+   "callOi": 53815,
+   "putOi": 8182
   },
   {
-   "strike": 14.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 14.4,
+   "callOi": 2445,
+   "putOi": 28
   }
  ],
- "maxPain": 21.0,
+ "maxPain": 13.0,
  "trend": [
-  {
-   "date": "2026-10-23",
-   "score": 7,
-   "price": 12.11
-  },
   {
    "date": "2026-10-27",
    "score": 82,
@@ -194,6 +189,11 @@
    "date": "2026-12-04",
    "score": 76,
    "price": 12.55
+  },
+  {
+   "date": "2026-12-05",
+   "score": 70,
+   "price": 12.26
   }
  ]
 }

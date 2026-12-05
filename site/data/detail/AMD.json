@@ -1,55 +1,50 @@
 {
  "ticker": "AMD",
  "name": "AMD",
- "price": 490.43,
- "dataAsOf": "2026-12-04",
- "score": 97,
- "label": "매우 강세",
- "ratioText": "상승 베팅이 하락의 1.8배 — 평소보다 훨씬 강세",
+ "price": 451.14,
+ "dataAsOf": "2026-12-05",
+ "score": 28,
+ "label": "약세",
+ "ratioText": "하락 베팅이 상승의 0.9배 — 약세 우위",
  "buckets": [
   {
-   "strike": 406.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 373.8,
+   "callOi": 12393,
+   "putOi": 35677
   },
   {
-   "strike": 434.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 399.6,
+   "callOi": 21315,
+   "putOi": 58323
   },
   {
-   "strike": 462.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 425.4,
+   "callOi": 14616,
+   "putOi": 25646
   },
   {
-   "strike": 490.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 451.1,
+   "callOi": 30447,
+   "putOi": 44302
   },
   {
-   "strike": 518.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 476.9,
+   "callOi": 31065,
+   "putOi": 22960
   },
   {
-   "strike": 546.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 502.7,
+   "callOi": 58649,
+   "putOi": 31103
   },
   {
-   "strike": 574.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 528.5,
+   "callOi": 42684,
+   "putOi": 18260
   }
  ],
- "maxPain": 5.0,
+ "maxPain": 390.0,
  "trend": [
-  {
-   "date": "2026-10-23",
-   "score": 59,
-   "price": 516.79
-  },
   {
    "date": "2026-10-27",
    "score": 76,
@@ -194,6 +189,11 @@
    "date": "2026-12-04",
    "score": 97,
    "price": 490.43
+  },
+  {
+   "date": "2026-12-05",
+   "score": 28,
+   "price": 451.14
   }
  ]
 }

@@ -1,55 +1,50 @@
 {
  "ticker": "OXY",
  "name": "옥시덴탈",
- "price": 55.0,
- "dataAsOf": "2026-12-04",
- "score": 11,
- "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 0.6배 — 약세 우위",
+ "price": 54.56,
+ "dataAsOf": "2026-12-05",
+ "score": 56,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 45.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 45.2,
+   "callOi": 6494,
+   "putOi": 11569
   },
   {
-   "strike": 48.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 48.3,
+   "callOi": 3376,
+   "putOi": 6738
   },
   {
-   "strike": 51.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 51.4,
+   "callOi": 15893,
+   "putOi": 25819
   },
   {
-   "strike": 55.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 54.6,
+   "callOi": 17052,
+   "putOi": 15533
   },
   {
-   "strike": 58.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 57.7,
+   "callOi": 13445,
+   "putOi": 6266
   },
   {
-   "strike": 61.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 60.8,
+   "callOi": 49628,
+   "putOi": 17015
   },
   {
-   "strike": 64.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 63.9,
+   "callOi": 128274,
+   "putOi": 2460
   }
  ],
- "maxPain": 30.0,
+ "maxPain": 55.0,
  "trend": [
-  {
-   "date": "2026-10-23",
-   "score": 96,
-   "price": 64.17
-  },
   {
    "date": "2026-10-27",
    "score": 18,
@@ -194,6 +189,11 @@
    "date": "2026-12-04",
    "score": 11,
    "price": 55.0
+  },
+  {
+   "date": "2026-12-05",
+   "score": 56,
+   "price": 54.56
   }
  ]
 }

@@ -1,55 +1,50 @@
 {
  "ticker": "PG",
  "name": "P&G",
- "price": 175.15,
- "dataAsOf": "2026-12-04",
- "score": 22,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 0.8배 — 약세 우위",
+ "price": 175.88,
+ "dataAsOf": "2026-12-05",
+ "score": 5,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 1.3배 — 평소보다 뚜렷한 약세",
  "buckets": [
   {
-   "strike": 145.1,
-   "callOi": 0,
+   "strike": 145.7,
+   "callOi": 4572,
+   "putOi": 11747
+  },
+  {
+   "strike": 155.8,
+   "callOi": 28273,
+   "putOi": 21438
+  },
+  {
+   "strike": 165.8,
+   "callOi": 55035,
+   "putOi": 21367
+  },
+  {
+   "strike": 175.9,
+   "callOi": 33081,
+   "putOi": 2786
+  },
+  {
+   "strike": 185.9,
+   "callOi": 8776,
+   "putOi": 32
+  },
+  {
+   "strike": 196.0,
+   "callOi": 1487,
    "putOi": 1
   },
   {
-   "strike": 155.1,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": 165.1,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": 175.1,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": 185.2,
-   "callOi": 0,
-   "putOi": 10
-  },
-  {
-   "strike": 195.2,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": 205.2,
-   "callOi": 0,
+   "strike": 206.0,
+   "callOi": 83,
    "putOi": 0
   }
  ],
- "maxPain": 110.0,
+ "maxPain": 160.0,
  "trend": [
-  {
-   "date": "2026-10-23",
-   "score": 75,
-   "price": 161.02
-  },
   {
    "date": "2026-10-27",
    "score": 87,
@@ -194,6 +189,11 @@
    "date": "2026-12-04",
    "score": 22,
    "price": 175.15
+  },
+  {
+   "date": "2026-12-05",
+   "score": 5,
+   "price": 175.88
   }
  ]
 }

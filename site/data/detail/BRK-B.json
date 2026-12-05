@@ -1,55 +1,50 @@
 {
  "ticker": "BRK-B",
  "name": "버크셔해서웨이",
- "price": 574.46,
- "dataAsOf": "2026-12-04",
- "score": 27,
+ "price": 581.95,
+ "dataAsOf": "2026-12-05",
+ "score": 22,
  "label": "약세",
- "ratioText": "하락 베팅이 상승의 1.1배 — 약세 우위",
+ "ratioText": "하락 베팅이 상승의 1.3배 — 약세 우위",
  "buckets": [
   {
-   "strike": 476.0,
-   "callOi": 1,
-   "putOi": 0
+   "strike": 482.2,
+   "callOi": 5700,
+   "putOi": 20160
   },
   {
-   "strike": 508.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 515.4,
+   "callOi": 40349,
+   "putOi": 21493
   },
   {
-   "strike": 541.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 548.7,
+   "callOi": 25272,
+   "putOi": 16391
   },
   {
-   "strike": 574.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 582.0,
+   "callOi": 18092,
+   "putOi": 6884
   },
   {
-   "strike": 607.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 615.2,
+   "callOi": 23124,
+   "putOi": 291
   },
   {
-   "strike": 640.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 648.5,
+   "callOi": 2988,
+   "putOi": 3
   },
   {
-   "strike": 672.9,
-   "callOi": 0,
+   "strike": 681.7,
+   "callOi": 1638,
    "putOi": 0
   }
  ],
- "maxPain": 280.0,
+ "maxPain": 500.0,
  "trend": [
-  {
-   "date": "2026-10-23",
-   "score": 73,
-   "price": 542.19
-  },
   {
    "date": "2026-10-27",
    "score": 5,
@@ -194,6 +189,11 @@
    "date": "2026-12-04",
    "score": 27,
    "price": 574.46
+  },
+  {
+   "date": "2026-12-05",
+   "score": 22,
+   "price": 581.95
   }
  ]
 }

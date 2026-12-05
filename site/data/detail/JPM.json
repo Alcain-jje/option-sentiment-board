@@ -1,55 +1,50 @@
 {
  "ticker": "JPM",
  "name": "JP모건",
- "price": 320.91,
- "dataAsOf": "2026-12-04",
- "score": 2,
+ "price": 317.85,
+ "dataAsOf": "2026-12-05",
+ "score": 10,
  "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 1.7배 — 평소보다 뚜렷한 약세",
+ "ratioText": "하락 베팅이 상승의 1.2배 — 평소보다 뚜렷한 약세",
  "buckets": [
   {
-   "strike": 265.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 263.4,
+   "callOi": 2067,
+   "putOi": 16275
   },
   {
-   "strike": 284.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 281.5,
+   "callOi": 2394,
+   "putOi": 41555
   },
   {
-   "strike": 302.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 299.7,
+   "callOi": 6089,
+   "putOi": 21373
   },
   {
-   "strike": 320.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 317.9,
+   "callOi": 13787,
+   "putOi": 31543
   },
   {
-   "strike": 339.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 336.0,
+   "callOi": 35001,
+   "putOi": 18165
   },
   {
-   "strike": 357.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 354.2,
+   "callOi": 33591,
+   "putOi": 3981
   },
   {
-   "strike": 375.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 372.3,
+   "callOi": 23268,
+   "putOi": 778
   }
  ],
- "maxPain": 160.0,
+ "maxPain": 320.0,
  "trend": [
-  {
-   "date": "2026-10-23",
-   "score": 25,
-   "price": 331.58
-  },
   {
    "date": "2026-10-27",
    "score": 55,
@@ -194,6 +189,11 @@
    "date": "2026-12-04",
    "score": 2,
    "price": 320.91
+  },
+  {
+   "date": "2026-12-05",
+   "score": 10,
+   "price": 317.85
   }
  ]
 }

@@ -1,55 +1,50 @@
 {
  "ticker": "LOW",
  "name": "로우스",
- "price": 238.08,
- "dataAsOf": "2026-12-04",
- "score": 73,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 1.5배 — 강세 우위",
+ "price": 239.53,
+ "dataAsOf": "2026-12-05",
+ "score": 55,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 197.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 198.5,
+   "callOi": 1536,
+   "putOi": 6527
   },
   {
-   "strike": 210.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 212.2,
+   "callOi": 1942,
+   "putOi": 3215
   },
   {
-   "strike": 224.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 225.8,
+   "callOi": 6345,
+   "putOi": 4315
   },
   {
-   "strike": 238.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 239.5,
+   "callOi": 4267,
+   "putOi": 892
   },
   {
-   "strike": 251.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 253.2,
+   "callOi": 5740,
+   "putOi": 454
   },
   {
-   "strike": 265.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 266.9,
+   "callOi": 1085,
+   "putOi": 93
   },
   {
-   "strike": 278.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 280.6,
+   "callOi": 1785,
+   "putOi": 63
   }
  ],
- "maxPain": 140.0,
+ "maxPain": 220.0,
  "trend": [
-  {
-   "date": "2026-10-23",
-   "score": 61,
-   "price": 198.68
-  },
   {
    "date": "2026-10-27",
    "score": 83,
@@ -194,6 +189,11 @@
    "date": "2026-12-04",
    "score": 73,
    "price": 238.08
+  },
+  {
+   "date": "2026-12-05",
+   "score": 55,
+   "price": 239.53
   }
  ]
 }

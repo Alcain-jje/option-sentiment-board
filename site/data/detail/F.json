@@ -1,55 +1,50 @@
 {
  "ticker": "F",
  "name": "포드",
- "price": 11.32,
- "dataAsOf": "2026-12-04",
- "score": 17,
- "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 0.7배 — 약세 우위",
+ "price": 11.98,
+ "dataAsOf": "2026-12-05",
+ "score": 81,
+ "label": "매우 강세",
+ "ratioText": "상승 베팅이 하락의 2.9배 — 강세 우위",
  "buckets": [
   {
-   "strike": 9.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 9.9,
+   "callOi": 13297,
+   "putOi": 131271
   },
   {
-   "strike": 10.0,
-   "callOi": 7532,
-   "putOi": 28511
-  },
-  {
-   "strike": 10.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 10.6,
+   "callOi": 137,
+   "putOi": 2708
   },
   {
    "strike": 11.3,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 10365,
+   "putOi": 37091
   },
   {
    "strike": 12.0,
-   "callOi": 9105,
-   "putOi": 23457
+   "callOi": 81229,
+   "putOi": 127275
   },
   {
-   "strike": 12.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 12.7,
+   "callOi": 72020,
+   "putOi": 35557
   },
   {
    "strike": 13.3,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 5647,
+   "putOi": 6
+  },
+  {
+   "strike": 14.0,
+   "callOi": 39133,
+   "putOi": 3173
   }
  ],
- "maxPain": 11.82,
+ "maxPain": 12.0,
  "trend": [
-  {
-   "date": "2026-10-23",
-   "score": 4,
-   "price": 11.6
-  },
   {
    "date": "2026-10-27",
    "score": 70,
@@ -194,6 +189,11 @@
    "date": "2026-12-04",
    "score": 17,
    "price": 11.32
+  },
+  {
+   "date": "2026-12-05",
+   "score": 81,
+   "price": 11.98
   }
  ]
 }

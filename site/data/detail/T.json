@@ -1,55 +1,50 @@
 {
  "ticker": "T",
  "name": "AT&T",
- "price": 22.89,
- "dataAsOf": "2026-12-04",
- "score": 22,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 1.1배 — 약세 우위",
+ "price": 22.9,
+ "dataAsOf": "2026-12-05",
+ "score": 96,
+ "label": "매우 강세",
+ "ratioText": "상승 베팅이 하락의 4.6배 — 평소보다 훨씬 강세",
  "buckets": [
   {
    "strike": 19.0,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 390,
+   "putOi": 8332
   },
   {
    "strike": 20.3,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 13815,
+   "putOi": 26842
   },
   {
    "strike": 21.6,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 45156,
+   "putOi": 59177
   },
   {
    "strike": 22.9,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 59927,
+   "putOi": 25487
   },
   {
    "strike": 24.2,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 47630,
+   "putOi": 7232
   },
   {
    "strike": 25.5,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 77325,
+   "putOi": 27580
   },
   {
    "strike": 26.8,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 37978,
+   "putOi": 8850
   }
  ],
- "maxPain": 11.0,
+ "maxPain": 23.0,
  "trend": [
-  {
-   "date": "2026-10-23",
-   "score": 53,
-   "price": 20.93
-  },
   {
    "date": "2026-10-27",
    "score": 86,
@@ -194,6 +189,11 @@
    "date": "2026-12-04",
    "score": 22,
    "price": 22.89
+  },
+  {
+   "date": "2026-12-05",
+   "score": 96,
+   "price": 22.9
   }
  ]
 }

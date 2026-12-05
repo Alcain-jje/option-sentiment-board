@@ -1,55 +1,50 @@
 {
  "ticker": "MRK",
  "name": "머크",
- "price": 142.75,
- "dataAsOf": "2026-12-04",
- "score": 51,
- "label": "중립",
- "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+ "price": 144.56,
+ "dataAsOf": "2026-12-05",
+ "score": 35,
+ "label": "약세",
+ "ratioText": "하락 베팅이 상승의 0.5배 — 약세 우위",
  "buckets": [
   {
-   "strike": 118.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 119.8,
+   "callOi": 5980,
+   "putOi": 4812
   },
   {
-   "strike": 126.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 128.0,
+   "callOi": 7432,
+   "putOi": 16651
   },
   {
-   "strike": 134.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 136.3,
+   "callOi": 14160,
+   "putOi": 15830
   },
   {
-   "strike": 142.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 144.6,
+   "callOi": 12393,
+   "putOi": 6215
   },
   {
-   "strike": 150.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 152.8,
+   "callOi": 36085,
+   "putOi": 2045
   },
   {
-   "strike": 159.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 161.1,
+   "callOi": 13554,
+   "putOi": 191
   },
   {
-   "strike": 167.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 169.3,
+   "callOi": 19281,
+   "putOi": 4
   }
  ],
- "maxPain": 65.0,
+ "maxPain": 125.0,
  "trend": [
-  {
-   "date": "2026-10-23",
-   "score": 40,
-   "price": 145.27
-  },
   {
    "date": "2026-10-27",
    "score": 5,
@@ -194,6 +189,11 @@
    "date": "2026-12-04",
    "score": 51,
    "price": 142.75
+  },
+  {
+   "date": "2026-12-05",
+   "score": 35,
+   "price": 144.56
   }
  ]
 }

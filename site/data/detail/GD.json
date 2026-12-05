@@ -1,55 +1,50 @@
 {
  "ticker": "GD",
  "name": "제너럴다이내믹스",
- "price": 374.17,
- "dataAsOf": "2026-12-04",
- "score": 30,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 1.4배 — 약세 우위",
+ "price": 377.11,
+ "dataAsOf": "2026-12-05",
+ "score": 46,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 310.0,
-   "callOi": 59,
+   "strike": 312.5,
+   "callOi": 142,
+   "putOi": 752
+  },
+  {
+   "strike": 334.0,
+   "callOi": 1412,
+   "putOi": 912
+  },
+  {
+   "strike": 355.6,
+   "callOi": 895,
+   "putOi": 1699
+  },
+  {
+   "strike": 377.1,
+   "callOi": 1244,
+   "putOi": 638
+  },
+  {
+   "strike": 398.7,
+   "callOi": 1100,
+   "putOi": 43
+  },
+  {
+   "strike": 420.2,
+   "callOi": 1645,
+   "putOi": 272
+  },
+  {
+   "strike": 441.8,
+   "callOi": 966,
    "putOi": 0
-  },
-  {
-   "strike": 331.4,
-   "callOi": 1,
-   "putOi": 0
-  },
-  {
-   "strike": 352.8,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": 374.2,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": 395.6,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": 416.9,
-   "callOi": 0,
-   "putOi": 264
-  },
-  {
-   "strike": 438.3,
-   "callOi": 0,
-   "putOi": 8
   }
  ],
- "maxPain": 300.0,
+ "maxPain": 350.0,
  "trend": [
-  {
-   "date": "2026-10-22",
-   "score": 23,
-   "price": NaN
-  },
   {
    "date": "2026-10-23",
    "score": 24,
@@ -194,6 +189,11 @@
    "date": "2026-12-04",
    "score": 30,
    "price": 374.17
+  },
+  {
+   "date": "2026-12-05",
+   "score": 46,
+   "price": 377.11
   }
  ]
 }

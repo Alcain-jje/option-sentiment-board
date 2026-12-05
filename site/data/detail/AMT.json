@@ -1,55 +1,50 @@
 {
  "ticker": "AMT",
  "name": "아메리칸타워",
- "price": 184.57,
- "dataAsOf": "2026-12-01",
- "score": 100,
- "label": "매우 강세",
- "ratioText": "상승 베팅이 하락의 5.8배 — 평소보다 훨씬 강세",
+ "price": 187.78,
+ "dataAsOf": "2026-12-05",
+ "score": 62,
+ "label": "강세",
+ "ratioText": "상승 베팅이 하락의 1.5배 — 강세 우위",
  "buckets": [
   {
-   "strike": 152.9,
-   "callOi": 0,
+   "strike": 155.6,
+   "callOi": 437,
+   "putOi": 2014
+  },
+  {
+   "strike": 166.3,
+   "callOi": 646,
+   "putOi": 2473
+  },
+  {
+   "strike": 177.0,
+   "callOi": 1073,
+   "putOi": 1171
+  },
+  {
+   "strike": 187.8,
+   "callOi": 6326,
+   "putOi": 1053
+  },
+  {
+   "strike": 198.5,
+   "callOi": 5117,
+   "putOi": 409
+  },
+  {
+   "strike": 209.2,
+   "callOi": 5003,
    "putOi": 0
   },
   {
-   "strike": 163.5,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": 174.0,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": 184.6,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": 195.1,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": 205.7,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": 216.2,
-   "callOi": 0,
+   "strike": 220.0,
+   "callOi": 2072,
    "putOi": 8
   }
  ],
- "maxPain": 145.0,
+ "maxPain": 180.0,
  "trend": [
-  {
-   "date": "2026-10-08",
-   "score": 100,
-   "price": NaN
-  },
   {
    "date": "2026-10-10",
    "score": 80,
@@ -194,6 +189,11 @@
    "date": "2026-12-01",
    "score": 100,
    "price": 184.57
+  },
+  {
+   "date": "2026-12-05",
+   "score": 62,
+   "price": 187.78
   }
  ]
 }

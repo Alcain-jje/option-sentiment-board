@@ -1,55 +1,50 @@
 {
  "ticker": "SBUX",
  "name": "스타벅스",
- "price": 109.4,
- "dataAsOf": "2026-12-04",
- "score": 94,
- "label": "매우 강세",
- "ratioText": "상승 베팅이 하락의 4.1배 — 평소보다 훨씬 강세",
+ "price": 109.37,
+ "dataAsOf": "2026-12-05",
+ "score": 68,
+ "label": "강세",
+ "ratioText": "상승 베팅이 하락의 1.8배 — 강세 우위",
  "buckets": [
   {
    "strike": 90.6,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 4454,
+   "putOi": 13556
   },
   {
    "strike": 96.9,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 14250,
+   "putOi": 11801
   },
   {
    "strike": 103.1,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 29779,
+   "putOi": 23996
   },
   {
    "strike": 109.4,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 31737,
+   "putOi": 9826
   },
   {
-   "strike": 115.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 115.6,
+   "callOi": 14982,
+   "putOi": 2188
   },
   {
    "strike": 121.9,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 13950,
+   "putOi": 228
   },
   {
-   "strike": 128.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 128.1,
+   "callOi": 7428,
+   "putOi": 7
   }
  ],
- "maxPain": 85.0,
+ "maxPain": 100.0,
  "trend": [
-  {
-   "date": "2026-10-23",
-   "score": 56,
-   "price": 100.8
-  },
   {
    "date": "2026-10-27",
    "score": 13,
@@ -194,6 +189,11 @@
    "date": "2026-12-04",
    "score": 94,
    "price": 109.4
+  },
+  {
+   "date": "2026-12-05",
+   "score": 68,
+   "price": 109.37
   }
  ]
 }

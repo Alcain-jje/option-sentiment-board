@@ -1,55 +1,50 @@
 {
  "ticker": "AAPL",
  "name": "애플",
- "price": 346.85,
- "dataAsOf": "2026-12-04",
- "score": 41,
- "label": "중립",
- "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+ "price": 345.87,
+ "dataAsOf": "2026-12-05",
+ "score": 25,
+ "label": "약세",
+ "ratioText": "하락 베팅이 상승의 1.0배 — 약세 우위",
  "buckets": [
   {
-   "strike": 287.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 286.6,
+   "callOi": 84040,
+   "putOi": 110664
   },
   {
-   "strike": 307.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 306.3,
+   "callOi": 145423,
+   "putOi": 241964
   },
   {
-   "strike": 327.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 326.1,
+   "callOi": 118510,
+   "putOi": 210163
   },
   {
-   "strike": 346.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 345.9,
+   "callOi": 223468,
+   "putOi": 181264
   },
   {
-   "strike": 366.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 365.6,
+   "callOi": 361966,
+   "putOi": 23164
   },
   {
-   "strike": 386.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 385.4,
+   "callOi": 169416,
+   "putOi": 600
   },
   {
-   "strike": 406.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 405.2,
+   "callOi": 62762,
+   "putOi": 12
   }
  ],
- "maxPain": 45.0,
+ "maxPain": 310.0,
  "trend": [
-  {
-   "date": "2026-10-23",
-   "score": 4,
-   "price": 347.73
-  },
   {
    "date": "2026-10-27",
    "score": 0,
@@ -194,6 +189,11 @@
    "date": "2026-12-04",
    "score": 41,
    "price": 346.85
+  },
+  {
+   "date": "2026-12-05",
+   "score": 25,
+   "price": 345.87
   }
  ]
 }

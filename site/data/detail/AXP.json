@@ -1,55 +1,50 @@
 {
  "ticker": "AXP",
  "name": "아메리칸익스프레스",
- "price": 313.06,
- "dataAsOf": "2026-12-04",
- "score": 16,
- "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 1.5배 — 약세 우위",
+ "price": 309.04,
+ "dataAsOf": "2026-12-05",
+ "score": 76,
+ "label": "강세",
+ "ratioText": "상승 베팅이 하락의 1.5배 — 강세 우위",
  "buckets": [
   {
-   "strike": 259.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 256.1,
+   "callOi": 695,
+   "putOi": 2889
   },
   {
-   "strike": 277.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 273.7,
+   "callOi": 763,
+   "putOi": 9605
   },
   {
-   "strike": 295.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 291.4,
+   "callOi": 2377,
+   "putOi": 9251
   },
   {
-   "strike": 313.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 309.0,
+   "callOi": 2998,
+   "putOi": 5174
   },
   {
-   "strike": 330.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 326.7,
+   "callOi": 12231,
+   "putOi": 5368
   },
   {
-   "strike": 348.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 344.4,
+   "callOi": 7971,
+   "putOi": 2403
   },
   {
-   "strike": 366.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 362.0,
+   "callOi": 4919,
+   "putOi": 194
   }
  ],
- "maxPain": 180.0,
+ "maxPain": 317.5,
  "trend": [
-  {
-   "date": "2026-10-23",
-   "score": 77,
-   "price": 313.22
-  },
   {
    "date": "2026-10-27",
    "score": 71,
@@ -194,6 +189,11 @@
    "date": "2026-12-04",
    "score": 16,
    "price": 313.06
+  },
+  {
+   "date": "2026-12-05",
+   "score": 76,
+   "price": 309.04
   }
  ]
 }

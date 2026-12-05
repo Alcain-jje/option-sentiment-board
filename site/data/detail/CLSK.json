@@ -1,21 +1,31 @@
 {
  "ticker": "CLSK",
  "name": "클린스파크",
- "price": 5.61,
- "dataAsOf": "2026-12-04",
- "score": 32,
+ "price": 4.97,
+ "dataAsOf": "2026-12-05",
+ "score": 33,
  "label": "약세",
  "ratioText": "하락 베팅이 상승의 0.5배 — 약세 우위",
  "buckets": [
   {
-   "strike": 4.6,
+   "strike": 4.1,
+   "callOi": 159,
+   "putOi": 2727
+  },
+  {
+   "strike": 4.4,
+   "callOi": 51,
+   "putOi": 4908
+  },
+  {
+   "strike": 4.7,
    "callOi": 0,
    "putOi": 0
   },
   {
    "strike": 5.0,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 5825,
+   "putOi": 25675
   },
   {
    "strike": 5.3,
@@ -23,33 +33,18 @@
    "putOi": 0
   },
   {
-   "strike": 5.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 5.5,
+   "callOi": 8288,
+   "putOi": 2904
   },
   {
-   "strike": 5.9,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": 6.3,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": 6.6,
+   "strike": 5.8,
    "callOi": 0,
    "putOi": 0
   }
  ],
- "maxPain": 32.0,
+ "maxPain": 7.0,
  "trend": [
-  {
-   "date": "2026-10-23",
-   "score": 37,
-   "price": 7.88
-  },
   {
    "date": "2026-10-27",
    "score": 88,
@@ -194,6 +189,11 @@
    "date": "2026-12-04",
    "score": 32,
    "price": 5.61
+  },
+  {
+   "date": "2026-12-05",
+   "score": 33,
+   "price": 4.97
   }
  ]
 }
