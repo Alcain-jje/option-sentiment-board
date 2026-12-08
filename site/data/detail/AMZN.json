@@ -1,55 +1,50 @@
 {
  "ticker": "AMZN",
  "name": "아마존",
- "price": 254.52,
- "dataAsOf": "2026-12-05",
- "score": 21,
+ "price": 255.26,
+ "dataAsOf": "2026-12-08",
+ "score": 22,
  "label": "약세",
  "ratioText": "하락 베팅이 상승의 0.6배 — 약세 우위",
  "buckets": [
   {
-   "strike": 210.9,
-   "callOi": 19291,
-   "putOi": 97986
+   "strike": 211.5,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 225.4,
-   "callOi": 48615,
-   "putOi": 118926
+   "strike": 226.1,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 240.0,
-   "callOi": 52099,
-   "putOi": 120294
+   "strike": 240.7,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 254.5,
-   "callOi": 158110,
-   "putOi": 88078
+   "strike": 255.3,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 269.1,
-   "callOi": 235770,
-   "putOi": 35417
+   "strike": 269.8,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 283.6,
-   "callOi": 193081,
-   "putOi": 16071
+   "strike": 284.4,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 298.2,
-   "callOi": 188247,
-   "putOi": 9773
+   "strike": 299.0,
+   "callOi": 0,
+   "putOi": 0
   }
  ],
- "maxPain": 240.0,
+ "maxPain": null,
  "trend": [
-  {
-   "date": "2026-10-27",
-   "score": 86,
-   "price": NaN
-  },
   {
    "date": "2026-10-28",
    "score": 95,
@@ -194,6 +189,11 @@
    "date": "2026-12-05",
    "score": 21,
    "price": 254.52
+  },
+  {
+   "date": "2026-12-08",
+   "score": 22,
+   "price": 255.26
   }
  ]
 }

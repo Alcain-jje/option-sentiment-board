@@ -1,55 +1,50 @@
 {
  "ticker": "LUV",
  "name": "사우스웨스트",
- "price": 47.23,
- "dataAsOf": "2026-12-05",
- "score": 60,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 1.7배 — 강세 우위",
+ "price": 45.46,
+ "dataAsOf": "2026-12-08",
+ "score": 47,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 39.1,
-   "callOi": 3062,
-   "putOi": 8681
+   "strike": 37.7,
+   "callOi": 0,
+   "putOi": 1
   },
   {
-   "strike": 41.8,
-   "callOi": 3140,
-   "putOi": 2378
+   "strike": 40.3,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 44.5,
-   "callOi": 5672,
-   "putOi": 3835
+   "strike": 42.9,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 47.2,
-   "callOi": 10648,
-   "putOi": 3557
+   "strike": 45.5,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 49.9,
-   "callOi": 11605,
-   "putOi": 1460
+   "strike": 48.1,
+   "callOi": 0,
+   "putOi": 1
   },
   {
-   "strike": 52.6,
-   "callOi": 5409,
-   "putOi": 132
+   "strike": 50.7,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 55.3,
-   "callOi": 3713,
-   "putOi": 34
+   "strike": 53.3,
+   "callOi": 0,
+   "putOi": 0
   }
  ],
- "maxPain": 42.5,
+ "maxPain": 17.5,
  "trend": [
-  {
-   "date": "2026-10-27",
-   "score": 87,
-   "price": NaN
-  },
   {
    "date": "2026-10-28",
    "score": 60,
@@ -194,6 +189,11 @@
    "date": "2026-12-05",
    "score": 60,
    "price": 47.23
+  },
+  {
+   "date": "2026-12-08",
+   "score": 47,
+   "price": 45.46
   }
  ]
 }

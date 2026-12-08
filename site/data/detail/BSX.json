@@ -1,55 +1,50 @@
 {
  "ticker": "BSX",
  "name": "보스턴사이언티픽",
- "price": 44.97,
- "dataAsOf": "2026-12-05",
- "score": 74,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 1.2배 — 강세 우위",
+ "price": 44.2,
+ "dataAsOf": "2026-12-08",
+ "score": 7,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 4.9배 — 평소보다 뚜렷한 약세",
  "buckets": [
   {
-   "strike": 37.3,
-   "callOi": 39,
-   "putOi": 6580
+   "strike": 36.6,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 39.8,
-   "callOi": 1079,
-   "putOi": 105092
+   "strike": 39.1,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 42.4,
-   "callOi": 6694,
-   "putOi": 11137
+   "strike": 41.7,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 45.0,
-   "callOi": 14249,
-   "putOi": 10015
+   "strike": 44.2,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 47.5,
-   "callOi": 9582,
-   "putOi": 3054
+   "strike": 46.7,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 50.1,
-   "callOi": 30482,
-   "putOi": 9574
+   "strike": 49.3,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 52.7,
-   "callOi": 118,
+   "strike": 51.8,
+   "callOi": 0,
    "putOi": 0
   }
  ],
- "maxPain": 45.0,
+ "maxPain": 82.5,
  "trend": [
-  {
-   "date": "2026-10-27",
-   "score": 67,
-   "price": NaN
-  },
   {
    "date": "2026-10-28",
    "score": 38,
@@ -194,6 +189,11 @@
    "date": "2026-12-05",
    "score": 74,
    "price": 44.97
+  },
+  {
+   "date": "2026-12-08",
+   "score": 7,
+   "price": 44.2
   }
  ]
 }

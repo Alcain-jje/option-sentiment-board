@@ -1,55 +1,50 @@
 {
  "ticker": "ARM",
  "name": "Arm",
- "price": 161.39,
- "dataAsOf": "2026-12-05",
- "score": 4,
+ "price": 153.85,
+ "dataAsOf": "2026-12-08",
+ "score": 13,
  "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 2.4배 — 평소보다 뚜렷한 약세",
+ "ratioText": "하락 베팅이 상승의 1.5배 — 약세 우위",
  "buckets": [
   {
-   "strike": 133.7,
-   "callOi": 6206,
-   "putOi": 6444
+   "strike": 127.5,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 142.9,
-   "callOi": 2077,
-   "putOi": 13300
+   "strike": 136.3,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 152.2,
-   "callOi": 7278,
-   "putOi": 12108
+   "strike": 145.1,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 161.4,
-   "callOi": 5319,
-   "putOi": 12527
+   "strike": 153.9,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 170.6,
-   "callOi": 6121,
-   "putOi": 13357
+   "strike": 162.6,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 179.8,
-   "callOi": 5433,
-   "putOi": 7871
+   "strike": 171.4,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 189.1,
-   "callOi": 11268,
-   "putOi": 10340
+   "strike": 180.2,
+   "callOi": 0,
+   "putOi": 0
   }
  ],
- "maxPain": 190.0,
+ "maxPain": 550.0,
  "trend": [
-  {
-   "date": "2026-10-27",
-   "score": 63,
-   "price": NaN
-  },
   {
    "date": "2026-10-28",
    "score": 13,
@@ -194,6 +189,11 @@
    "date": "2026-12-05",
    "score": 4,
    "price": 161.39
+  },
+  {
+   "date": "2026-12-08",
+   "score": 13,
+   "price": 153.85
   }
  ]
 }

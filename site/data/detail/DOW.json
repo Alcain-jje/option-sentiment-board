@@ -1,55 +1,50 @@
 {
  "ticker": "DOW",
  "name": "다우",
- "price": 29.44,
- "dataAsOf": "2026-12-05",
- "score": 67,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 2.3배 — 강세 우위",
+ "price": 28.77,
+ "dataAsOf": "2026-12-08",
+ "score": 58,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 24.4,
-   "callOi": 3604,
-   "putOi": 11663
+   "strike": 23.8,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 26.1,
-   "callOi": 172,
-   "putOi": 1149
+   "strike": 25.5,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 27.8,
-   "callOi": 2528,
-   "putOi": 7000
+   "strike": 27.1,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 29.4,
-   "callOi": 9280,
-   "putOi": 19353
+   "strike": 28.8,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 31.1,
-   "callOi": 2185,
-   "putOi": 334
+   "strike": 30.4,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 32.8,
-   "callOi": 12889,
-   "putOi": 6879
+   "strike": 32.1,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 34.5,
-   "callOi": 13071,
-   "putOi": 6937
+   "strike": 33.7,
+   "callOi": 0,
+   "putOi": 0
   }
  ],
- "maxPain": 30.0,
+ "maxPain": 57.5,
  "trend": [
-  {
-   "date": "2026-10-27",
-   "score": 95,
-   "price": NaN
-  },
   {
    "date": "2026-10-28",
    "score": 36,
@@ -194,6 +189,11 @@
    "date": "2026-12-05",
    "score": 67,
    "price": 29.44
+  },
+  {
+   "date": "2026-12-08",
+   "score": 58,
+   "price": 28.77
   }
  ]
 }

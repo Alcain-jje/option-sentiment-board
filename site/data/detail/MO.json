@@ -1,55 +1,50 @@
 {
  "ticker": "MO",
  "name": "알트리아",
- "price": 79.28,
- "dataAsOf": "2026-12-05",
- "score": 90,
- "label": "매우 강세",
- "ratioText": "상승 베팅이 하락의 3.5배 — 평소보다 훨씬 강세",
+ "price": 79.22,
+ "dataAsOf": "2026-12-08",
+ "score": 57,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 65.7,
-   "callOi": 11318,
-   "putOi": 10827
+   "strike": 65.6,
+   "callOi": 0,
+   "putOi": 1
   },
   {
    "strike": 70.2,
-   "callOi": 9006,
-   "putOi": 5782
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 74.7,
-   "callOi": 25237,
-   "putOi": 10050
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 79.3,
-   "callOi": 29418,
-   "putOi": 2778
+   "strike": 79.2,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 83.8,
-   "callOi": 13748,
-   "putOi": 174
+   "strike": 83.7,
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 88.3,
-   "callOi": 7154,
+   "callOi": 0,
    "putOi": 13
   },
   {
-   "strike": 92.9,
-   "callOi": 1522,
-   "putOi": 519
+   "strike": 92.8,
+   "callOi": 0,
+   "putOi": 0
   }
  ],
- "maxPain": 67.5,
+ "maxPain": 90.0,
  "trend": [
-  {
-   "date": "2026-10-27",
-   "score": 21,
-   "price": NaN
-  },
   {
    "date": "2026-10-28",
    "score": 64,
@@ -194,6 +189,11 @@
    "date": "2026-12-05",
    "score": 90,
    "price": 79.28
+  },
+  {
+   "date": "2026-12-08",
+   "score": 57,
+   "price": 79.22
   }
  ]
 }

@@ -1,55 +1,50 @@
 {
  "ticker": "MET",
  "name": "메트라이프",
- "price": 99.53,
- "dataAsOf": "2026-12-05",
- "score": 64,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 2.7배 — 강세 우위",
+ "price": 98.98,
+ "dataAsOf": "2026-12-08",
+ "score": 58,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 82.5,
-   "callOi": 3791,
-   "putOi": 9526
+   "strike": 82.0,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 88.2,
-   "callOi": 1554,
-   "putOi": 2399
+   "strike": 87.7,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 93.8,
-   "callOi": 5067,
-   "putOi": 2592
+   "strike": 93.3,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 99.5,
-   "callOi": 5219,
-   "putOi": 1906
+   "strike": 99.0,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 105.2,
-   "callOi": 2486,
-   "putOi": 266
+   "strike": 104.6,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 110.9,
-   "callOi": 3714,
-   "putOi": 102
+   "strike": 110.3,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 116.6,
-   "callOi": 3406,
+   "strike": 115.9,
+   "callOi": 0,
    "putOi": 0
   }
  ],
- "maxPain": 85.0,
+ "maxPain": 60.0,
  "trend": [
-  {
-   "date": "2026-10-16",
-   "score": 71,
-   "price": 100.76
-  },
   {
    "date": "2026-10-22",
    "score": 0,
@@ -194,6 +189,11 @@
    "date": "2026-12-05",
    "score": 64,
    "price": 99.53
+  },
+  {
+   "date": "2026-12-08",
+   "score": 58,
+   "price": 98.98
   }
  ]
 }

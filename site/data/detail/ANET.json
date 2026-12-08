@@ -1,55 +1,50 @@
 {
  "ticker": "ANET",
  "name": "아리스타",
- "price": 196.05,
- "dataAsOf": "2026-12-05",
- "score": 37,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 0.7배 — 약세 우위",
+ "price": 191.2,
+ "dataAsOf": "2026-12-08",
+ "score": 41,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 162.4,
-   "callOi": 4034,
-   "putOi": 8951
+   "strike": 158.4,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 173.6,
-   "callOi": 4699,
-   "putOi": 6033
+   "strike": 169.3,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 184.8,
-   "callOi": 11409,
-   "putOi": 8117
+   "strike": 180.3,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 196.1,
-   "callOi": 12417,
-   "putOi": 3927
+   "strike": 191.2,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 207.3,
-   "callOi": 7512,
-   "putOi": 744
+   "strike": 202.1,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 218.5,
-   "callOi": 11571,
-   "putOi": 1319
+   "strike": 213.1,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 229.7,
-   "callOi": 4633,
-   "putOi": 185
+   "strike": 224.0,
+   "callOi": 0,
+   "putOi": 0
   }
  ],
- "maxPain": 160.0,
+ "maxPain": 320.0,
  "trend": [
-  {
-   "date": "2026-10-27",
-   "score": 64,
-   "price": NaN
-  },
   {
    "date": "2026-10-28",
    "score": 69,
@@ -194,6 +189,11 @@
    "date": "2026-12-05",
    "score": 37,
    "price": 196.05
+  },
+  {
+   "date": "2026-12-08",
+   "score": 41,
+   "price": 191.2
   }
  ]
 }

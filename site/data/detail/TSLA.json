@@ -1,55 +1,50 @@
 {
  "ticker": "TSLA",
  "name": "테슬라",
- "price": 410.65,
- "dataAsOf": "2026-12-05",
- "score": 8,
- "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 1.0배 — 평소보다 뚜렷한 약세",
+ "price": 368.12,
+ "dataAsOf": "2026-12-08",
+ "score": 68,
+ "label": "강세",
+ "ratioText": "상승 베팅이 하락의 1.5배 — 강세 우위",
  "buckets": [
   {
-   "strike": 340.3,
-   "callOi": 37527,
-   "putOi": 104818
+   "strike": 305.0,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 363.7,
-   "callOi": 40451,
-   "putOi": 74868
+   "strike": 326.0,
+   "callOi": 10,
+   "putOi": 0
   },
   {
-   "strike": 387.2,
-   "callOi": 49908,
-   "putOi": 73403
+   "strike": 347.1,
+   "callOi": 50,
+   "putOi": 0
   },
   {
-   "strike": 410.6,
-   "callOi": 123133,
-   "putOi": 68780
+   "strike": 368.1,
+   "callOi": 65,
+   "putOi": 0
   },
   {
-   "strike": 434.1,
-   "callOi": 161793,
-   "putOi": 29577
+   "strike": 389.2,
+   "callOi": 65,
+   "putOi": 0
   },
   {
-   "strike": 457.6,
-   "callOi": 100875,
-   "putOi": 12446
+   "strike": 410.2,
+   "callOi": 150,
+   "putOi": 0
   },
   {
-   "strike": 481.0,
-   "callOi": 69698,
-   "putOi": 13681
+   "strike": 431.2,
+   "callOi": 0,
+   "putOi": 0
   }
  ],
- "maxPain": 370.0,
+ "maxPain": 25.0,
  "trend": [
-  {
-   "date": "2026-10-27",
-   "score": 16,
-   "price": NaN
-  },
   {
    "date": "2026-10-28",
    "score": 42,
@@ -194,6 +189,11 @@
    "date": "2026-12-05",
    "score": 8,
    "price": 410.65
+  },
+  {
+   "date": "2026-12-08",
+   "score": 68,
+   "price": 368.12
   }
  ]
 }

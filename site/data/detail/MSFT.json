@@ -1,55 +1,50 @@
 {
  "ticker": "MSFT",
  "name": "마이크로소프트",
- "price": 450.0,
- "dataAsOf": "2026-12-05",
- "score": 40,
- "label": "중립",
- "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+ "price": 458.57,
+ "dataAsOf": "2026-12-08",
+ "score": 100,
+ "label": "매우 강세",
+ "ratioText": "상승 베팅이 하락의 4.0배 — 평소보다 훨씬 강세",
  "buckets": [
   {
-   "strike": 372.9,
-   "callOi": 32709,
-   "putOi": 53369
+   "strike": 380.0,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 398.6,
-   "callOi": 31730,
-   "putOi": 63582
+   "strike": 406.2,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 424.3,
-   "callOi": 32134,
-   "putOi": 59770
+   "strike": 432.4,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 450.0,
-   "callOi": 39323,
-   "putOi": 98495
+   "strike": 458.6,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 475.7,
-   "callOi": 62959,
-   "putOi": 95107
+   "strike": 484.8,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 501.4,
-   "callOi": 116101,
-   "putOi": 61913
+   "strike": 511.0,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 527.1,
-   "callOi": 141405,
-   "putOi": 25963
+   "strike": 537.2,
+   "callOi": 0,
+   "putOi": 0
   }
  ],
- "maxPain": 470.0,
+ "maxPain": 180.0,
  "trend": [
-  {
-   "date": "2026-10-27",
-   "score": 36,
-   "price": NaN
-  },
   {
    "date": "2026-10-28",
    "score": 16,
@@ -194,6 +189,11 @@
    "date": "2026-12-05",
    "score": 40,
    "price": 450.0
+  },
+  {
+   "date": "2026-12-08",
+   "score": 100,
+   "price": 458.57
   }
  ]
 }

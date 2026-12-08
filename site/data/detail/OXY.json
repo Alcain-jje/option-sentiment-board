@@ -2,54 +2,49 @@
  "ticker": "OXY",
  "name": "옥시덴탈",
  "price": 54.56,
- "dataAsOf": "2026-12-05",
- "score": 56,
- "label": "중립",
- "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+ "dataAsOf": "2026-12-08",
+ "score": 17,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 0.5배 — 약세 우위",
  "buckets": [
   {
    "strike": 45.2,
-   "callOi": 6494,
-   "putOi": 11569
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 48.3,
-   "callOi": 3376,
-   "putOi": 6738
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 51.4,
-   "callOi": 15893,
-   "putOi": 25819
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 54.6,
-   "callOi": 17052,
-   "putOi": 15533
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 57.7,
-   "callOi": 13445,
-   "putOi": 6266
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 60.8,
-   "callOi": 49628,
-   "putOi": 17015
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 63.9,
-   "callOi": 128274,
-   "putOi": 2460
+   "callOi": 0,
+   "putOi": 0
   }
  ],
- "maxPain": 55.0,
+ "maxPain": 30.0,
  "trend": [
-  {
-   "date": "2026-10-27",
-   "score": 18,
-   "price": NaN
-  },
   {
    "date": "2026-10-28",
    "score": 18,
@@ -193,6 +188,11 @@
   {
    "date": "2026-12-05",
    "score": 56,
+   "price": 54.56
+  },
+  {
+   "date": "2026-12-08",
+   "score": 17,
    "price": 54.56
   }
  ]

@@ -1,55 +1,50 @@
 {
  "ticker": "CRM",
  "name": "세일즈포스",
- "price": 180.23,
- "dataAsOf": "2026-12-05",
- "score": 52,
- "label": "중립",
- "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+ "price": 180.21,
+ "dataAsOf": "2026-12-08",
+ "score": 78,
+ "label": "강세",
+ "ratioText": "상승 베팅이 하락의 1.7배 — 강세 우위",
  "buckets": [
   {
    "strike": 149.3,
-   "callOi": 1575,
-   "putOi": 19788
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 159.6,
-   "callOi": 1413,
-   "putOi": 14631
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 169.9,
-   "callOi": 5019,
-   "putOi": 28562
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 180.2,
-   "callOi": 7856,
-   "putOi": 18164
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 190.5,
-   "callOi": 11009,
-   "putOi": 17626
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 200.8,
-   "callOi": 15481,
-   "putOi": 17082
+   "callOi": 0,
+   "putOi": 0
   },
   {
    "strike": 211.1,
-   "callOi": 12588,
-   "putOi": 5549
+   "callOi": 0,
+   "putOi": 0
   }
  ],
- "maxPain": 200.0,
+ "maxPain": 120.0,
  "trend": [
-  {
-   "date": "2026-10-27",
-   "score": 21,
-   "price": NaN
-  },
   {
    "date": "2026-10-28",
    "score": 34,
@@ -194,6 +189,11 @@
    "date": "2026-12-05",
    "score": 52,
    "price": 180.23
+  },
+  {
+   "date": "2026-12-08",
+   "score": 78,
+   "price": 180.21
   }
  ]
 }

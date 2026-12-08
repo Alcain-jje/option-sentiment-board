@@ -1,55 +1,50 @@
 {
  "ticker": "CAT",
  "name": "캐터필러",
- "price": 586.44,
- "dataAsOf": "2026-12-05",
- "score": 30,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 1.7배 — 약세 우위",
+ "price": 563.69,
+ "dataAsOf": "2026-12-08",
+ "score": 66,
+ "label": "강세",
+ "ratioText": "상승 베팅이 하락의 0.9배 — 강세 우위",
  "buckets": [
   {
-   "strike": 485.9,
-   "callOi": 1130,
-   "putOi": 9167
+   "strike": 467.1,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 519.4,
-   "callOi": 1653,
-   "putOi": 7908
+   "strike": 499.3,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 552.9,
-   "callOi": 2778,
-   "putOi": 9883
+   "strike": 531.5,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 586.4,
-   "callOi": 6304,
-   "putOi": 6453
+   "strike": 563.7,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 620.0,
-   "callOi": 5339,
-   "putOi": 2134
+   "strike": 595.9,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 653.5,
-   "callOi": 4443,
-   "putOi": 2379
+   "strike": 628.1,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 687.0,
-   "callOi": 6736,
-   "putOi": 1750
+   "strike": 660.3,
+   "callOi": 0,
+   "putOi": 0
   }
  ],
- "maxPain": 585.0,
+ "maxPain": 150.0,
  "trend": [
-  {
-   "date": "2026-10-27",
-   "score": 99,
-   "price": NaN
-  },
   {
    "date": "2026-10-28",
    "score": 99,
@@ -194,6 +189,11 @@
    "date": "2026-12-05",
    "score": 30,
    "price": 586.44
+  },
+  {
+   "date": "2026-12-08",
+   "score": 66,
+   "price": 563.69
   }
  ]
 }
