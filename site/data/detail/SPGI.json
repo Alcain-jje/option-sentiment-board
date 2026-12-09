@@ -1,55 +1,50 @@
 {
  "ticker": "SPGI",
  "name": "S&P글로벌",
- "price": 475.33,
- "dataAsOf": "2026-12-08",
- "score": 7,
+ "price": 478.61,
+ "dataAsOf": "2026-12-09",
+ "score": 3,
  "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 2.2배 — 평소보다 뚜렷한 약세",
+ "ratioText": "하락 베팅이 상승의 2.4배 — 평소보다 뚜렷한 약세",
  "buckets": [
   {
-   "strike": 393.8,
+   "strike": 396.6,
    "callOi": 8,
    "putOi": 0
   },
   {
-   "strike": 421.0,
+   "strike": 423.9,
    "callOi": 0,
    "putOi": 0
   },
   {
-   "strike": 448.2,
-   "callOi": 1,
-   "putOi": 0
-  },
-  {
-   "strike": 475.3,
+   "strike": 451.3,
    "callOi": 0,
    "putOi": 0
   },
   {
-   "strike": 502.5,
+   "strike": 478.6,
    "callOi": 0,
    "putOi": 0
   },
   {
-   "strike": 529.7,
+   "strike": 506.0,
+   "callOi": 0,
+   "putOi": 0
+  },
+  {
+   "strike": 533.3,
    "callOi": 0,
    "putOi": 411
   },
   {
-   "strike": 556.8,
+   "strike": 560.7,
    "callOi": 97,
    "putOi": 208
   }
  ],
  "maxPain": 570.0,
  "trend": [
-  {
-   "date": "2026-10-28",
-   "score": 48,
-   "price": NaN
-  },
   {
    "date": "2026-10-29",
    "score": 83,
@@ -194,6 +189,11 @@
    "date": "2026-12-08",
    "score": 7,
    "price": 475.33
+  },
+  {
+   "date": "2026-12-09",
+   "score": 3,
+   "price": 478.61
   }
  ]
 }

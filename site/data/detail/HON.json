@@ -1,55 +1,50 @@
 {
  "ticker": "HON",
  "name": "하니웰",
- "price": 230.25,
- "dataAsOf": "2026-12-08",
- "score": 75,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 1.5배 — 강세 우위",
+ "price": 231.7,
+ "dataAsOf": "2026-12-09",
+ "score": 34,
+ "label": "약세",
+ "ratioText": "하락 베팅이 상승의 1.0배 — 약세 우위",
  "buckets": [
   {
-   "strike": 190.8,
+   "strike": 192.0,
    "callOi": 6,
    "putOi": 0
   },
   {
-   "strike": 203.9,
+   "strike": 205.2,
    "callOi": 0,
    "putOi": 0
   },
   {
-   "strike": 217.1,
+   "strike": 218.5,
    "callOi": 0,
    "putOi": 0
   },
   {
-   "strike": 230.2,
+   "strike": 231.7,
    "callOi": 0,
    "putOi": 0
   },
   {
-   "strike": 243.4,
+   "strike": 244.9,
    "callOi": 0,
    "putOi": 0
   },
   {
-   "strike": 256.6,
+   "strike": 258.2,
    "callOi": 0,
    "putOi": 0
   },
   {
-   "strike": 269.7,
+   "strike": 271.4,
    "callOi": 0,
    "putOi": 1200
   }
  ],
  "maxPain": 270.0,
  "trend": [
-  {
-   "date": "2026-10-28",
-   "score": 44,
-   "price": NaN
-  },
   {
    "date": "2026-10-29",
    "score": 76,
@@ -194,6 +189,11 @@
    "date": "2026-12-08",
    "score": 75,
    "price": 230.25
+  },
+  {
+   "date": "2026-12-09",
+   "score": 34,
+   "price": 231.7
   }
  ]
 }

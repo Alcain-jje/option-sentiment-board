@@ -1,55 +1,50 @@
 {
  "ticker": "AMGN",
  "name": "암젠",
- "price": 481.26,
- "dataAsOf": "2026-12-08",
- "score": 71,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 2.0배 — 강세 우위",
+ "price": 481.12,
+ "dataAsOf": "2026-12-09",
+ "score": 11,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 2.0배 — 약세 우위",
  "buckets": [
   {
-   "strike": 398.8,
+   "strike": 398.6,
    "callOi": 0,
    "putOi": 0
   },
   {
-   "strike": 426.3,
+   "strike": 426.1,
    "callOi": 0,
    "putOi": 0
   },
   {
-   "strike": 453.8,
+   "strike": 453.6,
    "callOi": 0,
    "putOi": 0
   },
   {
-   "strike": 481.3,
+   "strike": 481.1,
    "callOi": 0,
    "putOi": 0
   },
   {
-   "strike": 508.8,
+   "strike": 508.6,
    "callOi": 0,
    "putOi": 0
   },
   {
-   "strike": 536.3,
+   "strike": 536.1,
    "callOi": 0,
    "putOi": 0
   },
   {
-   "strike": 563.8,
+   "strike": 563.6,
    "callOi": 6,
    "putOi": 0
   }
  ],
  "maxPain": 285.0,
  "trend": [
-  {
-   "date": "2026-10-28",
-   "score": 82,
-   "price": NaN
-  },
   {
    "date": "2026-10-29",
    "score": 77,
@@ -194,6 +189,11 @@
    "date": "2026-12-08",
    "score": 71,
    "price": 481.26
+  },
+  {
+   "date": "2026-12-09",
+   "score": 11,
+   "price": 481.12
   }
  ]
 }

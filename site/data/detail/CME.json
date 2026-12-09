@@ -1,55 +1,50 @@
 {
  "ticker": "CME",
  "name": "CME그룹",
- "price": 320.22,
- "dataAsOf": "2026-12-08",
- "score": 57,
+ "price": 322.59,
+ "dataAsOf": "2026-12-09",
+ "score": 59,
  "label": "중립",
  "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 265.3,
+   "strike": 267.3,
    "callOi": 0,
    "putOi": 0
   },
   {
-   "strike": 283.6,
+   "strike": 285.7,
    "callOi": 0,
    "putOi": 0
   },
   {
-   "strike": 301.9,
+   "strike": 304.2,
    "callOi": 0,
    "putOi": 0
   },
   {
-   "strike": 320.2,
+   "strike": 322.6,
    "callOi": 0,
-   "putOi": 0
+   "putOi": 1
   },
   {
-   "strike": 338.5,
+   "strike": 341.0,
    "callOi": 0,
    "putOi": 7
   },
   {
-   "strike": 356.8,
+   "strike": 359.5,
    "callOi": 0,
-   "putOi": 22
+   "putOi": 21
   },
   {
-   "strike": 375.1,
+   "strike": 377.9,
    "callOi": 13,
    "putOi": 0
   }
  ],
  "maxPain": 195.0,
  "trend": [
-  {
-   "date": "2026-10-28",
-   "score": 1,
-   "price": NaN
-  },
   {
    "date": "2026-10-29",
    "score": 6,
@@ -194,6 +189,11 @@
    "date": "2026-12-08",
    "score": 57,
    "price": 320.22
+  },
+  {
+   "date": "2026-12-09",
+   "score": 59,
+   "price": 322.59
   }
  ]
 }
