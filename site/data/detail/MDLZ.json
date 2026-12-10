@@ -1,55 +1,50 @@
 {
  "ticker": "MDLZ",
  "name": "몬델리즈",
- "price": 67.01,
- "dataAsOf": "2026-12-09",
- "score": 79,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 2.9배 — 강세 우위",
+ "price": 66.5,
+ "dataAsOf": "2026-12-10",
+ "score": 89,
+ "label": "매우 강세",
+ "ratioText": "상승 베팅이 하락의 3.4배 — 강세 우위",
  "buckets": [
   {
-   "strike": 55.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 55.1,
+   "callOi": 376,
+   "putOi": 8271
   },
   {
-   "strike": 59.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 58.9,
+   "callOi": 2253,
+   "putOi": 4033
   },
   {
-   "strike": 63.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 62.7,
+   "callOi": 4020,
+   "putOi": 2131
   },
   {
-   "strike": 67.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 66.5,
+   "callOi": 9559,
+   "putOi": 4264
   },
   {
-   "strike": 70.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 70.3,
+   "callOi": 11986,
+   "putOi": 153
   },
   {
-   "strike": 74.7,
-   "callOi": 0,
-   "putOi": 2
+   "strike": 74.1,
+   "callOi": 4569,
+   "putOi": 5
   },
   {
-   "strike": 78.5,
-   "callOi": 3,
+   "strike": 77.9,
+   "callOi": 56,
    "putOi": 0
   }
  ],
- "maxPain": 40.0,
+ "maxPain": 62.5,
  "trend": [
-  {
-   "date": "2026-10-29",
-   "score": 13,
-   "price": NaN
-  },
   {
    "date": "2026-10-30",
    "score": 11,
@@ -194,6 +189,11 @@
    "date": "2026-12-09",
    "score": 79,
    "price": 67.01
+  },
+  {
+   "date": "2026-12-10",
+   "score": 89,
+   "price": 66.5
   }
  ]
 }

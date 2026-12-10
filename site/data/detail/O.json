@@ -1,55 +1,50 @@
 {
  "ticker": "O",
  "name": "리얼티인컴",
- "price": 59.26,
- "dataAsOf": "2026-12-09",
- "score": 92,
+ "price": 59.3,
+ "dataAsOf": "2026-12-10",
+ "score": 85,
  "label": "매우 강세",
- "ratioText": "상승 베팅이 하락의 3.2배 — 평소보다 훨씬 강세",
+ "ratioText": "상승 베팅이 하락의 2.6배 — 강세 우위",
  "buckets": [
   {
    "strike": 49.1,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 114,
+   "putOi": 4669
   },
   {
    "strike": 52.5,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 313,
+   "putOi": 2966
   },
   {
    "strike": 55.9,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 7848,
+   "putOi": 11879
   },
   {
    "strike": 59.3,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 13331,
+   "putOi": 3803
   },
   {
-   "strike": 62.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 62.7,
+   "callOi": 9675,
+   "putOi": 4702
   },
   {
-   "strike": 66.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 66.1,
+   "callOi": 12558,
+   "putOi": 508
   },
   {
-   "strike": 69.4,
-   "callOi": 0,
+   "strike": 69.5,
+   "callOi": 5772,
    "putOi": 0
   }
  ],
- "maxPain": 90.0,
+ "maxPain": 60.0,
  "trend": [
-  {
-   "date": "2026-10-29",
-   "score": 0,
-   "price": NaN
-  },
   {
    "date": "2026-10-30",
    "score": 6,
@@ -194,6 +189,11 @@
    "date": "2026-12-09",
    "score": 92,
    "price": 59.26
+  },
+  {
+   "date": "2026-12-10",
+   "score": 85,
+   "price": 59.3
   }
  ]
 }

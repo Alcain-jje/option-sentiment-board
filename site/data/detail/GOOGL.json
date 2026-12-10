@@ -1,55 +1,50 @@
 {
  "ticker": "GOOGL",
  "name": "알파벳",
- "price": 284.55,
- "dataAsOf": "2026-12-09",
- "score": 23,
+ "price": 282.54,
+ "dataAsOf": "2026-12-10",
+ "score": 25,
  "label": "약세",
  "ratioText": "하락 베팅이 상승의 0.6배 — 약세 우위",
  "buckets": [
   {
-   "strike": 235.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 234.1,
+   "callOi": 8443,
+   "putOi": 36886
   },
   {
-   "strike": 252.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 250.2,
+   "callOi": 22412,
+   "putOi": 63048
   },
   {
-   "strike": 268.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 266.4,
+   "callOi": 22671,
+   "putOi": 77981
   },
   {
-   "strike": 284.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 282.5,
+   "callOi": 68298,
+   "putOi": 99928
   },
   {
-   "strike": 300.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 298.7,
+   "callOi": 189035,
+   "putOi": 53533
   },
   {
-   "strike": 317.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 314.8,
+   "callOi": 135168,
+   "putOi": 42054
   },
   {
-   "strike": 333.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 331.0,
+   "callOi": 137032,
+   "putOi": 32964
   }
  ],
- "maxPain": 90.0,
+ "maxPain": 290.0,
  "trend": [
-  {
-   "date": "2026-10-29",
-   "score": 29,
-   "price": NaN
-  },
   {
    "date": "2026-10-30",
    "score": 4,
@@ -194,6 +189,11 @@
    "date": "2026-12-09",
    "score": 23,
    "price": 284.55
+  },
+  {
+   "date": "2026-12-10",
+   "score": 25,
+   "price": 282.54
   }
  ]
 }

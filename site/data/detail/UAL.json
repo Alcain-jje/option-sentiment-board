@@ -1,55 +1,50 @@
 {
  "ticker": "UAL",
  "name": "유나이티드항공",
- "price": 101.06,
- "dataAsOf": "2026-12-09",
- "score": 50,
- "label": "중립",
- "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+ "price": 106.32,
+ "dataAsOf": "2026-12-10",
+ "score": 29,
+ "label": "약세",
+ "ratioText": "하락 베팅이 상승의 0.8배 — 약세 우위",
  "buckets": [
   {
-   "strike": 83.7,
-   "callOi": 100,
-   "putOi": 0
+   "strike": 88.1,
+   "callOi": 1230,
+   "putOi": 6259
   },
   {
-   "strike": 89.5,
-   "callOi": 179,
-   "putOi": 0
+   "strike": 94.2,
+   "callOi": 2021,
+   "putOi": 8527
   },
   {
-   "strike": 95.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 100.2,
+   "callOi": 6461,
+   "putOi": 13838
   },
   {
-   "strike": 101.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 106.3,
+   "callOi": 15311,
+   "putOi": 9250
   },
   {
-   "strike": 106.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 112.4,
+   "callOi": 59738,
+   "putOi": 12235
   },
   {
-   "strike": 112.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 118.5,
+   "callOi": 18798,
+   "putOi": 4353
   },
   {
-   "strike": 118.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 124.5,
+   "callOi": 66929,
+   "putOi": 577
   }
  ],
- "maxPain": 35.0,
+ "maxPain": 105.0,
  "trend": [
-  {
-   "date": "2026-10-29",
-   "score": 95,
-   "price": NaN
-  },
   {
    "date": "2026-10-30",
    "score": 95,
@@ -194,6 +189,11 @@
    "date": "2026-12-09",
    "score": 50,
    "price": 101.06
+  },
+  {
+   "date": "2026-12-10",
+   "score": 29,
+   "price": 106.32
   }
  ]
 }

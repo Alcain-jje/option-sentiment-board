@@ -1,55 +1,50 @@
 {
  "ticker": "BLK",
  "name": "블랙록",
- "price": 1135.08,
- "dataAsOf": "2026-12-09",
- "score": 88,
+ "price": 1139.51,
+ "dataAsOf": "2026-12-10",
+ "score": 86,
  "label": "매우 강세",
  "ratioText": "상승 베팅이 하락의 2.0배 — 강세 우위",
  "buckets": [
   {
-   "strike": 940.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 944.2,
+   "callOi": 51,
+   "putOi": 1215
   },
   {
-   "strike": 1005.4,
-   "callOi": 17,
-   "putOi": 0
+   "strike": 1009.3,
+   "callOi": 383,
+   "putOi": 1891
   },
   {
-   "strike": 1070.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 1074.4,
+   "callOi": 2117,
+   "putOi": 3095
   },
   {
-   "strike": 1135.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 1139.5,
+   "callOi": 2622,
+   "putOi": 3241
   },
   {
-   "strike": 1199.9,
-   "callOi": 0,
-   "putOi": 1
+   "strike": 1204.6,
+   "callOi": 4047,
+   "putOi": 1669
   },
   {
-   "strike": 1264.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 1269.7,
+   "callOi": 3163,
+   "putOi": 528
   },
   {
-   "strike": 1329.7,
-   "callOi": 0,
-   "putOi": 1
+   "strike": 1334.9,
+   "callOi": 660,
+   "putOi": 4
   }
  ],
- "maxPain": 870.0,
+ "maxPain": 1140.0,
  "trend": [
-  {
-   "date": "2026-10-29",
-   "score": 79,
-   "price": NaN
-  },
   {
    "date": "2026-10-30",
    "score": 63,
@@ -194,6 +189,11 @@
    "date": "2026-12-09",
    "score": 88,
    "price": 1135.08
+  },
+  {
+   "date": "2026-12-10",
+   "score": 86,
+   "price": 1139.51
   }
  ]
 }

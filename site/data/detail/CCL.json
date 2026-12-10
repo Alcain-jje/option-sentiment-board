@@ -1,55 +1,50 @@
 {
  "ticker": "CCL",
  "name": "카니발",
- "price": 29.01,
- "dataAsOf": "2026-12-09",
- "score": 4,
- "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 2.7배 — 평소보다 뚜렷한 약세",
+ "price": 29.8,
+ "dataAsOf": "2026-12-10",
+ "score": 100,
+ "label": "매우 강세",
+ "ratioText": "상승 베팅이 하락의 6.0배 — 평소보다 훨씬 강세",
  "buckets": [
   {
-   "strike": 24.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 24.7,
+   "callOi": 23272,
+   "putOi": 66319
   },
   {
-   "strike": 25.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 26.4,
+   "callOi": 15622,
+   "putOi": 32688
   },
   {
-   "strike": 27.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 28.1,
+   "callOi": 8651,
+   "putOi": 27213
   },
   {
-   "strike": 29.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 29.8,
+   "callOi": 47022,
+   "putOi": 28883
   },
   {
-   "strike": 30.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 31.5,
+   "callOi": 40345,
+   "putOi": 4613
   },
   {
-   "strike": 32.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 33.2,
+   "callOi": 8382,
+   "putOi": 498
   },
   {
-   "strike": 34.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 34.9,
+   "callOi": 28965,
+   "putOi": 2882
   }
  ],
- "maxPain": 18.0,
+ "maxPain": 28.0,
  "trend": [
-  {
-   "date": "2026-10-29",
-   "score": 37,
-   "price": NaN
-  },
   {
    "date": "2026-10-30",
    "score": 37,
@@ -194,6 +189,11 @@
    "date": "2026-12-09",
    "score": 4,
    "price": 29.01
+  },
+  {
+   "date": "2026-12-10",
+   "score": 100,
+   "price": 29.8
   }
  ]
 }

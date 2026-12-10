@@ -1,55 +1,50 @@
 {
  "ticker": "GILD",
  "name": "길리어드",
- "price": 171.72,
- "dataAsOf": "2026-12-09",
- "score": 50,
- "label": "중립",
- "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+ "price": 171.57,
+ "dataAsOf": "2026-12-10",
+ "score": 85,
+ "label": "매우 강세",
+ "ratioText": "상승 베팅이 하락의 2.4배 — 강세 우위",
  "buckets": [
   {
-   "strike": 142.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 142.2,
+   "callOi": 3722,
+   "putOi": 7233
   },
   {
-   "strike": 152.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 152.0,
+   "callOi": 6806,
+   "putOi": 12020
   },
   {
-   "strike": 161.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 161.8,
+   "callOi": 6145,
+   "putOi": 6088
   },
   {
-   "strike": 171.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 171.6,
+   "callOi": 8649,
+   "putOi": 5379
   },
   {
-   "strike": 181.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 181.4,
+   "callOi": 8743,
+   "putOi": 592
   },
   {
-   "strike": 191.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 191.2,
+   "callOi": 2775,
+   "putOi": 38
   },
   {
-   "strike": 201.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 201.0,
+   "callOi": 788,
+   "putOi": 20
   }
  ],
- "maxPain": 115.0,
+ "maxPain": 150.0,
  "trend": [
-  {
-   "date": "2026-10-29",
-   "score": 3,
-   "price": NaN
-  },
   {
    "date": "2026-10-30",
    "score": 41,
@@ -194,6 +189,11 @@
    "date": "2026-12-09",
    "score": 50,
    "price": 171.72
+  },
+  {
+   "date": "2026-12-10",
+   "score": 85,
+   "price": 171.57
   }
  ]
 }

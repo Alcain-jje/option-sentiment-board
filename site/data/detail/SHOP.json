@@ -1,55 +1,50 @@
 {
  "ticker": "SHOP",
  "name": "쇼피파이",
- "price": 150.85,
- "dataAsOf": "2026-12-09",
- "score": 86,
- "label": "매우 강세",
- "ratioText": "상승 베팅이 하락의 1.8배 — 강세 우위",
+ "price": 154.08,
+ "dataAsOf": "2026-12-10",
+ "score": 31,
+ "label": "약세",
+ "ratioText": "하락 베팅이 상승의 1.2배 — 약세 우위",
  "buckets": [
   {
-   "strike": 125.0,
-   "callOi": 0,
-   "putOi": 1
+   "strike": 127.7,
+   "callOi": 4917,
+   "putOi": 14280
   },
   {
-   "strike": 133.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 136.5,
+   "callOi": 11057,
+   "putOi": 8487
   },
   {
-   "strike": 142.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 145.3,
+   "callOi": 31982,
+   "putOi": 6883
   },
   {
-   "strike": 150.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 154.1,
+   "callOi": 14463,
+   "putOi": 6367
   },
   {
-   "strike": 159.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 162.9,
+   "callOi": 17292,
+   "putOi": 2473
   },
   {
-   "strike": 168.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 171.7,
+   "callOi": 12976,
+   "putOi": 1683
   },
   {
-   "strike": 176.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 180.5,
+   "callOi": 3541,
+   "putOi": 720
   }
  ],
- "maxPain": 45.0,
+ "maxPain": 140.0,
  "trend": [
-  {
-   "date": "2026-10-29",
-   "score": 4,
-   "price": NaN
-  },
   {
    "date": "2026-10-30",
    "score": 10,
@@ -194,6 +189,11 @@
    "date": "2026-12-09",
    "score": 86,
    "price": 150.85
+  },
+  {
+   "date": "2026-12-10",
+   "score": 31,
+   "price": 154.08
   }
  ]
 }

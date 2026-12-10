@@ -1,55 +1,50 @@
 {
  "ticker": "BKNG",
  "name": "부킹홀딩스",
- "price": 151.32,
- "dataAsOf": "2026-12-09",
- "score": 68,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 1.3배 — 강세 우위",
+ "price": 155.42,
+ "dataAsOf": "2026-12-10",
+ "score": 96,
+ "label": "매우 강세",
+ "ratioText": "상승 베팅이 하락의 3.0배 — 평소보다 훨씬 강세",
  "buckets": [
   {
-   "strike": 125.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 128.8,
+   "callOi": 2779,
+   "putOi": 10997
   },
   {
-   "strike": 134.0,
-   "callOi": 1053,
-   "putOi": 0
+   "strike": 137.7,
+   "callOi": 2564,
+   "putOi": 16324
   },
   {
-   "strike": 142.7,
-   "callOi": 26,
-   "putOi": 0
+   "strike": 146.5,
+   "callOi": 11630,
+   "putOi": 9892
   },
   {
-   "strike": 151.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 155.4,
+   "callOi": 29897,
+   "putOi": 26873
   },
   {
-   "strike": 160.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 164.3,
+   "callOi": 16604,
+   "putOi": 21658
   },
   {
-   "strike": 168.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 173.2,
+   "callOi": 11447,
+   "putOi": 27224
   },
   {
-   "strike": 177.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 182.1,
+   "callOi": 6381,
+   "putOi": 16482
   }
  ],
- "maxPain": 252.0,
+ "maxPain": 166.0,
  "trend": [
-  {
-   "date": "2026-10-29",
-   "score": 69,
-   "price": NaN
-  },
   {
    "date": "2026-10-30",
    "score": 44,
@@ -194,6 +189,11 @@
    "date": "2026-12-09",
    "score": 68,
    "price": 151.32
+  },
+  {
+   "date": "2026-12-10",
+   "score": 96,
+   "price": 155.42
   }
  ]
 }

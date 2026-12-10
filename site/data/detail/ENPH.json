@@ -1,55 +1,50 @@
 {
  "ticker": "ENPH",
  "name": "엔페이즈",
- "price": 20.7,
- "dataAsOf": "2026-12-09",
- "score": 43,
- "label": "중립",
- "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+ "price": 20.68,
+ "dataAsOf": "2026-12-10",
+ "score": 86,
+ "label": "매우 강세",
+ "ratioText": "상승 베팅이 하락의 2.7배 — 강세 우위",
  "buckets": [
   {
-   "strike": 17.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 17.1,
+   "callOi": 590,
+   "putOi": 3030
   },
   {
    "strike": 18.3,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 24,
+   "putOi": 1092
   },
   {
    "strike": 19.5,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 2962,
+   "putOi": 5674
   },
   {
    "strike": 20.7,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 868,
+   "putOi": 1917
   },
   {
    "strike": 21.9,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 2076,
+   "putOi": 2695
   },
   {
-   "strike": 23.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 23.0,
+   "callOi": 6174,
+   "putOi": 7339
   },
   {
    "strike": 24.2,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 1970,
+   "putOi": 167
   }
  ],
- "maxPain": 115.0,
+ "maxPain": 26.0,
  "trend": [
-  {
-   "date": "2026-10-29",
-   "score": 6,
-   "price": NaN
-  },
   {
    "date": "2026-10-30",
    "score": 10,
@@ -194,6 +189,11 @@
    "date": "2026-12-09",
    "score": 43,
    "price": 20.7
+  },
+  {
+   "date": "2026-12-10",
+   "score": 86,
+   "price": 20.68
   }
  ]
 }

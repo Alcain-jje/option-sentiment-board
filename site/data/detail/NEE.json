@@ -1,55 +1,50 @@
 {
  "ticker": "NEE",
  "name": "넥스트에라에너지",
- "price": 85.39,
- "dataAsOf": "2026-12-09",
- "score": 78,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 3.0배 — 강세 우위",
+ "price": 84.91,
+ "dataAsOf": "2026-12-10",
+ "score": 81,
+ "label": "매우 강세",
+ "ratioText": "상승 베팅이 하락의 3.4배 — 강세 우위",
  "buckets": [
   {
-   "strike": 70.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 70.4,
+   "callOi": 1605,
+   "putOi": 15197
   },
   {
-   "strike": 75.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 75.2,
+   "callOi": 3932,
+   "putOi": 21438
   },
   {
-   "strike": 80.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 80.1,
+   "callOi": 6327,
+   "putOi": 17232
   },
   {
-   "strike": 85.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 84.9,
+   "callOi": 31979,
+   "putOi": 20742
   },
   {
-   "strike": 90.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 89.8,
+   "callOi": 34615,
+   "putOi": 7803
   },
   {
-   "strike": 95.1,
-   "callOi": 0,
+   "strike": 94.6,
+   "callOi": 15507,
+   "putOi": 1379
+  },
+  {
+   "strike": 99.5,
+   "callOi": 13083,
    "putOi": 78
-  },
-  {
-   "strike": 100.0,
-   "callOi": 0,
-   "putOi": 0
   }
  ],
- "maxPain": 97.5,
+ "maxPain": 82.5,
  "trend": [
-  {
-   "date": "2026-10-29",
-   "score": 1,
-   "price": NaN
-  },
   {
    "date": "2026-10-30",
    "score": 20,
@@ -194,6 +189,11 @@
    "date": "2026-12-09",
    "score": 78,
    "price": 85.39
+  },
+  {
+   "date": "2026-12-10",
+   "score": 81,
+   "price": 84.91
   }
  ]
 }

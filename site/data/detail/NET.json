@@ -1,55 +1,50 @@
 {
  "ticker": "NET",
  "name": "클라우드플레어",
- "price": 376.0,
- "dataAsOf": "2026-12-09",
- "score": 79,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 1.4배 — 강세 우위",
+ "price": 349.6,
+ "dataAsOf": "2026-12-10",
+ "score": 11,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 1.6배 — 약세 우위",
  "buckets": [
   {
-   "strike": 311.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 289.7,
+   "callOi": 4040,
+   "putOi": 6511
   },
   {
-   "strike": 333.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 309.6,
+   "callOi": 3946,
+   "putOi": 6749
   },
   {
-   "strike": 354.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 329.6,
+   "callOi": 4281,
+   "putOi": 6450
   },
   {
-   "strike": 376.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 349.6,
+   "callOi": 4964,
+   "putOi": 3350
   },
   {
-   "strike": 397.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 369.6,
+   "callOi": 4217,
+   "putOi": 5390
   },
   {
-   "strike": 419.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 389.6,
+   "callOi": 5196,
+   "putOi": 1851
   },
   {
-   "strike": 440.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 409.5,
+   "callOi": 9216,
+   "putOi": 256
   }
  ],
- "maxPain": null,
+ "maxPain": 300.0,
  "trend": [
-  {
-   "date": "2026-10-29",
-   "score": 5,
-   "price": NaN
-  },
   {
    "date": "2026-10-30",
    "score": 46,
@@ -194,6 +189,11 @@
    "date": "2026-12-09",
    "score": 79,
    "price": 376.0
+  },
+  {
+   "date": "2026-12-10",
+   "score": 11,
+   "price": 349.6
   }
  ]
 }

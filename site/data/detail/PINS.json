@@ -1,55 +1,50 @@
 {
  "ticker": "PINS",
  "name": "핀터레스트",
- "price": 20.19,
- "dataAsOf": "2026-12-09",
- "score": 38,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 0.8배 — 약세 우위",
+ "price": 20.16,
+ "dataAsOf": "2026-12-10",
+ "score": 50,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
    "strike": 16.7,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 974,
+   "putOi": 2158
   },
   {
    "strike": 17.9,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 3823,
+   "putOi": 14738
   },
   {
    "strike": 19.0,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 2650,
+   "putOi": 7465
   },
   {
    "strike": 20.2,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 12571,
+   "putOi": 18669
   },
   {
    "strike": 21.3,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 13936,
+   "putOi": 6620
   },
   {
    "strike": 22.5,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 36071,
+   "putOi": 3567
   },
   {
-   "strike": 23.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 23.6,
+   "callOi": 15617,
+   "putOi": 41
   }
  ],
- "maxPain": 11.0,
+ "maxPain": 20.5,
  "trend": [
-  {
-   "date": "2026-10-29",
-   "score": 10,
-   "price": NaN
-  },
   {
    "date": "2026-10-30",
    "score": 6,
@@ -194,6 +189,11 @@
    "date": "2026-12-09",
    "score": 38,
    "price": 20.19
+  },
+  {
+   "date": "2026-12-10",
+   "score": 50,
+   "price": 20.16
   }
  ]
 }

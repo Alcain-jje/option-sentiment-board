@@ -1,55 +1,50 @@
 {
  "ticker": "F",
  "name": "포드",
- "price": 11.79,
- "dataAsOf": "2026-12-09",
+ "price": 11.52,
+ "dataAsOf": "2026-12-10",
  "score": 19,
  "label": "매우 약세",
  "ratioText": "하락 베팅이 상승의 0.7배 — 약세 우위",
  "buckets": [
   {
-   "strike": 9.8,
-   "callOi": 7532,
-   "putOi": 28511
+   "strike": 9.5,
+   "callOi": 12739,
+   "putOi": 115446
   },
   {
-   "strike": 10.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 10.2,
+   "callOi": 915,
+   "putOi": 21890
   },
   {
-   "strike": 11.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 10.9,
+   "callOi": 4068,
+   "putOi": 32815
   },
   {
-   "strike": 11.8,
-   "callOi": 9105,
-   "putOi": 23457
+   "strike": 11.5,
+   "callOi": 30083,
+   "putOi": 69226
   },
   {
-   "strike": 12.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 12.2,
+   "callOi": 95329,
+   "putOi": 73514
   },
   {
-   "strike": 13.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 12.8,
+   "callOi": 61938,
+   "putOi": 32886
   },
   {
-   "strike": 13.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 13.5,
+   "callOi": 6987,
+   "putOi": 50
   }
  ],
- "maxPain": 11.82,
+ "maxPain": 12.0,
  "trend": [
-  {
-   "date": "2026-10-29",
-   "score": 49,
-   "price": NaN
-  },
   {
    "date": "2026-10-30",
    "score": 70,
@@ -194,6 +189,11 @@
    "date": "2026-12-09",
    "score": 19,
    "price": 11.79
+  },
+  {
+   "date": "2026-12-10",
+   "score": 19,
+   "price": 11.52
   }
  ]
 }

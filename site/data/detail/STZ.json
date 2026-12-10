@@ -1,55 +1,50 @@
 {
  "ticker": "STZ",
  "name": "컨스텔레이션브랜즈",
- "price": 146.05,
- "dataAsOf": "2026-12-09",
- "score": 63,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 1.3배 — 강세 우위",
+ "price": 145.15,
+ "dataAsOf": "2026-12-10",
+ "score": 51,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 121.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 120.3,
+   "callOi": 2211,
+   "putOi": 1105
   },
   {
-   "strike": 129.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 128.6,
+   "callOi": 2328,
+   "putOi": 4791
   },
   {
-   "strike": 137.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 136.9,
+   "callOi": 3481,
+   "putOi": 3723
   },
   {
-   "strike": 146.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 145.1,
+   "callOi": 1732,
+   "putOi": 2111
   },
   {
-   "strike": 154.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 153.4,
+   "callOi": 3705,
+   "putOi": 1643
   },
   {
-   "strike": 162.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 161.7,
+   "callOi": 2280,
+   "putOi": 739
   },
   {
-   "strike": 171.1,
-   "callOi": 0,
-   "putOi": 96
+   "strike": 170.0,
+   "callOi": 741,
+   "putOi": 218
   }
  ],
- "maxPain": 195.0,
+ "maxPain": 135.0,
  "trend": [
-  {
-   "date": "2026-10-29",
-   "score": 12,
-   "price": NaN
-  },
   {
    "date": "2026-10-30",
    "score": 99,
@@ -194,6 +189,11 @@
    "date": "2026-12-09",
    "score": 63,
    "price": 146.05
+  },
+  {
+   "date": "2026-12-10",
+   "score": 51,
+   "price": 145.15
   }
  ]
 }

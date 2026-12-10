@@ -1,55 +1,50 @@
 {
  "ticker": "TTWO",
  "name": "테이크투",
- "price": 237.24,
- "dataAsOf": "2026-12-09",
- "score": 16,
- "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 2.3배 — 약세 우위",
+ "price": 240.51,
+ "dataAsOf": "2026-12-10",
+ "score": 20,
+ "label": "약세",
+ "ratioText": "하락 베팅이 상승의 2.1배 — 약세 우위",
  "buckets": [
   {
-   "strike": 196.6,
-   "callOi": 112,
-   "putOi": 27684
+   "strike": 199.3,
+   "callOi": 3909,
+   "putOi": 14524
   },
   {
-   "strike": 210.1,
-   "callOi": 270,
-   "putOi": 17463
+   "strike": 213.0,
+   "callOi": 3521,
+   "putOi": 17272
   },
   {
-   "strike": 223.7,
-   "callOi": 494,
-   "putOi": 9326
+   "strike": 226.8,
+   "callOi": 14263,
+   "putOi": 9444
   },
   {
-   "strike": 237.2,
-   "callOi": 847,
-   "putOi": 1556
+   "strike": 240.5,
+   "callOi": 7297,
+   "putOi": 1640
   },
   {
-   "strike": 250.8,
-   "callOi": 3129,
-   "putOi": 1329
+   "strike": 254.3,
+   "callOi": 20643,
+   "putOi": 2197
   },
   {
-   "strike": 264.4,
-   "callOi": 880,
-   "putOi": 1495
+   "strike": 268.0,
+   "callOi": 7675,
+   "putOi": 541
   },
   {
-   "strike": 277.9,
-   "callOi": 46,
+   "strike": 281.7,
+   "callOi": 6950,
    "putOi": 69
   }
  ],
- "maxPain": 240.0,
+ "maxPain": 220.0,
  "trend": [
-  {
-   "date": "2026-10-29",
-   "score": 73,
-   "price": NaN
-  },
   {
    "date": "2026-10-30",
    "score": 41,
@@ -194,6 +189,11 @@
    "date": "2026-12-09",
    "score": 16,
    "price": 237.24
+  },
+  {
+   "date": "2026-12-10",
+   "score": 20,
+   "price": 240.51
   }
  ]
 }

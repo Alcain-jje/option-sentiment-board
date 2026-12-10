@@ -1,16 +1,16 @@
 {
  "ticker": "SNAP",
  "name": "스냅",
- "price": 5.31,
- "dataAsOf": "2026-12-09",
- "score": 85,
- "label": "매우 강세",
- "ratioText": "상승 베팅이 하락의 4.8배 — 강세 우위",
+ "price": 5.33,
+ "dataAsOf": "2026-12-10",
+ "score": 19,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 0.5배 — 약세 우위",
  "buckets": [
   {
    "strike": 4.4,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 1281,
+   "putOi": 5620
   },
   {
    "strike": 4.7,
@@ -19,8 +19,8 @@
   },
   {
    "strike": 5.0,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 47650,
+   "putOi": 55317
   },
   {
    "strike": 5.3,
@@ -29,13 +29,13 @@
   },
   {
    "strike": 5.6,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 13596,
+   "putOi": 5327
   },
   {
    "strike": 5.9,
-   "callOi": 0,
-   "putOi": 0
+   "callOi": 61060,
+   "putOi": 36533
   },
   {
    "strike": 6.2,
@@ -43,13 +43,8 @@
    "putOi": 0
   }
  ],
- "maxPain": null,
+ "maxPain": 6.0,
  "trend": [
-  {
-   "date": "2026-10-29",
-   "score": 21,
-   "price": NaN
-  },
   {
    "date": "2026-10-30",
    "score": 6,
@@ -194,6 +189,11 @@
    "date": "2026-12-09",
    "score": 85,
    "price": 5.31
+  },
+  {
+   "date": "2026-12-10",
+   "score": 19,
+   "price": 5.33
   }
  ]
 }

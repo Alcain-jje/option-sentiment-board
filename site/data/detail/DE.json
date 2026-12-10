@@ -1,55 +1,50 @@
 {
  "ticker": "DE",
  "name": "존디어",
- "price": 652.69,
- "dataAsOf": "2026-12-09",
- "score": 38,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 1.0배 — 약세 우위",
+ "price": 663.88,
+ "dataAsOf": "2026-12-10",
+ "score": 52,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 540.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 550.1,
+   "callOi": 511,
+   "putOi": 1403
   },
   {
-   "strike": 578.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 588.0,
+   "callOi": 895,
+   "putOi": 3536
   },
   {
-   "strike": 615.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 625.9,
+   "callOi": 2164,
+   "putOi": 3370
   },
   {
-   "strike": 652.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 663.9,
+   "callOi": 2922,
+   "putOi": 2509
   },
   {
-   "strike": 690.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 701.8,
+   "callOi": 3227,
+   "putOi": 689
   },
   {
-   "strike": 727.3,
-   "callOi": 0,
-   "putOi": 3
+   "strike": 739.8,
+   "callOi": 1511,
+   "putOi": 30
   },
   {
-   "strike": 764.6,
-   "callOi": 0,
-   "putOi": 9
+   "strike": 777.7,
+   "callOi": 1203,
+   "putOi": 10
   }
  ],
- "maxPain": 410.0,
+ "maxPain": 620.0,
  "trend": [
-  {
-   "date": "2026-10-29",
-   "score": 73,
-   "price": NaN
-  },
   {
    "date": "2026-10-30",
    "score": 24,
@@ -194,6 +189,11 @@
    "date": "2026-12-09",
    "score": 38,
    "price": 652.69
+  },
+  {
+   "date": "2026-12-10",
+   "score": 52,
+   "price": 663.88
   }
  ]
 }

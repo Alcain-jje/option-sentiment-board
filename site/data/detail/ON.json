@@ -1,55 +1,50 @@
 {
  "ticker": "ON",
  "name": "온세미",
- "price": 62.22,
- "dataAsOf": "2026-12-09",
- "score": 0,
- "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 3.6배 — 평소보다 뚜렷한 약세",
+ "price": 64.49,
+ "dataAsOf": "2026-12-10",
+ "score": 62,
+ "label": "강세",
+ "ratioText": "상승 베팅이 하락의 1.4배 — 강세 우위",
  "buckets": [
   {
-   "strike": 51.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 53.4,
+   "callOi": 936,
+   "putOi": 6815
   },
   {
-   "strike": 55.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 57.1,
+   "callOi": 408,
+   "putOi": 579
   },
   {
-   "strike": 58.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 60.8,
+   "callOi": 1590,
+   "putOi": 10364
   },
   {
-   "strike": 62.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 64.5,
+   "callOi": 3209,
+   "putOi": 10687
   },
   {
-   "strike": 65.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 68.2,
+   "callOi": 6644,
+   "putOi": 7304
   },
   {
-   "strike": 69.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 71.9,
+   "callOi": 7719,
+   "putOi": 1099
   },
   {
-   "strike": 72.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 75.5,
+   "callOi": 7804,
+   "putOi": 5057
   }
  ],
- "maxPain": 30.0,
+ "maxPain": 70.0,
  "trend": [
-  {
-   "date": "2026-10-29",
-   "score": 12,
-   "price": NaN
-  },
   {
    "date": "2026-10-30",
    "score": 28,
@@ -194,6 +189,11 @@
    "date": "2026-12-09",
    "score": 0,
    "price": 62.22
+  },
+  {
+   "date": "2026-12-10",
+   "score": 62,
+   "price": 64.49
   }
  ]
 }

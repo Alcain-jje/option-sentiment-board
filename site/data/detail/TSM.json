@@ -1,55 +1,50 @@
 {
  "ticker": "TSM",
  "name": "TSMC",
- "price": 337.64,
- "dataAsOf": "2026-12-09",
- "score": 65,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 1.2배 — 강세 우위",
+ "price": 341.43,
+ "dataAsOf": "2026-12-10",
+ "score": 98,
+ "label": "매우 강세",
+ "ratioText": "상승 베팅이 하락의 3.6배 — 평소보다 훨씬 강세",
  "buckets": [
   {
-   "strike": 279.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 282.9,
+   "callOi": 5669,
+   "putOi": 23402
   },
   {
-   "strike": 299.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 302.4,
+   "callOi": 9068,
+   "putOi": 44701
   },
   {
-   "strike": 318.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 321.9,
+   "callOi": 13427,
+   "putOi": 52416
   },
   {
-   "strike": 337.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 341.4,
+   "callOi": 21307,
+   "putOi": 44897
   },
   {
-   "strike": 356.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 360.9,
+   "callOi": 48820,
+   "putOi": 45063
   },
   {
-   "strike": 376.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 380.5,
+   "callOi": 41521,
+   "putOi": 21766
   },
   {
-   "strike": 395.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 400.0,
+   "callOi": 26574,
+   "putOi": 32318
   }
  ],
- "maxPain": 80.0,
+ "maxPain": 370.0,
  "trend": [
-  {
-   "date": "2026-10-29",
-   "score": 53,
-   "price": NaN
-  },
   {
    "date": "2026-10-30",
    "score": 80,
@@ -194,6 +189,11 @@
    "date": "2026-12-09",
    "score": 65,
    "price": 337.64
+  },
+  {
+   "date": "2026-12-10",
+   "score": 98,
+   "price": 341.43
   }
  ]
 }

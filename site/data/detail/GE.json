@@ -1,55 +1,50 @@
 {
  "ticker": "GE",
  "name": "GE에어로스페이스",
- "price": 334.71,
- "dataAsOf": "2026-12-09",
- "score": 98,
- "label": "매우 강세",
- "ratioText": "상승 베팅이 하락의 16.6배 — 평소보다 훨씬 강세",
+ "price": 346.12,
+ "dataAsOf": "2026-12-10",
+ "score": 70,
+ "label": "강세",
+ "ratioText": "상승 베팅이 하락의 2.0배 — 강세 우위",
  "buckets": [
   {
-   "strike": 277.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 286.8,
+   "callOi": 1295,
+   "putOi": 7670
   },
   {
-   "strike": 296.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 306.6,
+   "callOi": 19632,
+   "putOi": 18210
   },
   {
-   "strike": 315.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 326.3,
+   "callOi": 10870,
+   "putOi": 7401
   },
   {
-   "strike": 334.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 346.1,
+   "callOi": 50944,
+   "putOi": 7076
   },
   {
-   "strike": 353.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 365.9,
+   "callOi": 48619,
+   "putOi": 795
   },
   {
-   "strike": 373.0,
-   "callOi": 0,
-   "putOi": 5
+   "strike": 385.7,
+   "callOi": 30836,
+   "putOi": 14
   },
   {
-   "strike": 392.1,
-   "callOi": 0,
+   "strike": 405.5,
+   "callOi": 6503,
    "putOi": 0
   }
  ],
- "maxPain": 165.0,
+ "maxPain": 305.0,
  "trend": [
-  {
-   "date": "2026-10-29",
-   "score": 96,
-   "price": NaN
-  },
   {
    "date": "2026-10-30",
    "score": 100,
@@ -194,6 +189,11 @@
    "date": "2026-12-09",
    "score": 98,
    "price": 334.71
+  },
+  {
+   "date": "2026-12-10",
+   "score": 70,
+   "price": 346.12
   }
  ]
 }

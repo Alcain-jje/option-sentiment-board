@@ -1,55 +1,50 @@
 {
  "ticker": "GS",
  "name": "골드만삭스",
- "price": 806.23,
- "dataAsOf": "2026-12-09",
- "score": 79,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 1.6배 — 강세 우위",
+ "price": 816.21,
+ "dataAsOf": "2026-12-10",
+ "score": 85,
+ "label": "매우 강세",
+ "ratioText": "상승 베팅이 하락의 2.1배 — 강세 우위",
  "buckets": [
   {
-   "strike": 668.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 676.3,
+   "callOi": 516,
+   "putOi": 5341
   },
   {
-   "strike": 714.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 722.9,
+   "callOi": 1614,
+   "putOi": 14896
   },
   {
-   "strike": 760.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 769.6,
+   "callOi": 3194,
+   "putOi": 13936
   },
   {
-   "strike": 806.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 816.2,
+   "callOi": 7063,
+   "putOi": 13744
   },
   {
-   "strike": 852.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 862.9,
+   "callOi": 13596,
+   "putOi": 10822
   },
   {
-   "strike": 898.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 909.5,
+   "callOi": 10340,
+   "putOi": 6949
   },
   {
-   "strike": 944.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 956.1,
+   "callOi": 9301,
+   "putOi": 2003
   }
  ],
- "maxPain": 320.0,
+ "maxPain": 850.0,
  "trend": [
-  {
-   "date": "2026-10-29",
-   "score": 58,
-   "price": NaN
-  },
   {
    "date": "2026-10-30",
    "score": 44,
@@ -194,6 +189,11 @@
    "date": "2026-12-09",
    "score": 79,
    "price": 806.23
+  },
+  {
+   "date": "2026-12-10",
+   "score": 85,
+   "price": 816.21
   }
  ]
 }

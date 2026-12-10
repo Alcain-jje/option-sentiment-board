@@ -1,55 +1,50 @@
 {
  "ticker": "NEM",
  "name": "뉴몬트",
- "price": 111.36,
- "dataAsOf": "2026-12-09",
- "score": 12,
+ "price": 114.58,
+ "dataAsOf": "2026-12-10",
+ "score": 19,
  "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 0.9배 — 약세 우위",
+ "ratioText": "하락 베팅이 상승의 0.8배 — 약세 우위",
  "buckets": [
   {
-   "strike": 92.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 94.9,
+   "callOi": 3424,
+   "putOi": 13335
   },
   {
-   "strike": 98.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 101.5,
+   "callOi": 7818,
+   "putOi": 14446
   },
   {
-   "strike": 105.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 108.0,
+   "callOi": 12891,
+   "putOi": 25374
   },
   {
-   "strike": 111.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 114.6,
+   "callOi": 9995,
+   "putOi": 11904
   },
   {
-   "strike": 117.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 121.1,
+   "callOi": 13046,
+   "putOi": 3056
   },
   {
-   "strike": 124.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 127.7,
+   "callOi": 19444,
+   "putOi": 7047
   },
   {
-   "strike": 130.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 134.2,
+   "callOi": 6691,
+   "putOi": 786
   }
  ],
- "maxPain": 62.5,
+ "maxPain": 100.0,
  "trend": [
-  {
-   "date": "2026-10-29",
-   "score": 67,
-   "price": NaN
-  },
   {
    "date": "2026-10-30",
    "score": 15,
@@ -194,6 +189,11 @@
    "date": "2026-12-09",
    "score": 12,
    "price": 111.36
+  },
+  {
+   "date": "2026-12-10",
+   "score": 19,
+   "price": 114.58
   }
  ]
 }

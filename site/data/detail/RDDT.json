@@ -1,55 +1,50 @@
 {
  "ticker": "RDDT",
  "name": "레딧",
- "price": 96.7,
- "dataAsOf": "2026-12-09",
- "score": 36,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 0.8배 — 약세 우위",
+ "price": 96.29,
+ "dataAsOf": "2026-12-10",
+ "score": 16,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 1.1배 — 약세 우위",
  "buckets": [
   {
-   "strike": 80.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 79.8,
+   "callOi": 662,
+   "putOi": 9232
   },
   {
-   "strike": 85.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 85.3,
+   "callOi": 1640,
+   "putOi": 6334
   },
   {
-   "strike": 91.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 90.8,
+   "callOi": 1928,
+   "putOi": 7896
   },
   {
-   "strike": 96.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 96.3,
+   "callOi": 5808,
+   "putOi": 4811
   },
   {
-   "strike": 102.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 101.8,
+   "callOi": 9486,
+   "putOi": 5833
   },
   {
-   "strike": 107.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 107.3,
+   "callOi": 14462,
+   "putOi": 5054
   },
   {
-   "strike": 113.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 112.8,
+   "callOi": 11541,
+   "putOi": 27190
   }
  ],
- "maxPain": 300.0,
+ "maxPain": 115.0,
  "trend": [
-  {
-   "date": "2026-10-29",
-   "score": 8,
-   "price": NaN
-  },
   {
    "date": "2026-10-30",
    "score": 20,
@@ -194,6 +189,11 @@
    "date": "2026-12-09",
    "score": 36,
    "price": 96.7
+  },
+  {
+   "date": "2026-12-10",
+   "score": 16,
+   "price": 96.29
   }
  ]
 }

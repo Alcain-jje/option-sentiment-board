@@ -1,55 +1,50 @@
 {
  "ticker": "GME",
  "name": "게임스톱",
- "price": 25.41,
- "dataAsOf": "2026-12-09",
- "score": 6,
- "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 0.3배 — 평소보다 뚜렷한 약세",
+ "price": 25.33,
+ "dataAsOf": "2026-12-10",
+ "score": 29,
+ "label": "약세",
+ "ratioText": "하락 베팅이 상승의 0.2배 — 약세 우위",
  "buckets": [
   {
-   "strike": 21.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 21.0,
+   "callOi": 6525,
+   "putOi": 11545
   },
   {
-   "strike": 22.5,
-   "callOi": 4,
-   "putOi": 0
+   "strike": 22.4,
+   "callOi": 28087,
+   "putOi": 29109
   },
   {
-   "strike": 24.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 23.9,
+   "callOi": 15544,
+   "putOi": 26661
   },
   {
-   "strike": 25.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 25.3,
+   "callOi": 109900,
+   "putOi": 37112
   },
   {
-   "strike": 26.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 26.8,
+   "callOi": 48255,
+   "putOi": 9350
   },
   {
-   "strike": 28.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 28.2,
+   "callOi": 31422,
+   "putOi": 2083
   },
   {
-   "strike": 29.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 29.7,
+   "callOi": 155942,
+   "putOi": 16306
   }
  ],
- "maxPain": 65.0,
+ "maxPain": 24.0,
  "trend": [
-  {
-   "date": "2026-10-29",
-   "score": 72,
-   "price": NaN
-  },
   {
    "date": "2026-10-30",
    "score": 87,
@@ -194,6 +189,11 @@
    "date": "2026-12-09",
    "score": 6,
    "price": 25.41
+  },
+  {
+   "date": "2026-12-10",
+   "score": 29,
+   "price": 25.33
   }
  ]
 }

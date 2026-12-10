@@ -1,55 +1,50 @@
 {
  "ticker": "ULTA",
  "name": "울타뷰티",
- "price": 662.44,
- "dataAsOf": "2026-12-09",
- "score": 33,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 1.4배 — 약세 우위",
+ "price": 657.96,
+ "dataAsOf": "2026-12-10",
+ "score": 56,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 548.9,
-   "callOi": 1,
-   "putOi": 0
+   "strike": 545.2,
+   "callOi": 708,
+   "putOi": 1028
   },
   {
-   "strike": 586.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 582.8,
+   "callOi": 1511,
+   "putOi": 1997
   },
   {
-   "strike": 624.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 620.4,
+   "callOi": 730,
+   "putOi": 2389
   },
   {
-   "strike": 662.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 658.0,
+   "callOi": 1987,
+   "putOi": 2701
   },
   {
-   "strike": 700.3,
-   "callOi": 0,
+   "strike": 695.6,
+   "callOi": 2530,
+   "putOi": 142
+  },
+  {
+   "strike": 733.2,
+   "callOi": 1455,
+   "putOi": 39
+  },
+  {
+   "strike": 770.8,
+   "callOi": 428,
    "putOi": 2
-  },
-  {
-   "strike": 738.1,
-   "callOi": 0,
-   "putOi": 8
-  },
-  {
-   "strike": 776.0,
-   "callOi": 10,
-   "putOi": 1
   }
  ],
- "maxPain": 380.0,
+ "maxPain": 610.0,
  "trend": [
-  {
-   "date": "2026-10-29",
-   "score": 21,
-   "price": NaN
-  },
   {
    "date": "2026-10-30",
    "score": 27,
@@ -194,6 +189,11 @@
    "date": "2026-12-09",
    "score": 33,
    "price": 662.44
+  },
+  {
+   "date": "2026-12-10",
+   "score": 56,
+   "price": 657.96
   }
  ]
 }

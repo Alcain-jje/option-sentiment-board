@@ -1,55 +1,50 @@
 {
  "ticker": "META",
  "name": "메타",
- "price": 660.62,
- "dataAsOf": "2026-12-09",
- "score": 47,
- "label": "중립",
- "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+ "price": 651.17,
+ "dataAsOf": "2026-12-10",
+ "score": 19,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 0.6배 — 약세 우위",
  "buckets": [
   {
-   "strike": 547.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 539.5,
+   "callOi": 9285,
+   "putOi": 53301
   },
   {
-   "strike": 585.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 576.8,
+   "callOi": 16858,
+   "putOi": 53753
   },
   {
-   "strike": 622.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 614.0,
+   "callOi": 44661,
+   "putOi": 64509
   },
   {
-   "strike": 660.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 651.2,
+   "callOi": 73209,
+   "putOi": 41259
   },
   {
-   "strike": 698.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 688.4,
+   "callOi": 139708,
+   "putOi": 25302
   },
   {
-   "strike": 736.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 725.6,
+   "callOi": 104529,
+   "putOi": 7860
   },
   {
-   "strike": 773.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 762.8,
+   "callOi": 160112,
+   "putOi": 6367
   }
  ],
- "maxPain": 55.0,
+ "maxPain": 630.0,
  "trend": [
-  {
-   "date": "2026-10-29",
-   "score": 42,
-   "price": NaN
-  },
   {
    "date": "2026-10-30",
    "score": 78,
@@ -194,6 +189,11 @@
    "date": "2026-12-09",
    "score": 47,
    "price": 660.62
+  },
+  {
+   "date": "2026-12-10",
+   "score": 19,
+   "price": 651.17
   }
  ]
 }

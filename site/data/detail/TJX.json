@@ -1,55 +1,50 @@
 {
  "ticker": "TJX",
  "name": "TJX",
- "price": 136.87,
- "dataAsOf": "2026-12-09",
- "score": 88,
- "label": "매우 강세",
- "ratioText": "상승 베팅이 하락의 1.9배 — 강세 우위",
+ "price": 137.61,
+ "dataAsOf": "2026-12-10",
+ "score": 69,
+ "label": "강세",
+ "ratioText": "상승 베팅이 하락의 1.4배 — 강세 우위",
  "buckets": [
   {
-   "strike": 113.4,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 114.0,
+   "callOi": 125,
+   "putOi": 2353
   },
   {
-   "strike": 121.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 121.9,
+   "callOi": 1086,
+   "putOi": 16810
   },
   {
-   "strike": 129.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 129.7,
+   "callOi": 1793,
+   "putOi": 24699
   },
   {
-   "strike": 136.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 137.6,
+   "callOi": 10801,
+   "putOi": 16282
   },
   {
-   "strike": 144.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 145.5,
+   "callOi": 11185,
+   "putOi": 1979
   },
   {
-   "strike": 152.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 153.3,
+   "callOi": 10050,
+   "putOi": 2502
   },
   {
-   "strike": 160.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 161.2,
+   "callOi": 5969,
+   "putOi": 555
   }
  ],
- "maxPain": 90.0,
+ "maxPain": 140.0,
  "trend": [
-  {
-   "date": "2026-10-29",
-   "score": 14,
-   "price": NaN
-  },
   {
    "date": "2026-10-30",
    "score": 15,
@@ -194,6 +189,11 @@
    "date": "2026-12-09",
    "score": 88,
    "price": 136.87
+  },
+  {
+   "date": "2026-12-10",
+   "score": 69,
+   "price": 137.61
   }
  ]
 }

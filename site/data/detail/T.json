@@ -1,55 +1,50 @@
 {
  "ticker": "T",
  "name": "AT&T",
- "price": 22.89,
- "dataAsOf": "2026-12-09",
- "score": 58,
+ "price": 22.33,
+ "dataAsOf": "2026-12-10",
+ "score": 56,
  "label": "중립",
  "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 19.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 18.5,
+   "callOi": 648,
+   "putOi": 15951
   },
   {
-   "strike": 20.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 19.8,
+   "callOi": 13166,
+   "putOi": 26270
   },
   {
-   "strike": 21.6,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 21.1,
+   "callOi": 17053,
+   "putOi": 31472
   },
   {
-   "strike": 22.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 22.3,
+   "callOi": 31668,
+   "putOi": 38390
   },
   {
-   "strike": 24.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 23.6,
+   "callOi": 111783,
+   "putOi": 32380
   },
   {
-   "strike": 25.5,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 24.9,
+   "callOi": 66723,
+   "putOi": 25997
   },
   {
-   "strike": 26.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 26.2,
+   "callOi": 29205,
+   "putOi": 1857
   }
  ],
- "maxPain": 11.0,
+ "maxPain": 23.0,
  "trend": [
-  {
-   "date": "2026-10-29",
-   "score": 49,
-   "price": NaN
-  },
   {
    "date": "2026-10-30",
    "score": 5,
@@ -194,6 +189,11 @@
    "date": "2026-12-09",
    "score": 58,
    "price": 22.89
+  },
+  {
+   "date": "2026-12-10",
+   "score": 56,
+   "price": 22.33
   }
  ]
 }

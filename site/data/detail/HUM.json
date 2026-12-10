@@ -1,55 +1,50 @@
 {
  "ticker": "HUM",
  "name": "휴마나",
- "price": 421.05,
- "dataAsOf": "2026-12-09",
- "score": 36,
+ "price": 424.0,
+ "dataAsOf": "2026-12-10",
+ "score": 24,
  "label": "약세",
- "ratioText": "하락 베팅이 상승의 1.3배 — 약세 우위",
+ "ratioText": "하락 베팅이 상승의 1.5배 — 약세 우위",
  "buckets": [
   {
-   "strike": 348.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 351.3,
+   "callOi": 1006,
+   "putOi": 2749
   },
   {
-   "strike": 372.9,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 375.5,
+   "callOi": 712,
+   "putOi": 3458
   },
   {
-   "strike": 397.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 399.8,
+   "callOi": 3282,
+   "putOi": 6365
   },
   {
-   "strike": 421.0,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 424.0,
+   "callOi": 4080,
+   "putOi": 3196
   },
   {
-   "strike": 445.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 448.2,
+   "callOi": 3623,
+   "putOi": 3463
   },
   {
-   "strike": 469.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 472.5,
+   "callOi": 3881,
+   "putOi": 33
   },
   {
-   "strike": 493.2,
-   "callOi": 0,
-   "putOi": 1
+   "strike": 496.7,
+   "callOi": 3704,
+   "putOi": 10
   }
  ],
- "maxPain": 180.0,
+ "maxPain": 360.0,
  "trend": [
-  {
-   "date": "2026-10-29",
-   "score": 18,
-   "price": NaN
-  },
   {
    "date": "2026-10-30",
    "score": 29,
@@ -194,6 +189,11 @@
    "date": "2026-12-09",
    "score": 36,
    "price": 421.05
+  },
+  {
+   "date": "2026-12-10",
+   "score": 24,
+   "price": 424.0
   }
  ]
 }

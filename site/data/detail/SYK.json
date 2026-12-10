@@ -1,55 +1,50 @@
 {
  "ticker": "SYK",
  "name": "스트라이커",
- "price": 305.72,
- "dataAsOf": "2026-12-09",
- "score": 6,
- "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 2.2배 — 평소보다 뚜렷한 약세",
+ "price": 305.85,
+ "dataAsOf": "2026-12-10",
+ "score": 32,
+ "label": "약세",
+ "ratioText": "하락 베팅이 상승의 1.0배 — 약세 우위",
  "buckets": [
   {
-   "strike": 253.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 253.4,
+   "callOi": 58,
+   "putOi": 1737
   },
   {
-   "strike": 270.8,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 270.9,
+   "callOi": 182,
+   "putOi": 381
   },
   {
-   "strike": 288.3,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 288.4,
+   "callOi": 684,
+   "putOi": 2474
   },
   {
-   "strike": 305.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 305.9,
+   "callOi": 1097,
+   "putOi": 2528
   },
   {
-   "strike": 323.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 323.3,
+   "callOi": 4182,
+   "putOi": 2133
   },
   {
-   "strike": 340.7,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 340.8,
+   "callOi": 1923,
+   "putOi": 694
   },
   {
-   "strike": 358.1,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 358.3,
+   "callOi": 2439,
+   "putOi": 799
   }
  ],
- "maxPain": 380.0,
+ "maxPain": 320.0,
  "trend": [
-  {
-   "date": "2026-10-16",
-   "score": 85,
-   "price": 294.66
-  },
   {
    "date": "2026-10-20",
    "score": 79,
@@ -194,6 +189,11 @@
    "date": "2026-12-09",
    "score": 6,
    "price": 305.72
+  },
+  {
+   "date": "2026-12-10",
+   "score": 32,
+   "price": 305.85
   }
  ]
 }
