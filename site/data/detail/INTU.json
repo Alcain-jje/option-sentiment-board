@@ -1,55 +1,50 @@
 {
  "ticker": "INTU",
  "name": "인튜이트",
- "price": 284.44,
- "dataAsOf": "2026-12-10",
- "score": 1,
+ "price": 279.31,
+ "dataAsOf": "2026-12-11",
+ "score": 17,
  "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 2.0배 — 평소보다 뚜렷한 약세",
+ "ratioText": "하락 베팅이 상승의 1.5배 — 약세 우위",
  "buckets": [
   {
-   "strike": 235.7,
-   "callOi": 108,
-   "putOi": 3436
+   "strike": 231.4,
+   "callOi": 70,
+   "putOi": 1775
   },
   {
-   "strike": 251.9,
-   "callOi": 465,
-   "putOi": 6554
+   "strike": 247.4,
+   "callOi": 276,
+   "putOi": 6401
   },
   {
-   "strike": 268.2,
-   "callOi": 2642,
-   "putOi": 3240
+   "strike": 263.3,
+   "callOi": 2438,
+   "putOi": 4773
   },
   {
-   "strike": 284.4,
-   "callOi": 4672,
-   "putOi": 5003
+   "strike": 279.3,
+   "callOi": 3173,
+   "putOi": 3068
   },
   {
-   "strike": 300.7,
-   "callOi": 3935,
-   "putOi": 7902
+   "strike": 295.3,
+   "callOi": 5624,
+   "putOi": 10128
   },
   {
-   "strike": 316.9,
-   "callOi": 3387,
-   "putOi": 3050
+   "strike": 311.2,
+   "callOi": 2385,
+   "putOi": 1800
   },
   {
-   "strike": 333.2,
-   "callOi": 3433,
-   "putOi": 1360
+   "strike": 327.2,
+   "callOi": 3889,
+   "putOi": 2195
   }
  ],
  "maxPain": 300.0,
  "trend": [
-  {
-   "date": "2026-10-30",
-   "score": 44,
-   "price": NaN
-  },
   {
    "date": "2026-10-31",
    "score": 7,
@@ -194,6 +189,11 @@
    "date": "2026-12-10",
    "score": 1,
    "price": 284.44
+  },
+  {
+   "date": "2026-12-11",
+   "score": 17,
+   "price": 279.31
   }
  ]
 }

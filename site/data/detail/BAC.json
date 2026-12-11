@@ -1,55 +1,50 @@
 {
  "ticker": "BAC",
  "name": "뱅크오브아메리카",
- "price": 46.44,
- "dataAsOf": "2026-12-10",
- "score": 45,
- "label": "중립",
- "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+ "price": 45.32,
+ "dataAsOf": "2026-12-11",
+ "score": 0,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 4.0배 — 평소보다 뚜렷한 약세",
  "buckets": [
   {
-   "strike": 38.5,
-   "callOi": 131,
-   "putOi": 3188
+   "strike": 37.6,
+   "callOi": 1169,
+   "putOi": 22901
   },
   {
-   "strike": 41.1,
-   "callOi": 12644,
-   "putOi": 66296
+   "strike": 40.1,
+   "callOi": 8165,
+   "putOi": 47757
   },
   {
-   "strike": 43.8,
-   "callOi": 14864,
-   "putOi": 112345
+   "strike": 42.7,
+   "callOi": 5548,
+   "putOi": 48604
   },
   {
-   "strike": 46.4,
-   "callOi": 45124,
-   "putOi": 79949
+   "strike": 45.3,
+   "callOi": 20883,
+   "putOi": 114909
   },
   {
-   "strike": 49.1,
-   "callOi": 118200,
-   "putOi": 92535
+   "strike": 47.9,
+   "callOi": 83826,
+   "putOi": 83714
   },
   {
-   "strike": 51.7,
-   "callOi": 82364,
-   "putOi": 30571
+   "strike": 50.5,
+   "callOi": 85914,
+   "putOi": 57958
   },
   {
-   "strike": 54.4,
-   "callOi": 81774,
-   "putOi": 26098
+   "strike": 53.1,
+   "callOi": 73922,
+   "putOi": 30317
   }
  ],
  "maxPain": 50.0,
  "trend": [
-  {
-   "date": "2026-10-30",
-   "score": 19,
-   "price": NaN
-  },
   {
    "date": "2026-10-31",
    "score": 49,
@@ -194,6 +189,11 @@
    "date": "2026-12-10",
    "score": 45,
    "price": 46.44
+  },
+  {
+   "date": "2026-12-11",
+   "score": 0,
+   "price": 45.32
   }
  ]
 }

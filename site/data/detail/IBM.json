@@ -1,55 +1,50 @@
 {
  "ticker": "IBM",
  "name": "IBM",
- "price": 283.59,
- "dataAsOf": "2026-12-10",
- "score": 22,
+ "price": 278.38,
+ "dataAsOf": "2026-12-11",
+ "score": 37,
  "label": "약세",
- "ratioText": "하락 베팅이 상승의 0.6배 — 약세 우위",
+ "ratioText": "하락 베팅이 상승의 0.5배 — 약세 우위",
  "buckets": [
   {
-   "strike": 235.0,
-   "callOi": 12589,
-   "putOi": 19880
+   "strike": 230.7,
+   "callOi": 7479,
+   "putOi": 17697
   },
   {
-   "strike": 251.2,
-   "callOi": 16352,
-   "putOi": 16834
+   "strike": 246.6,
+   "callOi": 17040,
+   "putOi": 20393
   },
   {
-   "strike": 267.4,
-   "callOi": 32735,
-   "putOi": 17027
+   "strike": 262.5,
+   "callOi": 32573,
+   "putOi": 19556
   },
   {
-   "strike": 283.6,
-   "callOi": 21111,
-   "putOi": 4981
+   "strike": 278.4,
+   "callOi": 19668,
+   "putOi": 7418
   },
   {
-   "strike": 299.8,
-   "callOi": 28439,
-   "putOi": 228
+   "strike": 294.3,
+   "callOi": 30901,
+   "putOi": 778
   },
   {
-   "strike": 316.0,
-   "callOi": 19710,
-   "putOi": 454
+   "strike": 310.2,
+   "callOi": 16062,
+   "putOi": 438
   },
   {
-   "strike": 332.2,
-   "callOi": 11639,
-   "putOi": 37
+   "strike": 326.1,
+   "callOi": 15785,
+   "putOi": 21
   }
  ],
  "maxPain": 250.0,
  "trend": [
-  {
-   "date": "2026-10-30",
-   "score": 81,
-   "price": NaN
-  },
   {
    "date": "2026-10-31",
    "score": 62,
@@ -194,6 +189,11 @@
    "date": "2026-12-10",
    "score": 22,
    "price": 283.59
+  },
+  {
+   "date": "2026-12-11",
+   "score": 37,
+   "price": 278.38
   }
  ]
 }

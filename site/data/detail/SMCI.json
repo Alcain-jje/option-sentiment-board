@@ -1,55 +1,50 @@
 {
  "ticker": "SMCI",
  "name": "슈퍼마이크로",
- "price": 23.87,
- "dataAsOf": "2026-12-10",
- "score": 12,
+ "price": 22.37,
+ "dataAsOf": "2026-12-11",
+ "score": 2,
  "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 0.6배 — 약세 우위",
+ "ratioText": "하락 베팅이 상승의 1.4배 — 평소보다 뚜렷한 약세",
  "buckets": [
+  {
+   "strike": 18.5,
+   "callOi": 2443,
+   "putOi": 46204
+  },
   {
    "strike": 19.8,
    "callOi": 7286,
-   "putOi": 73908
+   "putOi": 73896
   },
   {
    "strike": 21.1,
-   "callOi": 2761,
-   "putOi": 17775
+   "callOi": 2767,
+   "putOi": 17965
   },
   {
-   "strike": 22.5,
-   "callOi": 13877,
-   "putOi": 39510
+   "strike": 22.4,
+   "callOi": 12973,
+   "putOi": 39493
   },
   {
-   "strike": 23.9,
-   "callOi": 18860,
-   "putOi": 21374
+   "strike": 23.6,
+   "callOi": 12268,
+   "putOi": 21139
   },
   {
-   "strike": 25.2,
-   "callOi": 20553,
-   "putOi": 30361
+   "strike": 24.9,
+   "callOi": 28047,
+   "putOi": 31922
   },
   {
-   "strike": 26.6,
-   "callOi": 60541,
-   "putOi": 26159
-  },
-  {
-   "strike": 28.0,
-   "callOi": 53125,
-   "putOi": 17287
+   "strike": 26.2,
+   "callOi": 46904,
+   "putOi": 15284
   }
  ],
  "maxPain": 27.5,
  "trend": [
-  {
-   "date": "2026-10-30",
-   "score": 3,
-   "price": NaN
-  },
   {
    "date": "2026-10-31",
    "score": 71,
@@ -194,6 +189,11 @@
    "date": "2026-12-10",
    "score": 12,
    "price": 23.87
+  },
+  {
+   "date": "2026-12-11",
+   "score": 2,
+   "price": 22.37
   }
  ]
 }

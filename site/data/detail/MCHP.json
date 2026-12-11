@@ -1,55 +1,50 @@
 {
  "ticker": "MCHP",
  "name": "마이크로칩",
- "price": 60.91,
- "dataAsOf": "2026-12-10",
- "score": 93,
- "label": "매우 강세",
- "ratioText": "상승 베팅이 하락의 9.1배 — 평소보다 훨씬 강세",
+ "price": 57.2,
+ "dataAsOf": "2026-12-11",
+ "score": 16,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 1.3배 — 약세 우위",
  "buckets": [
   {
-   "strike": 50.5,
-   "callOi": 321,
-   "putOi": 8934
+   "strike": 47.4,
+   "callOi": 44,
+   "putOi": 1896
+  },
+  {
+   "strike": 50.7,
+   "callOi": 317,
+   "putOi": 8693
   },
   {
    "strike": 53.9,
    "callOi": 1626,
-   "putOi": 8227
+   "putOi": 8226
   },
   {
-   "strike": 57.4,
-   "callOi": 1968,
-   "putOi": 5116
+   "strike": 57.2,
+   "callOi": 1156,
+   "putOi": 4494
   },
   {
-   "strike": 60.9,
-   "callOi": 7079,
-   "putOi": 9137
+   "strike": 60.5,
+   "callOi": 5686,
+   "putOi": 6565
   },
   {
-   "strike": 64.4,
-   "callOi": 60247,
-   "putOi": 7842
+   "strike": 63.7,
+   "callOi": 60313,
+   "putOi": 10993
   },
   {
-   "strike": 67.9,
-   "callOi": 8912,
-   "putOi": 4903
-  },
-  {
-   "strike": 71.4,
-   "callOi": 14860,
-   "putOi": 6297
+   "strike": 67.0,
+   "callOi": 10978,
+   "putOi": 4506
   }
  ],
  "maxPain": 65.0,
  "trend": [
-  {
-   "date": "2026-10-30",
-   "score": 95,
-   "price": NaN
-  },
   {
    "date": "2026-10-31",
    "score": 26,
@@ -194,6 +189,11 @@
    "date": "2026-12-10",
    "score": 93,
    "price": 60.91
+  },
+  {
+   "date": "2026-12-11",
+   "score": 16,
+   "price": 57.2
   }
  ]
 }

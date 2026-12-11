@@ -1,55 +1,50 @@
 {
  "ticker": "MSTR",
  "name": "스트래티지",
- "price": 70.1,
- "dataAsOf": "2026-12-10",
- "score": 39,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 0.7배 — 약세 우위",
+ "price": 64.33,
+ "dataAsOf": "2026-12-11",
+ "score": 50,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 58.1,
-   "callOi": 6412,
-   "putOi": 56489
+   "strike": 53.3,
+   "callOi": 1535,
+   "putOi": 40890
   },
   {
-   "strike": 62.1,
-   "callOi": 4812,
-   "putOi": 24180
+   "strike": 57.0,
+   "callOi": 771,
+   "putOi": 16088
   },
   {
-   "strike": 66.1,
-   "callOi": 29628,
-   "putOi": 53037
+   "strike": 60.7,
+   "callOi": 7723,
+   "putOi": 66248
   },
   {
-   "strike": 70.1,
-   "callOi": 61449,
-   "putOi": 39601
+   "strike": 64.3,
+   "callOi": 25631,
+   "putOi": 48862
   },
   {
-   "strike": 74.1,
-   "callOi": 93315,
-   "putOi": 24700
+   "strike": 68.0,
+   "callOi": 31536,
+   "putOi": 16727
   },
   {
-   "strike": 78.1,
-   "callOi": 60151,
-   "putOi": 41791
+   "strike": 71.7,
+   "callOi": 44596,
+   "putOi": 41478
   },
   {
-   "strike": 82.1,
-   "callOi": 14638,
-   "putOi": 3656
+   "strike": 75.4,
+   "callOi": 89955,
+   "putOi": 35772
   }
  ],
  "maxPain": 75.0,
  "trend": [
-  {
-   "date": "2026-10-30",
-   "score": 24,
-   "price": NaN
-  },
   {
    "date": "2026-10-31",
    "score": 54,
@@ -194,6 +189,11 @@
    "date": "2026-12-10",
    "score": 39,
    "price": 70.1
+  },
+  {
+   "date": "2026-12-11",
+   "score": 50,
+   "price": 64.33
   }
  ]
 }

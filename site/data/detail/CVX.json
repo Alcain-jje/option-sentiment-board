@@ -1,55 +1,50 @@
 {
  "ticker": "CVX",
  "name": "셰브론",
- "price": 212.37,
- "dataAsOf": "2026-12-10",
- "score": 83,
- "label": "매우 강세",
- "ratioText": "상승 베팅이 하락의 4.2배 — 강세 우위",
+ "price": 210.08,
+ "dataAsOf": "2026-12-11",
+ "score": 36,
+ "label": "약세",
+ "ratioText": "하락 베팅이 상승의 0.5배 — 약세 우위",
  "buckets": [
   {
-   "strike": 176.0,
+   "strike": 174.1,
    "callOi": 5124,
-   "putOi": 17701
+   "putOi": 17699
   },
   {
-   "strike": 188.1,
-   "callOi": 11710,
-   "putOi": 19903
+   "strike": 186.1,
+   "callOi": 11708,
+   "putOi": 19338
   },
   {
-   "strike": 200.2,
-   "callOi": 14466,
-   "putOi": 26758
+   "strike": 198.1,
+   "callOi": 14200,
+   "putOi": 24963
   },
   {
-   "strike": 212.4,
-   "callOi": 24238,
-   "putOi": 17431
+   "strike": 210.1,
+   "callOi": 23678,
+   "putOi": 19723
   },
   {
-   "strike": 224.5,
-   "callOi": 82134,
-   "putOi": 7864
+   "strike": 222.1,
+   "callOi": 22498,
+   "putOi": 6113
   },
   {
-   "strike": 236.6,
-   "callOi": 21587,
-   "putOi": 226
+   "strike": 234.1,
+   "callOi": 82378,
+   "putOi": 2115
   },
   {
-   "strike": 248.8,
+   "strike": 246.1,
    "callOi": 18303,
    "putOi": 39
   }
  ],
  "maxPain": 200.0,
  "trend": [
-  {
-   "date": "2026-10-30",
-   "score": 28,
-   "price": NaN
-  },
   {
    "date": "2026-10-31",
    "score": 86,
@@ -194,6 +189,11 @@
    "date": "2026-12-10",
    "score": 83,
    "price": 212.37
+  },
+  {
+   "date": "2026-12-11",
+   "score": 36,
+   "price": 210.08
   }
  ]
 }

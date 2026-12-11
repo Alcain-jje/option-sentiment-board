@@ -1,55 +1,50 @@
 {
  "ticker": "NUE",
  "name": "뉴코어",
- "price": 266.22,
- "dataAsOf": "2026-12-10",
- "score": 5,
- "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 2.6배 — 평소보다 뚜렷한 약세",
+ "price": 252.93,
+ "dataAsOf": "2026-12-11",
+ "score": 32,
+ "label": "약세",
+ "ratioText": "하락 베팅이 상승의 1.3배 — 약세 우위",
  "buckets": [
   {
-   "strike": 220.6,
-   "callOi": 385,
-   "putOi": 1114
+   "strike": 209.6,
+   "callOi": 206,
+   "putOi": 1998
   },
   {
-   "strike": 235.8,
-   "callOi": 1682,
-   "putOi": 3342
+   "strike": 224.0,
+   "callOi": 1370,
+   "putOi": 2372
   },
   {
-   "strike": 251.0,
-   "callOi": 2129,
-   "putOi": 2318
+   "strike": 238.5,
+   "callOi": 694,
+   "putOi": 2084
   },
   {
-   "strike": 266.2,
-   "callOi": 2764,
-   "putOi": 960
+   "strike": 252.9,
+   "callOi": 3262,
+   "putOi": 2925
   },
   {
-   "strike": 281.4,
+   "strike": 267.4,
+   "callOi": 1630,
+   "putOi": 353
+  },
+  {
+   "strike": 281.8,
    "callOi": 1670,
    "putOi": 203
   },
   {
-   "strike": 296.6,
+   "strike": 296.3,
    "callOi": 2704,
    "putOi": 70
-  },
-  {
-   "strike": 311.9,
-   "callOi": 917,
-   "putOi": 14
   }
  ],
  "maxPain": 230.0,
  "trend": [
-  {
-   "date": "2026-10-30",
-   "score": 93,
-   "price": NaN
-  },
   {
    "date": "2026-10-31",
    "score": 85,
@@ -194,6 +189,11 @@
    "date": "2026-12-10",
    "score": 5,
    "price": 266.22
+  },
+  {
+   "date": "2026-12-11",
+   "score": 32,
+   "price": 252.93
   }
  ]
 }

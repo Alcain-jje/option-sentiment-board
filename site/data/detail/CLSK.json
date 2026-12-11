@@ -1,55 +1,50 @@
 {
  "ticker": "CLSK",
  "name": "클린스파크",
- "price": 5.33,
- "dataAsOf": "2026-12-10",
- "score": 99,
- "label": "매우 강세",
- "ratioText": "상승 베팅이 하락의 9.5배 — 평소보다 훨씬 강세",
+ "price": 5.13,
+ "dataAsOf": "2026-12-11",
+ "score": 9,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 0.7배 — 평소보다 뚜렷한 약세",
  "buckets": [
   {
-   "strike": 4.4,
-   "callOi": 476,
+   "strike": 4.3,
+   "callOi": 0,
+   "putOi": 0
+  },
+  {
+   "strike": 4.5,
+   "callOi": 462,
    "putOi": 5984
   },
   {
-   "strike": 4.7,
+   "strike": 4.8,
    "callOi": 0,
    "putOi": 0
   },
   {
-   "strike": 5.0,
-   "callOi": 12155,
+   "strike": 5.1,
+   "callOi": 12135,
    "putOi": 28539
   },
   {
-   "strike": 5.3,
+   "strike": 5.4,
+   "callOi": 27428,
+   "putOi": 4942
+  },
+  {
+   "strike": 5.7,
    "callOi": 0,
    "putOi": 0
   },
   {
-   "strike": 5.6,
-   "callOi": 24749,
-   "putOi": 4933
-  },
-  {
-   "strike": 5.9,
-   "callOi": 55141,
-   "putOi": 8348
-  },
-  {
-   "strike": 6.2,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 6.0,
+   "callOi": 56555,
+   "putOi": 8354
   }
  ],
  "maxPain": 6.0,
  "trend": [
-  {
-   "date": "2026-10-30",
-   "score": 13,
-   "price": NaN
-  },
   {
    "date": "2026-10-31",
    "score": 86,
@@ -194,6 +189,11 @@
    "date": "2026-12-10",
    "score": 99,
    "price": 5.33
+  },
+  {
+   "date": "2026-12-11",
+   "score": 9,
+   "price": 5.13
   }
  ]
 }

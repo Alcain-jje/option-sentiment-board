@@ -1,55 +1,50 @@
 {
  "ticker": "REGN",
  "name": "리제네론",
- "price": 1052.01,
- "dataAsOf": "2026-12-10",
- "score": 67,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 1.2배 — 강세 우위",
+ "price": 1035.6,
+ "dataAsOf": "2026-12-11",
+ "score": 19,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 1.3배 — 약세 우위",
  "buckets": [
   {
-   "strike": 871.7,
-   "callOi": 1378,
-   "putOi": 766
+   "strike": 858.1,
+   "callOi": 1185,
+   "putOi": 665
   },
   {
-   "strike": 931.8,
-   "callOi": 1201,
-   "putOi": 734
+   "strike": 917.2,
+   "callOi": 1487,
+   "putOi": 716
   },
   {
-   "strike": 991.9,
-   "callOi": 1806,
-   "putOi": 334
+   "strike": 976.4,
+   "callOi": 1885,
+   "putOi": 483
   },
   {
-   "strike": 1052.0,
-   "callOi": 1125,
-   "putOi": 310
+   "strike": 1035.6,
+   "callOi": 1197,
+   "putOi": 373
   },
   {
-   "strike": 1112.1,
-   "callOi": 2249,
-   "putOi": 78
+   "strike": 1094.8,
+   "callOi": 1875,
+   "putOi": 82
   },
   {
-   "strike": 1172.2,
-   "callOi": 274,
+   "strike": 1154.0,
+   "callOi": 742,
    "putOi": 0
   },
   {
-   "strike": 1232.4,
-   "callOi": 21,
+   "strike": 1213.1,
+   "callOi": 110,
    "putOi": 0
   }
  ],
  "maxPain": 800.0,
  "trend": [
-  {
-   "date": "2026-10-30",
-   "score": 13,
-   "price": NaN
-  },
   {
    "date": "2026-10-31",
    "score": 80,
@@ -194,6 +189,11 @@
    "date": "2026-12-10",
    "score": 67,
    "price": 1052.01
+  },
+  {
+   "date": "2026-12-11",
+   "score": 19,
+   "price": 1035.6
   }
  ]
 }

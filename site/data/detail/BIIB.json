@@ -1,55 +1,50 @@
 {
  "ticker": "BIIB",
  "name": "바이오젠",
- "price": 302.15,
- "dataAsOf": "2026-12-10",
- "score": 30,
+ "price": 301.41,
+ "dataAsOf": "2026-12-11",
+ "score": 32,
  "label": "약세",
- "ratioText": "하락 베팅이 상승의 1.5배 — 약세 우위",
+ "ratioText": "하락 베팅이 상승의 1.3배 — 약세 우위",
  "buckets": [
   {
-   "strike": 250.4,
+   "strike": 249.7,
    "callOi": 4415,
    "putOi": 6374
   },
   {
-   "strike": 267.6,
+   "strike": 267.0,
    "callOi": 4359,
-   "putOi": 1852
+   "putOi": 1872
   },
   {
-   "strike": 284.9,
-   "callOi": 2307,
-   "putOi": 946
+   "strike": 284.2,
+   "callOi": 2308,
+   "putOi": 957
   },
   {
-   "strike": 302.1,
-   "callOi": 3264,
-   "putOi": 226
+   "strike": 301.4,
+   "callOi": 3266,
+   "putOi": 232
   },
   {
-   "strike": 319.4,
+   "strike": 318.6,
    "callOi": 1493,
    "putOi": 31
   },
   {
-   "strike": 336.7,
+   "strike": 335.9,
    "callOi": 1108,
    "putOi": 7
   },
   {
-   "strike": 353.9,
+   "strike": 353.1,
    "callOi": 152,
    "putOi": 2
   }
  ],
  "maxPain": 245.0,
  "trend": [
-  {
-   "date": "2026-10-30",
-   "score": 17,
-   "price": NaN
-  },
   {
    "date": "2026-10-31",
    "score": 13,
@@ -194,6 +189,11 @@
    "date": "2026-12-10",
    "score": 30,
    "price": 302.15
+  },
+  {
+   "date": "2026-12-11",
+   "score": 32,
+   "price": 301.41
   }
  ]
 }

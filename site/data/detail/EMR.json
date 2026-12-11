@@ -1,55 +1,50 @@
 {
  "ticker": "EMR",
  "name": "에머슨",
- "price": 161.46,
- "dataAsOf": "2026-12-10",
- "score": 25,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 0.6배 — 약세 우위",
+ "price": 152.84,
+ "dataAsOf": "2026-12-11",
+ "score": 55,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 133.8,
-   "callOi": 323,
-   "putOi": 3701
+   "strike": 126.6,
+   "callOi": 169,
+   "putOi": 3475
   },
   {
-   "strike": 143.0,
+   "strike": 135.4,
+   "callOi": 219,
+   "putOi": 1230
+  },
+  {
+   "strike": 144.1,
    "callOi": 784,
-   "putOi": 4205
+   "putOi": 4209
   },
   {
-   "strike": 152.2,
-   "callOi": 2844,
-   "putOi": 2891
+   "strike": 152.8,
+   "callOi": 2842,
+   "putOi": 2742
   },
   {
-   "strike": 161.5,
+   "strike": 161.6,
    "callOi": 7291,
-   "putOi": 1738
+   "putOi": 1739
   },
   {
-   "strike": 170.7,
-   "callOi": 10460,
-   "putOi": 248
+   "strike": 170.3,
+   "callOi": 6203,
+   "putOi": 204
   },
   {
-   "strike": 179.9,
-   "callOi": 3192,
-   "putOi": 48
-  },
-  {
-   "strike": 189.1,
-   "callOi": 3649,
-   "putOi": 8
+   "strike": 179.0,
+   "callOi": 7451,
+   "putOi": 92
   }
  ],
  "maxPain": 150.0,
  "trend": [
-  {
-   "date": "2026-10-30",
-   "score": 24,
-   "price": NaN
-  },
   {
    "date": "2026-10-31",
    "score": 63,
@@ -194,6 +189,11 @@
    "date": "2026-12-10",
    "score": 25,
    "price": 161.46
+  },
+  {
+   "date": "2026-12-11",
+   "score": 55,
+   "price": 152.84
   }
  ]
 }

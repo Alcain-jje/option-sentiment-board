@@ -1,55 +1,50 @@
 {
  "ticker": "MARA",
  "name": "마라홀딩스",
- "price": 5.52,
- "dataAsOf": "2026-12-10",
- "score": 38,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 0.5배 — 약세 우위",
+ "price": 5.08,
+ "dataAsOf": "2026-12-11",
+ "score": 1,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 1.2배 — 평소보다 뚜렷한 약세",
  "buckets": [
   {
-   "strike": 4.6,
-   "callOi": 7191,
-   "putOi": 13416
+   "strike": 4.2,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 4.9,
+   "strike": 4.5,
+   "callOi": 7182,
+   "putOi": 13498
+  },
+  {
+   "strike": 4.8,
+   "callOi": 0,
+   "putOi": 0
+  },
+  {
+   "strike": 5.1,
    "callOi": 28511,
-   "putOi": 88372
+   "putOi": 93884
   },
   {
-   "strike": 5.2,
+   "strike": 5.4,
+   "callOi": 72387,
+   "putOi": 22862
+  },
+  {
+   "strike": 5.7,
    "callOi": 0,
    "putOi": 0
   },
   {
-   "strike": 5.5,
-   "callOi": 68879,
-   "putOi": 22851
-  },
-  {
-   "strike": 5.8,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": 6.2,
+   "strike": 6.0,
    "callOi": 82985,
-   "putOi": 40511
-  },
-  {
-   "strike": 6.5,
-   "callOi": 12654,
-   "putOi": 10477
+   "putOi": 40519
   }
  ],
  "maxPain": 6.0,
  "trend": [
-  {
-   "date": "2026-10-30",
-   "score": 49,
-   "price": NaN
-  },
   {
    "date": "2026-10-31",
    "score": 49,
@@ -194,6 +189,11 @@
    "date": "2026-12-10",
    "score": 38,
    "price": 5.52
+  },
+  {
+   "date": "2026-12-11",
+   "score": 1,
+   "price": 5.08
   }
  ]
 }

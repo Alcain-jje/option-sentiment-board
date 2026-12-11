@@ -1,55 +1,50 @@
 {
  "ticker": "PRU",
  "name": "푸르덴셜",
- "price": 117.65,
- "dataAsOf": "2026-12-10",
- "score": 64,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 8.3배 — 강세 우위",
+ "price": 109.08,
+ "dataAsOf": "2026-12-11",
+ "score": 54,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 97.5,
-   "callOi": 144,
-   "putOi": 5479
+   "strike": 90.4,
+   "callOi": 15,
+   "putOi": 2029
   },
   {
-   "strike": 104.2,
-   "callOi": 600,
-   "putOi": 1541
+   "strike": 96.6,
+   "callOi": 75,
+   "putOi": 1277
   },
   {
-   "strike": 110.9,
+   "strike": 102.8,
+   "callOi": 669,
+   "putOi": 5743
+  },
+  {
+   "strike": 109.1,
    "callOi": 2258,
    "putOi": 2550
   },
   {
-   "strike": 117.7,
-   "callOi": 4573,
-   "putOi": 1719
+   "strike": 115.3,
+   "callOi": 2000,
+   "putOi": 928
   },
   {
-   "strike": 124.4,
-   "callOi": 4874,
-   "putOi": 317
+   "strike": 121.5,
+   "callOi": 2574,
+   "putOi": 791
   },
   {
-   "strike": 131.1,
-   "callOi": 3631,
-   "putOi": 11
-  },
-  {
-   "strike": 137.8,
-   "callOi": 1990,
-   "putOi": 6
+   "strike": 127.8,
+   "callOi": 8505,
+   "putOi": 329
   }
  ],
  "maxPain": 110.0,
  "trend": [
-  {
-   "date": "2026-10-30",
-   "score": 54,
-   "price": NaN
-  },
   {
    "date": "2026-10-31",
    "score": 65,
@@ -194,6 +189,11 @@
    "date": "2026-12-10",
    "score": 64,
    "price": 117.65
+  },
+  {
+   "date": "2026-12-11",
+   "score": 54,
+   "price": 109.08
   }
  ]
 }

@@ -1,55 +1,50 @@
 {
  "ticker": "TGT",
  "name": "타깃",
- "price": 171.77,
- "dataAsOf": "2026-12-10",
- "score": 82,
- "label": "매우 강세",
- "ratioText": "상승 베팅이 하락의 3.6배 — 강세 우위",
+ "price": 164.99,
+ "dataAsOf": "2026-12-11",
+ "score": 19,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 0.8배 — 약세 우위",
  "buckets": [
   {
-   "strike": 142.3,
-   "callOi": 8799,
-   "putOi": 4652
+   "strike": 136.7,
+   "callOi": 7989,
+   "putOi": 4823
   },
   {
-   "strike": 152.1,
-   "callOi": 9462,
-   "putOi": 12898
+   "strike": 146.1,
+   "callOi": 7945,
+   "putOi": 7750
   },
   {
-   "strike": 162.0,
-   "callOi": 9822,
-   "putOi": 10608
+   "strike": 155.6,
+   "callOi": 9825,
+   "putOi": 14187
   },
   {
-   "strike": 171.8,
-   "callOi": 9381,
-   "putOi": 6302
+   "strike": 165.0,
+   "callOi": 4074,
+   "putOi": 4828
   },
   {
-   "strike": 181.6,
-   "callOi": 16367,
-   "putOi": 1695
+   "strike": 174.4,
+   "callOi": 9890,
+   "putOi": 5966
   },
   {
-   "strike": 191.4,
-   "callOi": 7875,
-   "putOi": 87
+   "strike": 183.8,
+   "callOi": 15999,
+   "putOi": 1122
   },
   {
-   "strike": 201.2,
-   "callOi": 2230,
-   "putOi": 13
+   "strike": 193.3,
+   "callOi": 7576,
+   "putOi": 86
   }
  ],
  "maxPain": 150.0,
  "trend": [
-  {
-   "date": "2026-10-30",
-   "score": 56,
-   "price": NaN
-  },
   {
    "date": "2026-10-31",
    "score": 21,
@@ -194,6 +189,11 @@
    "date": "2026-12-10",
    "score": 82,
    "price": 171.77
+  },
+  {
+   "date": "2026-12-11",
+   "score": 19,
+   "price": 164.99
   }
  ]
 }

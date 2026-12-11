@@ -1,55 +1,50 @@
 {
  "ticker": "ROST",
  "name": "로스스토어스",
- "price": 194.99,
- "dataAsOf": "2026-12-10",
- "score": 27,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 2.7배 — 약세 우위",
+ "price": 189.96,
+ "dataAsOf": "2026-12-11",
+ "score": 6,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 8.6배 — 평소보다 뚜렷한 약세",
  "buckets": [
   {
-   "strike": 161.6,
-   "callOi": 46,
-   "putOi": 171
+   "strike": 157.4,
+   "callOi": 73,
+   "putOi": 203
   },
   {
-   "strike": 172.7,
-   "callOi": 41,
-   "putOi": 920
+   "strike": 168.3,
+   "callOi": 12,
+   "putOi": 804
   },
   {
-   "strike": 183.8,
-   "callOi": 556,
-   "putOi": 864
+   "strike": 179.1,
+   "callOi": 513,
+   "putOi": 653
   },
   {
-   "strike": 195.0,
-   "callOi": 1027,
-   "putOi": 22138
+   "strike": 190.0,
+   "callOi": 402,
+   "putOi": 19264
   },
   {
-   "strike": 206.1,
-   "callOi": 1156,
-   "putOi": 2802
+   "strike": 200.8,
+   "callOi": 799,
+   "putOi": 4107
   },
   {
-   "strike": 217.3,
-   "callOi": 1092,
-   "putOi": 1705
+   "strike": 211.7,
+   "callOi": 1682,
+   "putOi": 2097
   },
   {
-   "strike": 228.4,
-   "callOi": 947,
-   "putOi": 139
+   "strike": 222.5,
+   "callOi": 632,
+   "putOi": 1658
   }
  ],
  "maxPain": 210.0,
  "trend": [
-  {
-   "date": "2026-10-30",
-   "score": 71,
-   "price": NaN
-  },
   {
    "date": "2026-10-31",
    "score": 34,
@@ -194,6 +189,11 @@
    "date": "2026-12-10",
    "score": 27,
    "price": 194.99
+  },
+  {
+   "date": "2026-12-11",
+   "score": 6,
+   "price": 189.96
   }
  ]
 }
