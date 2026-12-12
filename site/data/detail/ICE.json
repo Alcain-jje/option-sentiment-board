@@ -1,55 +1,50 @@
 {
  "ticker": "ICE",
  "name": "인터콘티넨탈익스체인지",
- "price": 181.1,
- "dataAsOf": "2026-12-11",
- "score": 79,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 2.5배 — 강세 우위",
+ "price": 180.04,
+ "dataAsOf": "2026-12-12",
+ "score": 92,
+ "label": "매우 강세",
+ "ratioText": "상승 베팅이 하락의 4.1배 — 평소보다 훨씬 강세",
  "buckets": [
   {
-   "strike": 150.1,
-   "callOi": 2631,
-   "putOi": 4844
+   "strike": 149.2,
+   "callOi": 1726,
+   "putOi": 1958
   },
   {
-   "strike": 160.4,
-   "callOi": 3417,
-   "putOi": 3979
+   "strike": 159.5,
+   "callOi": 3424,
+   "putOi": 5447
   },
   {
-   "strike": 170.8,
-   "callOi": 4696,
-   "putOi": 2118
+   "strike": 169.8,
+   "callOi": 2105,
+   "putOi": 2421
   },
   {
-   "strike": 181.1,
-   "callOi": 4951,
-   "putOi": 506
+   "strike": 180.0,
+   "callOi": 7005,
+   "putOi": 1020
   },
   {
-   "strike": 191.4,
-   "callOi": 2783,
+   "strike": 190.3,
+   "callOi": 2762,
    "putOi": 20
   },
   {
-   "strike": 201.8,
-   "callOi": 479,
+   "strike": 200.6,
+   "callOi": 467,
    "putOi": 0
   },
   {
-   "strike": 212.1,
+   "strike": 210.9,
    "callOi": 227,
    "putOi": 0
   }
  ],
  "maxPain": 160.0,
  "trend": [
-  {
-   "date": "2026-10-31",
-   "score": 53,
-   "price": NaN
-  },
   {
    "date": "2026-11-03",
    "score": 22,
@@ -194,6 +189,11 @@
    "date": "2026-12-11",
    "score": 79,
    "price": 181.1
+  },
+  {
+   "date": "2026-12-12",
+   "score": 92,
+   "price": 180.04
   }
  ]
 }

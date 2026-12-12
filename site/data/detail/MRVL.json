@@ -1,55 +1,50 @@
 {
  "ticker": "MRVL",
  "name": "마벨",
- "price": 145.17,
- "dataAsOf": "2026-12-11",
- "score": 8,
- "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 1.0배 — 평소보다 뚜렷한 약세",
+ "price": 148.86,
+ "dataAsOf": "2026-12-12",
+ "score": 48,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 120.3,
-   "callOi": 5579,
-   "putOi": 12645
+   "strike": 123.3,
+   "callOi": 15501,
+   "putOi": 23498
   },
   {
-   "strike": 128.6,
-   "callOi": 20093,
-   "putOi": 47786
+   "strike": 131.8,
+   "callOi": 13836,
+   "putOi": 39451
   },
   {
-   "strike": 136.9,
-   "callOi": 12247,
-   "putOi": 45688
+   "strike": 140.4,
+   "callOi": 6358,
+   "putOi": 24326
   },
   {
-   "strike": 145.2,
-   "callOi": 10583,
-   "putOi": 36478
+   "strike": 148.9,
+   "callOi": 26044,
+   "putOi": 53544
   },
   {
-   "strike": 153.5,
-   "callOi": 37457,
-   "putOi": 38034
+   "strike": 157.4,
+   "callOi": 20941,
+   "putOi": 26303
   },
   {
-   "strike": 161.8,
-   "callOi": 37075,
-   "putOi": 20408
+   "strike": 165.9,
+   "callOi": 22217,
+   "putOi": 18240
   },
   {
-   "strike": 170.1,
-   "callOi": 18054,
-   "putOi": 12128
+   "strike": 174.4,
+   "callOi": 14292,
+   "putOi": 6877
   }
  ],
- "maxPain": 155.0,
+ "maxPain": 160.0,
  "trend": [
-  {
-   "date": "2026-10-31",
-   "score": 6,
-   "price": NaN
-  },
   {
    "date": "2026-11-03",
    "score": 5,
@@ -194,6 +189,11 @@
    "date": "2026-12-11",
    "score": 8,
    "price": 145.17
+  },
+  {
+   "date": "2026-12-12",
+   "score": 48,
+   "price": 148.86
   }
  ]
 }

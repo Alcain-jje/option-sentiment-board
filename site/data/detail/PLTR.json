@@ -1,55 +1,50 @@
 {
  "ticker": "PLTR",
  "name": "팔란티어",
- "price": 180.87,
- "dataAsOf": "2026-12-11",
- "score": 22,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 0.8배 — 약세 우위",
+ "price": 179.83,
+ "dataAsOf": "2026-12-12",
+ "score": 74,
+ "label": "강세",
+ "ratioText": "상승 베팅이 하락의 1.8배 — 강세 우위",
  "buckets": [
   {
-   "strike": 149.9,
-   "callOi": 40058,
-   "putOi": 66285
+   "strike": 149.0,
+   "callOi": 31232,
+   "putOi": 47023
   },
   {
-   "strike": 160.2,
-   "callOi": 34475,
-   "putOi": 50023
+   "strike": 159.3,
+   "callOi": 24310,
+   "putOi": 44655
   },
   {
-   "strike": 170.5,
-   "callOi": 39342,
-   "putOi": 42762
+   "strike": 169.6,
+   "callOi": 35104,
+   "putOi": 28753
   },
   {
-   "strike": 180.9,
-   "callOi": 71639,
-   "putOi": 28369
+   "strike": 179.8,
+   "callOi": 44548,
+   "putOi": 27313
   },
   {
-   "strike": 191.2,
-   "callOi": 81106,
-   "putOi": 16014
+   "strike": 190.1,
+   "callOi": 63897,
+   "putOi": 22612
   },
   {
-   "strike": 201.5,
-   "callOi": 64834,
-   "putOi": 6112
+   "strike": 200.4,
+   "callOi": 47639,
+   "putOi": 5994
   },
   {
-   "strike": 211.9,
-   "callOi": 33439,
-   "putOi": 1209
+   "strike": 210.7,
+   "callOi": 30655,
+   "putOi": 1263
   }
  ],
- "maxPain": 145.0,
+ "maxPain": 140.0,
  "trend": [
-  {
-   "date": "2026-10-31",
-   "score": 10,
-   "price": NaN
-  },
   {
    "date": "2026-11-03",
    "score": 0,
@@ -194,6 +189,11 @@
    "date": "2026-12-11",
    "score": 22,
    "price": 180.87
+  },
+  {
+   "date": "2026-12-12",
+   "score": 74,
+   "price": 179.83
   }
  ]
 }

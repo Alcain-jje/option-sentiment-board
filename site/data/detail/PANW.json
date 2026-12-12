@@ -1,55 +1,50 @@
 {
  "ticker": "PANW",
  "name": "팔로알토",
- "price": 439.12,
- "dataAsOf": "2026-12-11",
- "score": 30,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 1.4배 — 약세 우위",
+ "price": 439.82,
+ "dataAsOf": "2026-12-12",
+ "score": 71,
+ "label": "강세",
+ "ratioText": "상승 베팅이 하락의 1.2배 — 강세 우위",
  "buckets": [
   {
-   "strike": 363.8,
-   "callOi": 7851,
-   "putOi": 9428
+   "strike": 364.4,
+   "callOi": 7506,
+   "putOi": 7957
   },
   {
-   "strike": 388.9,
-   "callOi": 17721,
-   "putOi": 15116
+   "strike": 389.6,
+   "callOi": 16721,
+   "putOi": 11828
   },
   {
-   "strike": 414.0,
-   "callOi": 9777,
-   "putOi": 5859
+   "strike": 414.7,
+   "callOi": 8340,
+   "putOi": 3402
   },
   {
-   "strike": 439.1,
-   "callOi": 15733,
-   "putOi": 6426
+   "strike": 439.8,
+   "callOi": 13852,
+   "putOi": 3839
   },
   {
-   "strike": 464.2,
-   "callOi": 7859,
-   "putOi": 4914
+   "strike": 465.0,
+   "callOi": 6018,
+   "putOi": 2874
   },
   {
-   "strike": 489.3,
-   "callOi": 16372,
-   "putOi": 1807
+   "strike": 490.1,
+   "callOi": 14145,
+   "putOi": 1200
   },
   {
-   "strike": 514.4,
-   "callOi": 8939,
-   "putOi": 524
+   "strike": 515.2,
+   "callOi": 6724,
+   "putOi": 300
   }
  ],
- "maxPain": 320.0,
+ "maxPain": 305.0,
  "trend": [
-  {
-   "date": "2026-10-31",
-   "score": 30,
-   "price": NaN
-  },
   {
    "date": "2026-11-03",
    "score": 69,
@@ -194,6 +189,11 @@
    "date": "2026-12-11",
    "score": 30,
    "price": 439.12
+  },
+  {
+   "date": "2026-12-12",
+   "score": 71,
+   "price": 439.82
   }
  ]
 }

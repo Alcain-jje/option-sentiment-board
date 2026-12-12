@@ -1,55 +1,50 @@
 {
  "ticker": "V",
  "name": "비자",
- "price": 430.51,
- "dataAsOf": "2026-12-11",
- "score": 8,
- "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 1.6배 — 평소보다 뚜렷한 약세",
+ "price": 429.4,
+ "dataAsOf": "2026-12-12",
+ "score": 26,
+ "label": "약세",
+ "ratioText": "하락 베팅이 상승의 1.2배 — 약세 우위",
  "buckets": [
   {
-   "strike": 356.7,
-   "callOi": 15524,
-   "putOi": 25142
+   "strike": 355.8,
+   "callOi": 15491,
+   "putOi": 24875
   },
   {
-   "strike": 381.3,
-   "callOi": 16522,
-   "putOi": 15489
+   "strike": 380.3,
+   "callOi": 16437,
+   "putOi": 14762
   },
   {
-   "strike": 405.9,
-   "callOi": 25458,
-   "putOi": 23526
+   "strike": 404.9,
+   "callOi": 24989,
+   "putOi": 20450
   },
   {
-   "strike": 430.5,
-   "callOi": 23325,
-   "putOi": 10072
+   "strike": 429.4,
+   "callOi": 19636,
+   "putOi": 8441
   },
   {
-   "strike": 455.1,
-   "callOi": 23448,
-   "putOi": 404
+   "strike": 453.9,
+   "callOi": 18447,
+   "putOi": 371
   },
   {
-   "strike": 479.7,
-   "callOi": 10564,
+   "strike": 478.5,
+   "callOi": 10445,
    "putOi": 2
   },
   {
-   "strike": 504.3,
-   "callOi": 1940,
+   "strike": 503.0,
+   "callOi": 1942,
    "putOi": 0
   }
  ],
- "maxPain": 382.5,
+ "maxPain": 380.0,
  "trend": [
-  {
-   "date": "2026-10-31",
-   "score": 1,
-   "price": NaN
-  },
   {
    "date": "2026-11-03",
    "score": 16,
@@ -194,6 +189,11 @@
    "date": "2026-12-11",
    "score": 8,
    "price": 430.51
+  },
+  {
+   "date": "2026-12-12",
+   "score": 26,
+   "price": 429.4
   }
  ]
 }

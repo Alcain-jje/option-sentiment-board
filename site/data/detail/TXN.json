@@ -1,55 +1,50 @@
 {
  "ticker": "TXN",
  "name": "텍사스인스트루먼트",
- "price": 269.79,
- "dataAsOf": "2026-12-11",
- "score": 66,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 1.7배 — 강세 우위",
+ "price": 275.85,
+ "dataAsOf": "2026-12-12",
+ "score": 14,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 1.2배 — 약세 우위",
  "buckets": [
   {
-   "strike": 223.5,
-   "callOi": 3457,
-   "putOi": 6132
+   "strike": 228.6,
+   "callOi": 2404,
+   "putOi": 5684
   },
   {
-   "strike": 239.0,
-   "callOi": 1296,
-   "putOi": 6703
+   "strike": 244.3,
+   "callOi": 1541,
+   "putOi": 7913
   },
   {
-   "strike": 254.4,
-   "callOi": 3741,
-   "putOi": 9018
+   "strike": 260.1,
+   "callOi": 2964,
+   "putOi": 7591
   },
   {
-   "strike": 269.8,
-   "callOi": 3051,
-   "putOi": 6103
+   "strike": 275.9,
+   "callOi": 5924,
+   "putOi": 5976
   },
   {
-   "strike": 285.2,
-   "callOi": 5332,
-   "putOi": 7177
+   "strike": 291.6,
+   "callOi": 4682,
+   "putOi": 4733
   },
   {
-   "strike": 300.6,
-   "callOi": 9674,
-   "putOi": 4187
+   "strike": 307.4,
+   "callOi": 9327,
+   "putOi": 4231
   },
   {
-   "strike": 316.0,
-   "callOi": 11604,
-   "putOi": 1767
+   "strike": 323.1,
+   "callOi": 11372,
+   "putOi": 2092
   }
  ],
- "maxPain": 280.0,
+ "maxPain": 275.0,
  "trend": [
-  {
-   "date": "2026-10-31",
-   "score": 78,
-   "price": NaN
-  },
   {
    "date": "2026-11-03",
    "score": 78,
@@ -194,6 +189,11 @@
    "date": "2026-12-11",
    "score": 66,
    "price": 269.79
+  },
+  {
+   "date": "2026-12-12",
+   "score": 14,
+   "price": 275.85
   }
  ]
 }

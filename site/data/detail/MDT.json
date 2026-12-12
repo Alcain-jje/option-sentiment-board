@@ -1,55 +1,50 @@
 {
  "ticker": "MDT",
  "name": "메드트로닉",
- "price": 89.86,
- "dataAsOf": "2026-12-11",
- "score": 0,
- "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 3.3배 — 평소보다 뚜렷한 약세",
+ "price": 91.3,
+ "dataAsOf": "2026-12-12",
+ "score": 65,
+ "label": "강세",
+ "ratioText": "상승 베팅이 하락의 2.0배 — 강세 우위",
  "buckets": [
   {
-   "strike": 74.5,
-   "callOi": 525,
-   "putOi": 6148
+   "strike": 75.6,
+   "callOi": 878,
+   "putOi": 4914
   },
   {
-   "strike": 79.6,
-   "callOi": 2417,
-   "putOi": 2833
+   "strike": 80.9,
+   "callOi": 3689,
+   "putOi": 3802
   },
   {
-   "strike": 84.7,
-   "callOi": 8847,
-   "putOi": 10986
+   "strike": 86.1,
+   "callOi": 8311,
+   "putOi": 21692
   },
   {
-   "strike": 89.9,
-   "callOi": 7117,
-   "putOi": 29419
+   "strike": 91.3,
+   "callOi": 9968,
+   "putOi": 17696
   },
   {
-   "strike": 95.0,
-   "callOi": 23991,
-   "putOi": 13338
+   "strike": 96.5,
+   "callOi": 36979,
+   "putOi": 7731
   },
   {
-   "strike": 100.1,
-   "callOi": 33803,
-   "putOi": 2362
+   "strike": 101.7,
+   "callOi": 22834,
+   "putOi": 1329
   },
   {
-   "strike": 105.3,
-   "callOi": 20141,
-   "putOi": 496
+   "strike": 107.0,
+   "callOi": 11940,
+   "putOi": 476
   }
  ],
  "maxPain": 90.0,
  "trend": [
-  {
-   "date": "2026-10-31",
-   "score": 0,
-   "price": NaN
-  },
   {
    "date": "2026-11-03",
    "score": 41,
@@ -194,6 +189,11 @@
    "date": "2026-12-11",
    "score": 0,
    "price": 89.86
+  },
+  {
+   "date": "2026-12-12",
+   "score": 65,
+   "price": 91.3
   }
  ]
 }

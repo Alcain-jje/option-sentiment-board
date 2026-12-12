@@ -1,55 +1,50 @@
 {
  "ticker": "XOM",
  "name": "엑슨모빌",
- "price": 161.01,
- "dataAsOf": "2026-12-11",
- "score": 72,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 7.5배 — 강세 우위",
+ "price": 152.54,
+ "dataAsOf": "2026-12-12",
+ "score": 34,
+ "label": "약세",
+ "ratioText": "하락 베팅이 상승의 0.4배 — 약세 우위",
  "buckets": [
   {
-   "strike": 133.4,
-   "callOi": 9894,
-   "putOi": 24081
+   "strike": 126.4,
+   "callOi": 6197,
+   "putOi": 27928
   },
   {
-   "strike": 142.6,
-   "callOi": 6681,
-   "putOi": 51949
+   "strike": 135.1,
+   "callOi": 4605,
+   "putOi": 10539
   },
   {
-   "strike": 151.8,
-   "callOi": 19326,
-   "putOi": 33845
+   "strike": 143.8,
+   "callOi": 6692,
+   "putOi": 51158
   },
   {
-   "strike": 161.0,
-   "callOi": 30148,
-   "putOi": 32945
+   "strike": 152.5,
+   "callOi": 19275,
+   "putOi": 30958
   },
   {
-   "strike": 170.2,
-   "callOi": 25770,
-   "putOi": 6196
+   "strike": 161.3,
+   "callOi": 28559,
+   "putOi": 24112
   },
   {
-   "strike": 179.4,
-   "callOi": 57957,
-   "putOi": 7008
+   "strike": 170.0,
+   "callOi": 24199,
+   "putOi": 5908
   },
   {
-   "strike": 188.6,
-   "callOi": 71113,
-   "putOi": 736
+   "strike": 178.7,
+   "callOi": 56147,
+   "putOi": 4535
   }
  ],
- "maxPain": 157.5,
+ "maxPain": 155.0,
  "trend": [
-  {
-   "date": "2026-10-31",
-   "score": 55,
-   "price": NaN
-  },
   {
    "date": "2026-11-03",
    "score": 1,
@@ -194,6 +189,11 @@
    "date": "2026-12-11",
    "score": 72,
    "price": 161.01
+  },
+  {
+   "date": "2026-12-12",
+   "score": 34,
+   "price": 152.54
   }
  ]
 }

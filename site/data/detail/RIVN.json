@@ -1,55 +1,50 @@
 {
  "ticker": "RIVN",
  "name": "리비안",
- "price": 11.01,
- "dataAsOf": "2026-12-11",
- "score": 81,
- "label": "매우 강세",
- "ratioText": "상승 베팅이 하락의 4.0배 — 강세 우위",
+ "price": 11.98,
+ "dataAsOf": "2026-12-12",
+ "score": 38,
+ "label": "약세",
+ "ratioText": "하락 베팅이 상승의 0.4배 — 약세 우위",
  "buckets": [
   {
-   "strike": 9.1,
-   "callOi": 825,
-   "putOi": 5444
+   "strike": 9.9,
+   "callOi": 9889,
+   "putOi": 52519
   },
   {
-   "strike": 9.8,
-   "callOi": 10460,
-   "putOi": 61257
+   "strike": 10.6,
+   "callOi": 1570,
+   "putOi": 5086
   },
   {
-   "strike": 10.4,
-   "callOi": 1843,
-   "putOi": 6710
+   "strike": 11.3,
+   "callOi": 15208,
+   "putOi": 36987
   },
   {
-   "strike": 11.0,
-   "callOi": 11635,
-   "putOi": 38052
+   "strike": 12.0,
+   "callOi": 20620,
+   "putOi": 39770
   },
   {
-   "strike": 11.6,
-   "callOi": 6150,
-   "putOi": 7298
+   "strike": 12.7,
+   "callOi": 101752,
+   "putOi": 43023
   },
   {
-   "strike": 12.3,
-   "callOi": 93305,
-   "putOi": 75243
+   "strike": 13.3,
+   "callOi": 6636,
+   "putOi": 3561
   },
   {
-   "strike": 12.9,
-   "callOi": 85666,
-   "putOi": 13857
+   "strike": 14.0,
+   "callOi": 99963,
+   "putOi": 19192
   }
  ],
  "maxPain": 12.5,
  "trend": [
-  {
-   "date": "2026-10-31",
-   "score": 19,
-   "price": NaN
-  },
   {
    "date": "2026-11-03",
    "score": 90,
@@ -194,6 +189,11 @@
    "date": "2026-12-11",
    "score": 81,
    "price": 11.01
+  },
+  {
+   "date": "2026-12-12",
+   "score": 38,
+   "price": 11.98
   }
  ]
 }
