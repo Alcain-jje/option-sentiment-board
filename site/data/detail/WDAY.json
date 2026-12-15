@@ -1,55 +1,50 @@
 {
  "ticker": "WDAY",
  "name": "워크데이",
- "price": 163.99,
- "dataAsOf": "2026-12-12",
- "score": 33,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 1.1배 — 약세 우위",
+ "price": 161.35,
+ "dataAsOf": "2026-12-15",
+ "score": 65,
+ "label": "강세",
+ "ratioText": "상승 베팅이 하락의 1.4배 — 강세 우위",
  "buckets": [
   {
-   "strike": 135.9,
-   "callOi": 668,
-   "putOi": 1583
+   "strike": 133.7,
+   "callOi": 671,
+   "putOi": 1613
   },
   {
-   "strike": 145.2,
-   "callOi": 950,
-   "putOi": 3294
+   "strike": 142.9,
+   "callOi": 1300,
+   "putOi": 4394
   },
   {
-   "strike": 154.6,
+   "strike": 152.1,
    "callOi": 2756,
-   "putOi": 2639
+   "putOi": 2637
   },
   {
-   "strike": 164.0,
-   "callOi": 1315,
-   "putOi": 6203
+   "strike": 161.4,
+   "callOi": 1311,
+   "putOi": 6190
   },
   {
-   "strike": 173.4,
-   "callOi": 2575,
-   "putOi": 2307
+   "strike": 170.6,
+   "callOi": 1876,
+   "putOi": 2101
   },
   {
-   "strike": 182.7,
-   "callOi": 2964,
-   "putOi": 5014
+   "strike": 179.8,
+   "callOi": 2734,
+   "putOi": 2919
   },
   {
-   "strike": 192.1,
-   "callOi": 9357,
-   "putOi": 1138
+   "strike": 189.0,
+   "callOi": 4444,
+   "putOi": 2939
   }
  ],
  "maxPain": 177.5,
  "trend": [
-  {
-   "date": "2026-11-03",
-   "score": 1,
-   "price": 198.13
-  },
   {
    "date": "2026-11-04",
    "score": 2,
@@ -194,6 +189,11 @@
    "date": "2026-12-12",
    "score": 33,
    "price": 163.99
+  },
+  {
+   "date": "2026-12-15",
+   "score": 65,
+   "price": 161.35
   }
  ]
 }

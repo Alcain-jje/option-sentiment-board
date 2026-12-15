@@ -1,55 +1,50 @@
 {
  "ticker": "NCLH",
  "name": "노르웨이지안크루즈",
- "price": 19.09,
- "dataAsOf": "2026-12-12",
- "score": 25,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 0.9배 — 약세 우위",
+ "price": 18.08,
+ "dataAsOf": "2026-12-15",
+ "score": 8,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 1.5배 — 평소보다 뚜렷한 약세",
  "buckets": [
   {
-   "strike": 15.8,
-   "callOi": 4393,
-   "putOi": 24682
+   "strike": 15.0,
+   "callOi": 7447,
+   "putOi": 35204
   },
   {
-   "strike": 16.9,
-   "callOi": 12656,
-   "putOi": 29508
+   "strike": 16.0,
+   "callOi": 4471,
+   "putOi": 24712
   },
   {
-   "strike": 18.0,
-   "callOi": 8918,
-   "putOi": 6219
+   "strike": 17.1,
+   "callOi": 12935,
+   "putOi": 29663
+  },
+  {
+   "strike": 18.1,
+   "callOi": 8538,
+   "putOi": 6506
   },
   {
    "strike": 19.1,
-   "callOi": 7309,
-   "putOi": 4186
+   "callOi": 9034,
+   "putOi": 4197
   },
   {
    "strike": 20.2,
-   "callOi": 29502,
+   "callOi": 29729,
    "putOi": 25573
   },
   {
-   "strike": 21.3,
-   "callOi": 14010,
+   "strike": 21.2,
+   "callOi": 14435,
    "putOi": 345
-  },
-  {
-   "strike": 22.4,
-   "callOi": 19151,
-   "putOi": 7036
   }
  ],
  "maxPain": 18.5,
  "trend": [
-  {
-   "date": "2026-11-03",
-   "score": 90,
-   "price": 17.94
-  },
   {
    "date": "2026-11-04",
    "score": 17,
@@ -194,6 +189,11 @@
    "date": "2026-12-12",
    "score": 25,
    "price": 19.09
+  },
+  {
+   "date": "2026-12-15",
+   "score": 8,
+   "price": 18.08
   }
  ]
 }

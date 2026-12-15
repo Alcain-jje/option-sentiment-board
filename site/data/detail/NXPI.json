@@ -1,55 +1,50 @@
 {
  "ticker": "NXPI",
  "name": "NXP",
- "price": 252.0,
- "dataAsOf": "2026-12-12",
- "score": 44,
- "label": "중립",
- "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+ "price": 245.32,
+ "dataAsOf": "2026-12-15",
+ "score": 33,
+ "label": "약세",
+ "ratioText": "하락 베팅이 상승의 1.1배 — 약세 우위",
  "buckets": [
   {
-   "strike": 208.8,
-   "callOi": 132,
-   "putOi": 2247
+   "strike": 203.3,
+   "callOi": 229,
+   "putOi": 3446
   },
   {
-   "strike": 223.2,
-   "callOi": 1056,
-   "putOi": 3003
+   "strike": 217.3,
+   "callOi": 272,
+   "putOi": 1162
   },
   {
-   "strike": 237.6,
-   "callOi": 1081,
-   "putOi": 2088
+   "strike": 231.3,
+   "callOi": 781,
+   "putOi": 1841
   },
   {
-   "strike": 252.0,
-   "callOi": 1709,
-   "putOi": 1525
+   "strike": 245.3,
+   "callOi": 2790,
+   "putOi": 3613
   },
   {
-   "strike": 266.4,
-   "callOi": 5258,
-   "putOi": 2001
+   "strike": 259.3,
+   "callOi": 3199,
+   "putOi": 1543
   },
   {
-   "strike": 280.8,
-   "callOi": 1366,
-   "putOi": 559
+   "strike": 273.4,
+   "callOi": 3469,
+   "putOi": 1059
   },
   {
-   "strike": 295.2,
-   "callOi": 23740,
-   "putOi": 266
+   "strike": 287.4,
+   "callOi": 11356,
+   "putOi": 198
   }
  ],
  "maxPain": 250.0,
  "trend": [
-  {
-   "date": "2026-10-30",
-   "score": 78,
-   "price": NaN
-  },
   {
    "date": "2026-10-31",
    "score": 12,
@@ -194,6 +189,11 @@
    "date": "2026-12-12",
    "score": 44,
    "price": 252.0
+  },
+  {
+   "date": "2026-12-15",
+   "score": 33,
+   "price": 245.32
   }
  ]
 }

@@ -1,55 +1,50 @@
 {
  "ticker": "T",
  "name": "AT&T",
- "price": 22.53,
- "dataAsOf": "2026-12-12",
- "score": 28,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 1.0배 — 약세 우위",
+ "price": 22.42,
+ "dataAsOf": "2026-12-15",
+ "score": 61,
+ "label": "강세",
+ "ratioText": "상승 베팅이 하락의 2.0배 — 강세 우위",
  "buckets": [
   {
-   "strike": 18.7,
-   "callOi": 382,
-   "putOi": 8248
+   "strike": 18.6,
+   "callOi": 607,
+   "putOi": 15926
   },
   {
-   "strike": 20.0,
-   "callOi": 13485,
-   "putOi": 26916
+   "strike": 19.9,
+   "callOi": 13240,
+   "putOi": 26191
   },
   {
-   "strike": 21.2,
-   "callOi": 15107,
-   "putOi": 28955
+   "strike": 21.1,
+   "callOi": 15524,
+   "putOi": 30058
   },
   {
-   "strike": 22.5,
-   "callOi": 60297,
-   "putOi": 57265
+   "strike": 22.4,
+   "callOi": 61867,
+   "putOi": 57224
   },
   {
-   "strike": 23.8,
-   "callOi": 60804,
-   "putOi": 8776
+   "strike": 23.7,
+   "callOi": 61307,
+   "putOi": 8822
   },
   {
-   "strike": 25.1,
-   "callOi": 65275,
-   "putOi": 24666
+   "strike": 25.0,
+   "callOi": 65087,
+   "putOi": 24347
   },
   {
-   "strike": 26.4,
-   "callOi": 67042,
-   "putOi": 10702
+   "strike": 26.3,
+   "callOi": 29206,
+   "putOi": 1860
   }
  ],
  "maxPain": 23.0,
  "trend": [
-  {
-   "date": "2026-11-03",
-   "score": 78,
-   "price": 21.44
-  },
   {
    "date": "2026-11-04",
    "score": 82,
@@ -194,6 +189,11 @@
    "date": "2026-12-12",
    "score": 28,
    "price": 22.53
+  },
+  {
+   "date": "2026-12-15",
+   "score": 61,
+   "price": 22.42
   }
  ]
 }

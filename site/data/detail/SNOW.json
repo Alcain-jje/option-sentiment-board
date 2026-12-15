@@ -1,55 +1,50 @@
 {
  "ticker": "SNOW",
  "name": "스노우플레이크",
- "price": 265.0,
- "dataAsOf": "2026-12-12",
- "score": 85,
- "label": "매우 강세",
- "ratioText": "상승 베팅이 하락의 1.8배 — 강세 우위",
+ "price": 278.18,
+ "dataAsOf": "2026-12-15",
+ "score": 29,
+ "label": "약세",
+ "ratioText": "하락 베팅이 상승의 0.9배 — 약세 우위",
  "buckets": [
   {
-   "strike": 219.6,
-   "callOi": 6242,
-   "putOi": 7660
+   "strike": 230.5,
+   "callOi": 3810,
+   "putOi": 7741
   },
   {
-   "strike": 234.7,
-   "callOi": 6397,
-   "putOi": 13283
+   "strike": 246.4,
+   "callOi": 5855,
+   "putOi": 14914
   },
   {
-   "strike": 249.9,
-   "callOi": 3305,
-   "putOi": 9992
+   "strike": 262.3,
+   "callOi": 5875,
+   "putOi": 11120
   },
   {
-   "strike": 265.0,
-   "callOi": 5779,
-   "putOi": 10805
+   "strike": 278.2,
+   "callOi": 5718,
+   "putOi": 5223
   },
   {
-   "strike": 280.1,
-   "callOi": 4135,
-   "putOi": 5000
+   "strike": 294.1,
+   "callOi": 12787,
+   "putOi": 10213
   },
   {
-   "strike": 295.3,
-   "callOi": 12662,
-   "putOi": 10236
+   "strike": 310.0,
+   "callOi": 6491,
+   "putOi": 1802
   },
   {
-   "strike": 310.4,
-   "callOi": 5045,
-   "putOi": 1777
+   "strike": 325.9,
+   "callOi": 15626,
+   "putOi": 4568
   }
  ],
- "maxPain": 250.0,
+ "maxPain": 247.5,
  "trend": [
-  {
-   "date": "2026-11-03",
-   "score": 30,
-   "price": 290.68
-  },
   {
    "date": "2026-11-04",
    "score": 62,
@@ -194,6 +189,11 @@
    "date": "2026-12-12",
    "score": 85,
    "price": 265.0
+  },
+  {
+   "date": "2026-12-15",
+   "score": 29,
+   "price": 278.18
   }
  ]
 }

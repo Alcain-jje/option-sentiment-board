@@ -1,55 +1,50 @@
 {
  "ticker": "INTC",
  "name": "인텔",
- "price": 54.65,
- "dataAsOf": "2026-12-12",
- "score": 20,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 0.7배 — 약세 우위",
+ "price": 51.96,
+ "dataAsOf": "2026-12-15",
+ "score": 8,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 1.0배 — 평소보다 뚜렷한 약세",
  "buckets": [
   {
-   "strike": 45.3,
-   "callOi": 21849,
-   "putOi": 60936
+   "strike": 43.1,
+   "callOi": 10633,
+   "putOi": 39760
   },
   {
-   "strike": 48.4,
-   "callOi": 9793,
-   "putOi": 33003
+   "strike": 46.0,
+   "callOi": 30848,
+   "putOi": 82082
   },
   {
-   "strike": 51.5,
-   "callOi": 63627,
-   "putOi": 119043
+   "strike": 49.0,
+   "callOi": 53758,
+   "putOi": 79437
   },
   {
-   "strike": 54.7,
-   "callOi": 61380,
-   "putOi": 51746
+   "strike": 52.0,
+   "callOi": 10774,
+   "putOi": 56674
   },
   {
-   "strike": 57.8,
-   "callOi": 21486,
-   "putOi": 27470
+   "strike": 54.9,
+   "callOi": 63447,
+   "putOi": 52095
+  },
+  {
+   "strike": 57.9,
+   "callOi": 22829,
+   "putOi": 27728
   },
   {
    "strike": 60.9,
-   "callOi": 89658,
-   "putOi": 62643
-  },
-  {
-   "strike": 64.0,
-   "callOi": 114352,
-   "putOi": 70609
+   "callOi": 90013,
+   "putOi": 62163
   }
  ],
  "maxPain": 57.5,
  "trend": [
-  {
-   "date": "2026-11-03",
-   "score": 20,
-   "price": 59.97
-  },
   {
    "date": "2026-11-04",
    "score": 37,
@@ -194,6 +189,11 @@
    "date": "2026-12-12",
    "score": 20,
    "price": 54.65
+  },
+  {
+   "date": "2026-12-15",
+   "score": 8,
+   "price": 51.96
   }
  ]
 }

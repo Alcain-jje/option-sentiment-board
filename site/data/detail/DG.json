@@ -1,55 +1,50 @@
 {
  "ticker": "DG",
  "name": "달러제너럴",
- "price": 138.26,
- "dataAsOf": "2026-12-12",
- "score": 78,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 1.6배 — 강세 우위",
+ "price": 138.93,
+ "dataAsOf": "2026-12-15",
+ "score": 41,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 114.6,
+   "strike": 115.1,
    "callOi": 271,
-   "putOi": 2281
+   "putOi": 2303
   },
   {
-   "strike": 122.5,
-   "callOi": 1951,
-   "putOi": 3511
+   "strike": 123.1,
+   "callOi": 1822,
+   "putOi": 3555
   },
   {
-   "strike": 130.4,
-   "callOi": 3633,
-   "putOi": 2500
+   "strike": 131.0,
+   "callOi": 3616,
+   "putOi": 2486
   },
   {
-   "strike": 138.3,
-   "callOi": 3845,
-   "putOi": 1514
+   "strike": 138.9,
+   "callOi": 3892,
+   "putOi": 1556
   },
   {
-   "strike": 146.2,
-   "callOi": 5780,
+   "strike": 146.9,
+   "callOi": 5803,
    "putOi": 209
   },
   {
-   "strike": 154.1,
-   "callOi": 1142,
+   "strike": 154.8,
+   "callOi": 1144,
    "putOi": 3
   },
   {
-   "strike": 162.0,
-   "callOi": 992,
+   "strike": 162.8,
+   "callOi": 993,
    "putOi": 15
   }
  ],
  "maxPain": 125.0,
  "trend": [
-  {
-   "date": "2026-11-03",
-   "score": 75,
-   "price": 135.78
-  },
   {
    "date": "2026-11-04",
    "score": 34,
@@ -194,6 +189,11 @@
    "date": "2026-12-12",
    "score": 78,
    "price": 138.26
+  },
+  {
+   "date": "2026-12-15",
+   "score": 41,
+   "price": 138.93
   }
  ]
 }

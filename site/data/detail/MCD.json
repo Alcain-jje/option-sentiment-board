@@ -1,55 +1,50 @@
 {
  "ticker": "MCD",
  "name": "맥도날드",
- "price": 283.78,
- "dataAsOf": "2026-12-12",
- "score": 40,
- "label": "중립",
- "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+ "price": 284.42,
+ "dataAsOf": "2026-12-15",
+ "score": 14,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 0.9배 — 약세 우위",
  "buckets": [
   {
-   "strike": 235.1,
+   "strike": 235.7,
    "callOi": 714,
    "putOi": 11409
   },
   {
-   "strike": 251.3,
-   "callOi": 1565,
-   "putOi": 8419
+   "strike": 251.9,
+   "callOi": 4283,
+   "putOi": 12628
   },
   {
-   "strike": 267.6,
-   "callOi": 9431,
-   "putOi": 12081
+   "strike": 268.2,
+   "callOi": 6712,
+   "putOi": 8599
   },
   {
-   "strike": 283.8,
-   "callOi": 19205,
-   "putOi": 7222
+   "strike": 284.4,
+   "callOi": 20063,
+   "putOi": 7672
   },
   {
-   "strike": 300.0,
-   "callOi": 16221,
-   "putOi": 1161
+   "strike": 300.7,
+   "callOi": 16312,
+   "putOi": 1172
   },
   {
-   "strike": 316.2,
-   "callOi": 6857,
+   "strike": 316.9,
+   "callOi": 7633,
    "putOi": 713
   },
   {
-   "strike": 332.4,
-   "callOi": 10769,
+   "strike": 333.2,
+   "callOi": 10024,
    "putOi": 71
   }
  ],
  "maxPain": 275.0,
  "trend": [
-  {
-   "date": "2026-11-03",
-   "score": 23,
-   "price": 265.64
-  },
   {
    "date": "2026-11-04",
    "score": 15,
@@ -194,6 +189,11 @@
    "date": "2026-12-12",
    "score": 40,
    "price": 283.78
+  },
+  {
+   "date": "2026-12-15",
+   "score": 14,
+   "price": 284.42
   }
  ]
 }
