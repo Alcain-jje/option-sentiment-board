@@ -1,49 +1,49 @@
 {
  "ticker": "TM",
  "name": "토요타",
- "price": 211.45,
- "dataAsOf": "2026-12-09",
- "score": 79,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 3.7배 — 강세 우위",
+ "price": NaN,
+ "dataAsOf": "2026-12-17",
+ "score": 40,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 175.2,
+   "strike": NaN,
    "callOi": 0,
    "putOi": 0
   },
   {
-   "strike": 187.3,
+   "strike": NaN,
    "callOi": 0,
    "putOi": 0
   },
   {
-   "strike": 199.4,
+   "strike": NaN,
    "callOi": 0,
    "putOi": 0
   },
   {
-   "strike": 211.4,
+   "strike": NaN,
    "callOi": 0,
    "putOi": 0
   },
   {
-   "strike": 223.5,
+   "strike": NaN,
    "callOi": 0,
    "putOi": 0
   },
   {
-   "strike": 235.6,
+   "strike": NaN,
    "callOi": 0,
-   "putOi": 164
+   "putOi": 0
   },
   {
-   "strike": 247.7,
+   "strike": NaN,
    "callOi": 0,
    "putOi": 0
   }
  ],
- "maxPain": 230.0,
+ "maxPain": 200.0,
  "trend": [
   {
    "date": "2026-07-06",
@@ -169,6 +169,11 @@
    "date": "2026-12-09",
    "score": 79,
    "price": 211.45
+  },
+  {
+   "date": "2026-12-17",
+   "score": 40,
+   "price": NaN
   }
  ]
 }
