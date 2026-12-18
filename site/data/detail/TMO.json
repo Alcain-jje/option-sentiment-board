@@ -1,55 +1,50 @@
 {
  "ticker": "TMO",
  "name": "써모피셔",
- "price": NaN,
- "dataAsOf": "2026-12-17",
- "score": 70,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 1.2배 — 강세 우위",
+ "price": 712.05,
+ "dataAsOf": "2026-12-18",
+ "score": 55,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": NaN,
-   "callOi": 0,
+   "strike": 590.0,
+   "callOi": 2446,
+   "putOi": 6660
+  },
+  {
+   "strike": 630.7,
+   "callOi": 997,
+   "putOi": 3614
+  },
+  {
+   "strike": 671.4,
+   "callOi": 1551,
+   "putOi": 1837
+  },
+  {
+   "strike": 712.0,
+   "callOi": 3811,
+   "putOi": 418
+  },
+  {
+   "strike": 752.7,
+   "callOi": 1657,
+   "putOi": 53
+  },
+  {
+   "strike": 793.4,
+   "callOi": 625,
    "putOi": 0
   },
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 834.1,
+   "callOi": 244,
+   "putOi": 1
   }
  ],
  "maxPain": 610.0,
  "trend": [
-  {
-   "date": "2026-11-06",
-   "score": 26,
-   "price": NaN
-  },
   {
    "date": "2026-11-07",
    "score": 58,
@@ -194,6 +189,11 @@
    "date": "2026-12-17",
    "score": 70,
    "price": NaN
+  },
+  {
+   "date": "2026-12-18",
+   "score": 55,
+   "price": 712.05
   }
  ]
 }

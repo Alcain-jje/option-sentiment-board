@@ -1,55 +1,50 @@
 {
  "ticker": "ORCL",
  "name": "오라클",
- "price": NaN,
- "dataAsOf": "2026-12-17",
- "score": 11,
+ "price": 120.01,
+ "dataAsOf": "2026-12-18",
+ "score": 15,
  "label": "매우 약세",
  "ratioText": "하락 베팅이 상승의 0.9배 — 약세 우위",
  "buckets": [
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 99.4,
+   "callOi": 31278,
+   "putOi": 64368
   },
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 106.3,
+   "callOi": 30394,
+   "putOi": 32531
   },
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 113.2,
+   "callOi": 75828,
+   "putOi": 60284
   },
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 120.0,
+   "callOi": 44598,
+   "putOi": 43639
   },
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 126.9,
+   "callOi": 67430,
+   "putOi": 57958
   },
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 133.7,
+   "callOi": 43372,
+   "putOi": 18486
   },
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 140.6,
+   "callOi": 63121,
+   "putOi": 35751
   }
  ],
  "maxPain": 125.0,
  "trend": [
-  {
-   "date": "2026-11-06",
-   "score": 4,
-   "price": NaN
-  },
   {
    "date": "2026-11-07",
    "score": 4,
@@ -194,6 +189,11 @@
    "date": "2026-12-17",
    "score": 11,
    "price": NaN
+  },
+  {
+   "date": "2026-12-18",
+   "score": 15,
+   "price": 120.01
   }
  ]
 }

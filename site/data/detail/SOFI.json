@@ -1,55 +1,50 @@
 {
  "ticker": "SOFI",
  "name": "소파이",
- "price": NaN,
- "dataAsOf": "2026-12-17",
- "score": 40,
- "label": "중립",
- "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+ "price": 12.61,
+ "dataAsOf": "2026-12-18",
+ "score": 12,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 0.5배 — 약세 우위",
  "buckets": [
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 10.4,
+   "callOi": 392,
+   "putOi": 1080
   },
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 11.2,
+   "callOi": 2660,
+   "putOi": 34071
   },
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 11.9,
+   "callOi": 30505,
+   "putOi": 75121
   },
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 12.6,
+   "callOi": 12624,
+   "putOi": 16676
   },
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 13.3,
+   "callOi": 59789,
+   "putOi": 41489
   },
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 14.1,
+   "callOi": 36563,
+   "putOi": 30514
   },
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 14.8,
+   "callOi": 99246,
+   "putOi": 93537
   }
  ],
  "maxPain": 14.0,
  "trend": [
-  {
-   "date": "2026-11-06",
-   "score": 31,
-   "price": NaN
-  },
   {
    "date": "2026-11-07",
    "score": 100,
@@ -194,6 +189,11 @@
    "date": "2026-12-17",
    "score": 40,
    "price": NaN
+  },
+  {
+   "date": "2026-12-18",
+   "score": 12,
+   "price": 12.61
   }
  ]
 }
