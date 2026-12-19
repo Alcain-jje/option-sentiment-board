@@ -1,55 +1,50 @@
 {
  "ticker": "SPGI",
  "name": "S&P글로벌",
- "price": 453.98,
- "dataAsOf": "2026-12-18",
- "score": 96,
+ "price": 461.33,
+ "dataAsOf": "2026-12-19",
+ "score": 88,
  "label": "매우 강세",
- "ratioText": "상승 베팅이 하락의 1.9배 — 평소보다 훨씬 강세",
+ "ratioText": "상승 베팅이 하락의 1.5배 — 강세 우위",
  "buckets": [
   {
-   "strike": 376.2,
-   "callOi": 141,
-   "putOi": 392
+   "strike": 382.2,
+   "callOi": 146,
+   "putOi": 859
   },
   {
-   "strike": 402.1,
-   "callOi": 145,
-   "putOi": 2212
+   "strike": 408.6,
+   "callOi": 118,
+   "putOi": 1152
   },
   {
-   "strike": 428.0,
-   "callOi": 996,
-   "putOi": 1448
+   "strike": 435.0,
+   "callOi": 214,
+   "putOi": 922
   },
   {
-   "strike": 454.0,
-   "callOi": 770,
-   "putOi": 820
+   "strike": 461.3,
+   "callOi": 433,
+   "putOi": 607
   },
   {
-   "strike": 479.9,
-   "callOi": 1986,
-   "putOi": 401
+   "strike": 487.7,
+   "callOi": 835,
+   "putOi": 167
   },
   {
-   "strike": 505.9,
-   "callOi": 789,
-   "putOi": 34
+   "strike": 514.1,
+   "callOi": 296,
+   "putOi": 315
   },
   {
-   "strike": 531.8,
-   "callOi": 441,
-   "putOi": 411
+   "strike": 540.4,
+   "callOi": 189,
+   "putOi": 85
   }
  ],
- "maxPain": 450.0,
+ "maxPain": 470.0,
  "trend": [
-  {
-   "date": "2026-11-07",
-   "score": 62,
-   "price": 467.8
-  },
   {
    "date": "2026-11-10",
    "score": 76,
@@ -194,6 +189,11 @@
    "date": "2026-12-18",
    "score": 96,
    "price": 453.98
+  },
+  {
+   "date": "2026-12-19",
+   "score": 88,
+   "price": 461.33
   }
  ]
 }

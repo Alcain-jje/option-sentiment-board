@@ -1,55 +1,50 @@
 {
  "ticker": "ENPH",
  "name": "엔페이즈",
- "price": 21.55,
- "dataAsOf": "2026-12-18",
- "score": 53,
- "label": "중립",
- "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+ "price": 21.95,
+ "dataAsOf": "2026-12-19",
+ "score": 72,
+ "label": "강세",
+ "ratioText": "상승 베팅이 하락의 2.2배 — 강세 우위",
  "buckets": [
   {
-   "strike": 17.9,
-   "callOi": 527,
-   "putOi": 3569
+   "strike": 18.2,
+   "callOi": 0,
+   "putOi": 635
   },
   {
-   "strike": 19.1,
-   "callOi": 173,
-   "putOi": 1309
+   "strike": 19.4,
+   "callOi": 2713,
+   "putOi": 3899
   },
   {
-   "strike": 20.3,
-   "callOi": 3798,
-   "putOi": 5006
+   "strike": 20.7,
+   "callOi": 361,
+   "putOi": 2002
   },
   {
-   "strike": 21.5,
-   "callOi": 1746,
-   "putOi": 3533
+   "strike": 22.0,
+   "callOi": 1838,
+   "putOi": 2578
   },
   {
-   "strike": 22.8,
-   "callOi": 3177,
-   "putOi": 3876
+   "strike": 23.2,
+   "callOi": 451,
+   "putOi": 111
   },
   {
-   "strike": 24.0,
-   "callOi": 4315,
-   "putOi": 78
+   "strike": 24.5,
+   "callOi": 3440,
+   "putOi": 7310
   },
   {
-   "strike": 25.2,
-   "callOi": 5949,
-   "putOi": 11399
+   "strike": 25.7,
+   "callOi": 267,
+   "putOi": 39
   }
  ],
- "maxPain": 27.0,
+ "maxPain": 28.0,
  "trend": [
-  {
-   "date": "2026-11-07",
-   "score": 93,
-   "price": 28.47
-  },
   {
    "date": "2026-11-10",
    "score": 71,
@@ -194,6 +189,11 @@
    "date": "2026-12-18",
    "score": 53,
    "price": 21.55
+  },
+  {
+   "date": "2026-12-19",
+   "score": 72,
+   "price": 21.95
   }
  ]
 }

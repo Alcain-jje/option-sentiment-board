@@ -1,55 +1,50 @@
 {
  "ticker": "GM",
  "name": "GM",
- "price": 83.37,
- "dataAsOf": "2026-12-18",
- "score": 78,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 2.3배 — 강세 우위",
+ "price": 85.1,
+ "dataAsOf": "2026-12-19",
+ "score": 52,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 69.1,
-   "callOi": 3312,
-   "putOi": 6588
+   "strike": 70.5,
+   "callOi": 1456,
+   "putOi": 7701
   },
   {
-   "strike": 73.8,
-   "callOi": 7575,
-   "putOi": 12162
+   "strike": 75.4,
+   "callOi": 8277,
+   "putOi": 5551
   },
   {
-   "strike": 78.6,
-   "callOi": 8133,
-   "putOi": 19685
+   "strike": 80.2,
+   "callOi": 6183,
+   "putOi": 6221
   },
   {
-   "strike": 83.4,
-   "callOi": 20357,
-   "putOi": 11276
+   "strike": 85.1,
+   "callOi": 13492,
+   "putOi": 4061
   },
   {
-   "strike": 88.1,
-   "callOi": 22680,
-   "putOi": 11088
+   "strike": 90.0,
+   "callOi": 5759,
+   "putOi": 531
   },
   {
-   "strike": 92.9,
-   "callOi": 16149,
-   "putOi": 820
+   "strike": 94.8,
+   "callOi": 5179,
+   "putOi": 531
   },
   {
-   "strike": 97.7,
-   "callOi": 5872,
-   "putOi": 27
+   "strike": 99.7,
+   "callOi": 2107,
+   "putOi": 18
   }
  ],
- "maxPain": 80.0,
+ "maxPain": 75.0,
  "trend": [
-  {
-   "date": "2026-11-07",
-   "score": 25,
-   "price": 86.16
-  },
   {
    "date": "2026-11-10",
    "score": 50,
@@ -194,6 +189,11 @@
    "date": "2026-12-18",
    "score": 78,
    "price": 83.37
+  },
+  {
+   "date": "2026-12-19",
+   "score": 52,
+   "price": 85.1
   }
  ]
 }

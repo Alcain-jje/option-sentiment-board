@@ -1,55 +1,50 @@
 {
  "ticker": "MRVL",
  "name": "마벨",
- "price": 176.68,
- "dataAsOf": "2026-12-18",
- "score": 78,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 2.1배 — 강세 우위",
+ "price": 175.2,
+ "dataAsOf": "2026-12-19",
+ "score": 35,
+ "label": "약세",
+ "ratioText": "하락 베팅이 상승의 0.7배 — 약세 우위",
  "buckets": [
   {
-   "strike": 146.4,
-   "callOi": 26492,
-   "putOi": 53063
+   "strike": 145.2,
+   "callOi": 12080,
+   "putOi": 27770
   },
   {
-   "strike": 156.5,
-   "callOi": 27169,
-   "putOi": 27555
+   "strike": 155.2,
+   "callOi": 10476,
+   "putOi": 12866
   },
   {
-   "strike": 166.6,
-   "callOi": 23620,
-   "putOi": 18145
+   "strike": 165.2,
+   "callOi": 10445,
+   "putOi": 7533
   },
   {
-   "strike": 176.7,
-   "callOi": 35593,
-   "putOi": 18190
+   "strike": 175.2,
+   "callOi": 17817,
+   "putOi": 9469
   },
   {
-   "strike": 186.8,
-   "callOi": 16253,
-   "putOi": 14720
+   "strike": 185.2,
+   "callOi": 9980,
+   "putOi": 7884
   },
   {
-   "strike": 196.9,
-   "callOi": 21133,
-   "putOi": 20559
+   "strike": 195.2,
+   "callOi": 11308,
+   "putOi": 9498
   },
   {
-   "strike": 207.0,
-   "callOi": 8052,
-   "putOi": 3235
+   "strike": 205.2,
+   "callOi": 5913,
+   "putOi": 3126
   }
  ],
- "maxPain": 155.0,
+ "maxPain": 160.0,
  "trend": [
-  {
-   "date": "2026-11-07",
-   "score": 100,
-   "price": 141.2
-  },
   {
    "date": "2026-11-10",
    "score": 97,
@@ -194,6 +189,11 @@
    "date": "2026-12-18",
    "score": 78,
    "price": 176.68
+  },
+  {
+   "date": "2026-12-19",
+   "score": 35,
+   "price": 175.2
   }
  ]
 }

@@ -1,55 +1,50 @@
 {
  "ticker": "PGR",
  "name": "프로그레시브",
- "price": 225.81,
- "dataAsOf": "2026-12-18",
- "score": 61,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 1.2배 — 강세 우위",
+ "price": 226.08,
+ "dataAsOf": "2026-12-19",
+ "score": 98,
+ "label": "매우 강세",
+ "ratioText": "상승 베팅이 하락의 3.3배 — 평소보다 훨씬 강세",
  "buckets": [
   {
-   "strike": 187.1,
+   "strike": 187.3,
    "callOi": 62,
-   "putOi": 4867
+   "putOi": 4060
   },
   {
-   "strike": 200.0,
-   "callOi": 418,
-   "putOi": 5191
+   "strike": 200.2,
+   "callOi": 293,
+   "putOi": 3033
   },
   {
-   "strike": 212.9,
-   "callOi": 473,
-   "putOi": 1830
+   "strike": 213.2,
+   "callOi": 272,
+   "putOi": 1543
   },
   {
-   "strike": 225.8,
-   "callOi": 5147,
-   "putOi": 3444
+   "strike": 226.1,
+   "callOi": 3627,
+   "putOi": 2245
   },
   {
-   "strike": 238.7,
-   "callOi": 4168,
-   "putOi": 847
+   "strike": 239.0,
+   "callOi": 2250,
+   "putOi": 486
   },
   {
-   "strike": 251.6,
-   "callOi": 3049,
-   "putOi": 127
+   "strike": 251.9,
+   "callOi": 1633,
+   "putOi": 122
   },
   {
-   "strike": 264.5,
-   "callOi": 792,
+   "strike": 264.8,
+   "callOi": 456,
    "putOi": 269
   }
  ],
  "maxPain": 225.0,
  "trend": [
-  {
-   "date": "2026-11-07",
-   "score": 71,
-   "price": 227.77
-  },
   {
    "date": "2026-11-10",
    "score": 36,
@@ -194,6 +189,11 @@
    "date": "2026-12-18",
    "score": 61,
    "price": 225.81
+  },
+  {
+   "date": "2026-12-19",
+   "score": 98,
+   "price": 226.08
   }
  ]
 }

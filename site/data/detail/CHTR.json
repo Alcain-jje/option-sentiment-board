@@ -1,55 +1,50 @@
 {
  "ticker": "CHTR",
  "name": "차터커뮤니케이션",
- "price": 173.14,
- "dataAsOf": "2026-12-18",
- "score": 25,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 1.2배 — 약세 우위",
+ "price": 183.91,
+ "dataAsOf": "2026-12-19",
+ "score": 62,
+ "label": "강세",
+ "ratioText": "상승 베팅이 하락의 1.3배 — 강세 우위",
  "buckets": [
   {
-   "strike": 143.5,
-   "callOi": 3519,
-   "putOi": 3632
+   "strike": 152.4,
+   "callOi": 3220,
+   "putOi": 1309
   },
   {
-   "strike": 153.4,
-   "callOi": 6248,
-   "putOi": 2382
+   "strike": 162.9,
+   "callOi": 3406,
+   "putOi": 2166
   },
   {
-   "strike": 163.2,
-   "callOi": 5307,
-   "putOi": 3311
+   "strike": 173.4,
+   "callOi": 1418,
+   "putOi": 2060
   },
   {
-   "strike": 173.1,
-   "callOi": 1841,
-   "putOi": 2646
+   "strike": 183.9,
+   "callOi": 1671,
+   "putOi": 1182
   },
   {
-   "strike": 183.0,
-   "callOi": 2368,
-   "putOi": 1299
+   "strike": 194.4,
+   "callOi": 1473,
+   "putOi": 1369
   },
   {
-   "strike": 192.9,
-   "callOi": 1748,
-   "putOi": 1429
-  },
-  {
-   "strike": 202.8,
-   "callOi": 3268,
+   "strike": 204.9,
+   "callOi": 2634,
    "putOi": 535
+  },
+  {
+   "strike": 215.4,
+   "callOi": 450,
+   "putOi": 6
   }
  ],
  "maxPain": 150.0,
  "trend": [
-  {
-   "date": "2026-11-07",
-   "score": 100,
-   "price": 118.07
-  },
   {
    "date": "2026-11-10",
    "score": 100,
@@ -194,6 +189,11 @@
    "date": "2026-12-18",
    "score": 25,
    "price": 173.14
+  },
+  {
+   "date": "2026-12-19",
+   "score": 62,
+   "price": 183.91
   }
  ]
 }

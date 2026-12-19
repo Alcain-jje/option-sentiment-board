@@ -1,55 +1,50 @@
 {
  "ticker": "COIN",
  "name": "코인베이스",
- "price": 92.87,
- "dataAsOf": "2026-12-18",
- "score": 18,
- "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 1.0배 — 약세 우위",
+ "price": 93.67,
+ "dataAsOf": "2026-12-19",
+ "score": 31,
+ "label": "약세",
+ "ratioText": "하락 베팅이 상승의 0.8배 — 약세 우위",
  "buckets": [
   {
-   "strike": 76.9,
-   "callOi": 199,
-   "putOi": 22071
+   "strike": 77.6,
+   "callOi": 283,
+   "putOi": 24868
   },
   {
-   "strike": 82.3,
-   "callOi": 290,
-   "putOi": 8514
+   "strike": 83.0,
+   "callOi": 596,
+   "putOi": 4836
   },
   {
-   "strike": 87.6,
-   "callOi": 2910,
-   "putOi": 20222
+   "strike": 88.3,
+   "callOi": 1326,
+   "putOi": 6969
   },
   {
-   "strike": 92.9,
-   "callOi": 3969,
-   "putOi": 8498
+   "strike": 93.7,
+   "callOi": 2508,
+   "putOi": 4103
   },
   {
-   "strike": 98.2,
-   "callOi": 8738,
-   "putOi": 11897
+   "strike": 99.0,
+   "callOi": 3069,
+   "putOi": 6110
   },
   {
-   "strike": 103.5,
-   "callOi": 23120,
-   "putOi": 5848
+   "strike": 104.4,
+   "callOi": 3666,
+   "putOi": 2679
   },
   {
-   "strike": 108.8,
-   "callOi": 18008,
-   "putOi": 12029
+   "strike": 109.7,
+   "callOi": 3984,
+   "putOi": 3303
   }
  ],
- "maxPain": 110.0,
+ "maxPain": 120.0,
  "trend": [
-  {
-   "date": "2026-11-07",
-   "score": 87,
-   "price": 134.76
-  },
   {
    "date": "2026-11-10",
    "score": 84,
@@ -194,6 +189,11 @@
    "date": "2026-12-18",
    "score": 18,
    "price": 92.87
+  },
+  {
+   "date": "2026-12-19",
+   "score": 31,
+   "price": 93.67
   }
  ]
 }

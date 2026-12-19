@@ -1,55 +1,50 @@
 {
  "ticker": "PEP",
  "name": "펩시코",
- "price": 136.47,
- "dataAsOf": "2026-12-18",
- "score": 31,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 0.8배 — 약세 우위",
+ "price": 139.37,
+ "dataAsOf": "2026-12-19",
+ "score": 77,
+ "label": "강세",
+ "ratioText": "상승 베팅이 하락의 1.9배 — 강세 우위",
  "buckets": [
   {
-   "strike": 113.1,
-   "callOi": 73,
-   "putOi": 4362
+   "strike": 115.5,
+   "callOi": 27,
+   "putOi": 1228
   },
   {
-   "strike": 120.9,
-   "callOi": 42,
-   "putOi": 4905
+   "strike": 123.4,
+   "callOi": 79,
+   "putOi": 11480
   },
   {
-   "strike": 128.7,
-   "callOi": 1247,
-   "putOi": 26827
+   "strike": 131.4,
+   "callOi": 3509,
+   "putOi": 18087
   },
   {
-   "strike": 136.5,
-   "callOi": 32277,
-   "putOi": 17583
+   "strike": 139.4,
+   "callOi": 12012,
+   "putOi": 4588
   },
   {
-   "strike": 144.3,
-   "callOi": 19414,
-   "putOi": 4923
+   "strike": 147.3,
+   "callOi": 17561,
+   "putOi": 2729
   },
   {
-   "strike": 152.1,
-   "callOi": 29880,
-   "putOi": 592
+   "strike": 155.3,
+   "callOi": 5979,
+   "putOi": 217
   },
   {
-   "strike": 159.9,
-   "callOi": 5181,
-   "putOi": 86
+   "strike": 163.3,
+   "callOi": 6670,
+   "putOi": 99
   }
  ],
  "maxPain": 140.0,
  "trend": [
-  {
-   "date": "2026-11-07",
-   "score": 4,
-   "price": 141.34
-  },
   {
    "date": "2026-11-10",
    "score": 53,
@@ -194,6 +189,11 @@
    "date": "2026-12-18",
    "score": 31,
    "price": 136.47
+  },
+  {
+   "date": "2026-12-19",
+   "score": 77,
+   "price": 139.37
   }
  ]
 }
