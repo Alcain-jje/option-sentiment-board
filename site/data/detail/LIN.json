@@ -1,55 +1,50 @@
 {
  "ticker": "LIN",
  "name": "린데",
- "price": 494.15,
- "dataAsOf": "2026-12-19",
- "score": 56,
- "label": "중립",
- "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+ "price": 500.5,
+ "dataAsOf": "2026-12-22",
+ "score": 17,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 1.4배 — 약세 우위",
  "buckets": [
   {
-   "strike": 409.4,
-   "callOi": 119,
-   "putOi": 1109
+   "strike": 414.7,
+   "callOi": 85,
+   "putOi": 559
   },
   {
-   "strike": 437.7,
-   "callOi": 175,
-   "putOi": 1438
+   "strike": 443.3,
+   "callOi": 173,
+   "putOi": 1794
   },
   {
-   "strike": 465.9,
-   "callOi": 613,
-   "putOi": 2131
+   "strike": 471.9,
+   "callOi": 657,
+   "putOi": 1896
   },
   {
-   "strike": 494.1,
-   "callOi": 527,
-   "putOi": 2386
+   "strike": 500.5,
+   "callOi": 1125,
+   "putOi": 2992
   },
   {
-   "strike": 522.4,
-   "callOi": 2241,
-   "putOi": 1670
+   "strike": 529.1,
+   "callOi": 2827,
+   "putOi": 403
   },
   {
-   "strike": 550.6,
-   "callOi": 2302,
-   "putOi": 27
+   "strike": 557.7,
+   "callOi": 1831,
+   "putOi": 20
   },
   {
-   "strike": 578.9,
-   "callOi": 731,
-   "putOi": 5
+   "strike": 586.3,
+   "callOi": 684,
+   "putOi": 3
   }
  ],
- "maxPain": 510.0,
+ "maxPain": 500.0,
  "trend": [
-  {
-   "date": "2026-11-07",
-   "score": 33,
-   "price": 515.25
-  },
   {
    "date": "2026-11-10",
    "score": 32,
@@ -194,6 +189,11 @@
    "date": "2026-12-19",
    "score": 56,
    "price": 494.15
+  },
+  {
+   "date": "2026-12-22",
+   "score": 17,
+   "price": 500.5
   }
  ]
 }

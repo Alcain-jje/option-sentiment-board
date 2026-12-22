@@ -1,55 +1,50 @@
 {
  "ticker": "CSX",
  "name": "CSX",
- "price": 48.13,
- "dataAsOf": "2026-12-19",
- "score": 55,
- "label": "중립",
- "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+ "price": 48.1,
+ "dataAsOf": "2026-12-22",
+ "score": 5,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 1.4배 — 평소보다 뚜렷한 약세",
  "buckets": [
   {
    "strike": 39.9,
-   "callOi": 1875,
-   "putOi": 3739
+   "callOi": 1870,
+   "putOi": 3950
   },
   {
    "strike": 42.6,
-   "callOi": 3268,
-   "putOi": 1218
+   "callOi": 3321,
+   "putOi": 2000
   },
   {
    "strike": 45.4,
-   "callOi": 2015,
-   "putOi": 5373
+   "callOi": 2131,
+   "putOi": 5795
   },
   {
    "strike": 48.1,
-   "callOi": 682,
-   "putOi": 1739
+   "callOi": 1385,
+   "putOi": 1854
   },
   {
-   "strike": 50.9,
-   "callOi": 2536,
-   "putOi": 2376
+   "strike": 50.8,
+   "callOi": 5972,
+   "putOi": 2399
   },
   {
    "strike": 53.6,
-   "callOi": 22843,
-   "putOi": 1184
+   "callOi": 7025,
+   "putOi": 540
   },
   {
-   "strike": 56.4,
-   "callOi": 1218,
-   "putOi": 0
+   "strike": 56.3,
+   "callOi": 20337,
+   "putOi": 124
   }
  ],
  "maxPain": 45.0,
  "trend": [
-  {
-   "date": "2026-11-10",
-   "score": 2,
-   "price": 50.48
-  },
   {
    "date": "2026-11-11",
    "score": 9,
@@ -194,6 +189,11 @@
    "date": "2026-12-19",
    "score": 55,
    "price": 48.13
+  },
+  {
+   "date": "2026-12-22",
+   "score": 5,
+   "price": 48.1
   }
  ]
 }

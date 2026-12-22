@@ -1,55 +1,50 @@
 {
  "ticker": "MO",
  "name": "알트리아",
- "price": 76.39,
- "dataAsOf": "2026-12-19",
- "score": 53,
- "label": "중립",
- "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+ "price": 75.8,
+ "dataAsOf": "2026-12-22",
+ "score": 18,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 0.8배 — 약세 우위",
  "buckets": [
   {
-   "strike": 63.3,
-   "callOi": 5845,
-   "putOi": 12732
+   "strike": 62.8,
+   "callOi": 1489,
+   "putOi": 11479
   },
   {
-   "strike": 67.7,
-   "callOi": 3216,
-   "putOi": 3293
+   "strike": 67.1,
+   "callOi": 7508,
+   "putOi": 5812
   },
   {
-   "strike": 72.0,
-   "callOi": 7192,
-   "putOi": 6144
+   "strike": 71.5,
+   "callOi": 7434,
+   "putOi": 8310
   },
   {
-   "strike": 76.4,
-   "callOi": 16385,
-   "putOi": 3351
+   "strike": 75.8,
+   "callOi": 21096,
+   "putOi": 5036
   },
   {
-   "strike": 80.8,
-   "callOi": 11401,
-   "putOi": 718
+   "strike": 80.1,
+   "callOi": 10853,
+   "putOi": 885
   },
   {
-   "strike": 85.1,
-   "callOi": 4499,
-   "putOi": 96
+   "strike": 84.5,
+   "callOi": 8178,
+   "putOi": 144
   },
   {
-   "strike": 89.5,
-   "callOi": 4844,
+   "strike": 88.8,
+   "callOi": 4893,
    "putOi": 13
   }
  ],
- "maxPain": 67.5,
+ "maxPain": 70.0,
  "trend": [
-  {
-   "date": "2026-11-10",
-   "score": 72,
-   "price": 75.81
-  },
   {
    "date": "2026-11-11",
    "score": 77,
@@ -194,6 +189,11 @@
    "date": "2026-12-19",
    "score": 53,
    "price": 76.39
+  },
+  {
+   "date": "2026-12-22",
+   "score": 18,
+   "price": 75.8
   }
  ]
 }

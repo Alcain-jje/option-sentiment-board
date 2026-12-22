@@ -1,55 +1,50 @@
 {
  "ticker": "RCL",
  "name": "로열캐리비안",
- "price": 325.23,
- "dataAsOf": "2026-12-19",
- "score": 61,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 1.0배 — 강세 우위",
+ "price": 318.11,
+ "dataAsOf": "2026-12-22",
+ "score": 57,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 269.5,
-   "callOi": 458,
-   "putOi": 545
+   "strike": 263.6,
+   "callOi": 712,
+   "putOi": 1379
   },
   {
-   "strike": 288.1,
-   "callOi": 651,
-   "putOi": 1693
+   "strike": 281.8,
+   "callOi": 643,
+   "putOi": 2207
   },
   {
-   "strike": 306.6,
-   "callOi": 1534,
-   "putOi": 727
+   "strike": 299.9,
+   "callOi": 718,
+   "putOi": 619
   },
   {
-   "strike": 325.2,
-   "callOi": 2092,
-   "putOi": 1553
+   "strike": 318.1,
+   "callOi": 1349,
+   "putOi": 1938
   },
   {
-   "strike": 343.8,
-   "callOi": 2219,
-   "putOi": 327
+   "strike": 336.3,
+   "callOi": 3145,
+   "putOi": 608
   },
   {
-   "strike": 362.4,
-   "callOi": 1870,
-   "putOi": 47
+   "strike": 354.5,
+   "callOi": 2040,
+   "putOi": 136
   },
   {
-   "strike": 381.0,
-   "callOi": 680,
-   "putOi": 21
+   "strike": 372.6,
+   "callOi": 1802,
+   "putOi": 29
   }
  ],
- "maxPain": 290.0,
+ "maxPain": 300.0,
  "trend": [
-  {
-   "date": "2026-11-10",
-   "score": 60,
-   "price": 336.98
-  },
   {
    "date": "2026-11-11",
    "score": 52,
@@ -194,6 +189,11 @@
    "date": "2026-12-19",
    "score": 61,
    "price": 325.23
+  },
+  {
+   "date": "2026-12-22",
+   "score": 57,
+   "price": 318.11
   }
  ]
 }

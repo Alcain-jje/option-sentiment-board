@@ -1,55 +1,50 @@
 {
  "ticker": "C",
  "name": "씨티그룹",
- "price": 110.44,
- "dataAsOf": "2026-12-19",
- "score": 44,
- "label": "중립",
- "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+ "price": 110.65,
+ "dataAsOf": "2026-12-22",
+ "score": 31,
+ "label": "약세",
+ "ratioText": "하락 베팅이 상승의 0.8배 — 약세 우위",
  "buckets": [
   {
-   "strike": 91.5,
-   "callOi": 5438,
-   "putOi": 13087
+   "strike": 91.7,
+   "callOi": 5398,
+   "putOi": 13419
   },
   {
-   "strike": 97.8,
-   "callOi": 10944,
-   "putOi": 74791
+   "strike": 98.0,
+   "callOi": 11615,
+   "putOi": 78787
   },
   {
-   "strike": 104.1,
-   "callOi": 4924,
-   "putOi": 9566
+   "strike": 104.3,
+   "callOi": 8650,
+   "putOi": 15124
   },
   {
-   "strike": 110.4,
-   "callOi": 12550,
-   "putOi": 9739
+   "strike": 110.7,
+   "callOi": 19245,
+   "putOi": 12262
   },
   {
-   "strike": 116.8,
-   "callOi": 11118,
-   "putOi": 12495
+   "strike": 117.0,
+   "callOi": 32428,
+   "putOi": 22176
   },
   {
-   "strike": 123.1,
-   "callOi": 24048,
-   "putOi": 10667
+   "strike": 123.3,
+   "callOi": 16768,
+   "putOi": 2298
   },
   {
-   "strike": 129.4,
-   "callOi": 11453,
-   "putOi": 1972
+   "strike": 129.6,
+   "callOi": 12899,
+   "putOi": 1320
   }
  ],
  "maxPain": 107.0,
  "trend": [
-  {
-   "date": "2026-11-10",
-   "score": 98,
-   "price": 121.97
-  },
   {
    "date": "2026-11-11",
    "score": 91,
@@ -194,6 +189,11 @@
    "date": "2026-12-19",
    "score": 44,
    "price": 110.44
+  },
+  {
+   "date": "2026-12-22",
+   "score": 31,
+   "price": 110.65
   }
  ]
 }

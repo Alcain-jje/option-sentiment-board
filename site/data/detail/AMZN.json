@@ -1,55 +1,50 @@
 {
  "ticker": "AMZN",
  "name": "아마존",
- "price": 264.38,
- "dataAsOf": "2026-12-19",
- "score": 81,
- "label": "매우 강세",
- "ratioText": "상승 베팅이 하락의 2.6배 — 강세 우위",
+ "price": 269.62,
+ "dataAsOf": "2026-12-22",
+ "score": 42,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 219.1,
-   "callOi": 21951,
-   "putOi": 72804
+   "strike": 223.4,
+   "callOi": 35653,
+   "putOi": 106223
   },
   {
-   "strike": 234.2,
-   "callOi": 32434,
-   "putOi": 66560
+   "strike": 238.8,
+   "callOi": 36920,
+   "putOi": 83644
   },
   {
-   "strike": 249.3,
-   "callOi": 64593,
-   "putOi": 50312
+   "strike": 254.2,
+   "callOi": 122638,
+   "putOi": 71161
   },
   {
-   "strike": 264.4,
-   "callOi": 92862,
-   "putOi": 28863
+   "strike": 269.6,
+   "callOi": 229977,
+   "putOi": 25953
   },
   {
-   "strike": 279.5,
-   "callOi": 157159,
-   "putOi": 7078
+   "strike": 285.0,
+   "callOi": 158599,
+   "putOi": 14053
   },
   {
-   "strike": 294.6,
-   "callOi": 145713,
-   "putOi": 14774
+   "strike": 300.4,
+   "callOi": 155713,
+   "putOi": 4372
   },
   {
-   "strike": 309.7,
-   "callOi": 39254,
-   "putOi": 480
+   "strike": 315.8,
+   "callOi": 78637,
+   "putOi": 352
   }
  ],
- "maxPain": 240.0,
+ "maxPain": 245.0,
  "trend": [
-  {
-   "date": "2026-11-10",
-   "score": 31,
-   "price": 266.93
-  },
   {
    "date": "2026-11-11",
    "score": 39,
@@ -194,6 +189,11 @@
    "date": "2026-12-19",
    "score": 81,
    "price": 264.38
+  },
+  {
+   "date": "2026-12-22",
+   "score": 42,
+   "price": 269.62
   }
  ]
 }

@@ -1,55 +1,50 @@
 {
  "ticker": "DDOG",
  "name": "데이터도그",
- "price": 203.12,
- "dataAsOf": "2026-12-19",
- "score": 26,
+ "price": 204.14,
+ "dataAsOf": "2026-12-22",
+ "score": 22,
  "label": "약세",
- "ratioText": "하락 베팅이 상승의 1.2배 — 약세 우위",
+ "ratioText": "하락 베팅이 상승의 1.3배 — 약세 우위",
  "buckets": [
   {
-   "strike": 168.3,
-   "callOi": 4289,
-   "putOi": 4847
+   "strike": 169.1,
+   "callOi": 4461,
+   "putOi": 5449
   },
   {
-   "strike": 179.9,
-   "callOi": 4806,
-   "putOi": 5698
+   "strike": 180.8,
+   "callOi": 4999,
+   "putOi": 6996
   },
   {
-   "strike": 191.5,
-   "callOi": 1844,
-   "putOi": 1925
+   "strike": 192.5,
+   "callOi": 2099,
+   "putOi": 2172
   },
   {
-   "strike": 203.1,
-   "callOi": 3301,
-   "putOi": 871
+   "strike": 204.1,
+   "callOi": 3485,
+   "putOi": 1007
   },
   {
-   "strike": 214.7,
-   "callOi": 6673,
-   "putOi": 4022
+   "strike": 215.8,
+   "callOi": 7832,
+   "putOi": 4177
   },
   {
-   "strike": 226.3,
-   "callOi": 1046,
-   "putOi": 258
+   "strike": 227.5,
+   "callOi": 1410,
+   "putOi": 257
   },
   {
-   "strike": 237.9,
-   "callOi": 979,
-   "putOi": 544
+   "strike": 239.1,
+   "callOi": 1128,
+   "putOi": 555
   }
  ],
- "maxPain": 175.0,
+ "maxPain": 180.0,
  "trend": [
-  {
-   "date": "2026-11-10",
-   "score": 0,
-   "price": 179.62
-  },
   {
    "date": "2026-11-11",
    "score": 70,
@@ -194,6 +189,11 @@
    "date": "2026-12-19",
    "score": 26,
    "price": 203.12
+  },
+  {
+   "date": "2026-12-22",
+   "score": 22,
+   "price": 204.14
   }
  ]
 }

@@ -1,55 +1,50 @@
 {
  "ticker": "KMI",
  "name": "킨더모건",
- "price": 32.53,
- "dataAsOf": "2026-12-19",
- "score": 98,
- "label": "매우 강세",
- "ratioText": "상승 베팅이 하락의 7.6배 — 평소보다 훨씬 강세",
+ "price": 33.1,
+ "dataAsOf": "2026-12-22",
+ "score": 78,
+ "label": "강세",
+ "ratioText": "상승 베팅이 하락의 3.3배 — 강세 우위",
  "buckets": [
   {
-   "strike": 27.0,
-   "callOi": 1660,
-   "putOi": 1382
+   "strike": 27.4,
+   "callOi": 1706,
+   "putOi": 4676
   },
   {
-   "strike": 28.8,
-   "callOi": 167,
-   "putOi": 2498
+   "strike": 29.3,
+   "callOi": 9874,
+   "putOi": 8145
   },
   {
-   "strike": 30.7,
-   "callOi": 11937,
-   "putOi": 5239
+   "strike": 31.2,
+   "callOi": 4206,
+   "putOi": 5310
   },
   {
-   "strike": 32.5,
-   "callOi": 8532,
-   "putOi": 2994
+   "strike": 33.1,
+   "callOi": 23481,
+   "putOi": 2009
   },
   {
-   "strike": 34.4,
-   "callOi": 26563,
-   "putOi": 1177
+   "strike": 35.0,
+   "callOi": 15822,
+   "putOi": 146
   },
   {
-   "strike": 36.2,
-   "callOi": 9003,
-   "putOi": 2
+   "strike": 36.9,
+   "callOi": 9005,
+   "putOi": 0
   },
   {
-   "strike": 38.1,
-   "callOi": 2737,
+   "strike": 38.8,
+   "callOi": 2732,
    "putOi": 46
   }
  ],
  "maxPain": 30.0,
  "trend": [
-  {
-   "date": "2026-11-10",
-   "score": 100,
-   "price": 30.57
-  },
   {
    "date": "2026-11-11",
    "score": 41,
@@ -194,6 +189,11 @@
    "date": "2026-12-19",
    "score": 98,
    "price": 32.53
+  },
+  {
+   "date": "2026-12-22",
+   "score": 78,
+   "price": 33.1
   }
  ]
 }

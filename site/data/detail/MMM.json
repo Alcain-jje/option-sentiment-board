@@ -1,55 +1,50 @@
 {
  "ticker": "MMM",
  "name": "3M",
- "price": 185.43,
- "dataAsOf": "2026-12-19",
- "score": 1,
+ "price": 185.23,
+ "dataAsOf": "2026-12-22",
+ "score": 0,
  "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 1.7배 — 평소보다 뚜렷한 약세",
+ "ratioText": "하락 베팅이 상승의 4.0배 — 평소보다 뚜렷한 약세",
  "buckets": [
   {
-   "strike": 153.6,
-   "callOi": 1656,
-   "putOi": 1372
+   "strike": 153.5,
+   "callOi": 1655,
+   "putOi": 1401
   },
   {
-   "strike": 164.2,
-   "callOi": 1019,
-   "putOi": 1599
+   "strike": 164.1,
+   "callOi": 1036,
+   "putOi": 1669
   },
   {
-   "strike": 174.8,
-   "callOi": 2868,
-   "putOi": 2837
+   "strike": 174.6,
+   "callOi": 2099,
+   "putOi": 2729
   },
   {
-   "strike": 185.4,
-   "callOi": 5053,
-   "putOi": 1381
+   "strike": 185.2,
+   "callOi": 6809,
+   "putOi": 2972
   },
   {
-   "strike": 196.0,
-   "callOi": 3925,
-   "putOi": 269
+   "strike": 195.8,
+   "callOi": 5355,
+   "putOi": 304
   },
   {
-   "strike": 206.6,
-   "callOi": 1543,
-   "putOi": 1
+   "strike": 206.4,
+   "callOi": 1899,
+   "putOi": 3
   },
   {
-   "strike": 217.2,
-   "callOi": 2012,
+   "strike": 217.0,
+   "callOi": 2453,
    "putOi": 0
   }
  ],
- "maxPain": 170.0,
+ "maxPain": 172.5,
  "trend": [
-  {
-   "date": "2026-11-10",
-   "score": 94,
-   "price": 188.63
-  },
   {
    "date": "2026-11-11",
    "score": 53,
@@ -194,6 +189,11 @@
    "date": "2026-12-19",
    "score": 1,
    "price": 185.43
+  },
+  {
+   "date": "2026-12-22",
+   "score": 0,
+   "price": 185.23
   }
  ]
 }

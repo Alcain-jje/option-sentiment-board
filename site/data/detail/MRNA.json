@@ -1,55 +1,50 @@
 {
  "ticker": "MRNA",
  "name": "모더나",
- "price": 240.76,
- "dataAsOf": "2026-12-19",
- "score": 90,
- "label": "매우 강세",
- "ratioText": "상승 베팅이 하락의 2.8배 — 평소보다 훨씬 강세",
+ "price": 245.66,
+ "dataAsOf": "2026-12-22",
+ "score": 68,
+ "label": "강세",
+ "ratioText": "상승 베팅이 하락의 1.6배 — 강세 우위",
  "buckets": [
   {
-   "strike": 199.5,
-   "callOi": 1582,
-   "putOi": 7139
+   "strike": 203.5,
+   "callOi": 4658,
+   "putOi": 11821
   },
   {
-   "strike": 213.2,
-   "callOi": 5569,
-   "putOi": 4992
+   "strike": 217.6,
+   "callOi": 2793,
+   "putOi": 4884
   },
   {
-   "strike": 227.0,
-   "callOi": 1011,
-   "putOi": 1386
+   "strike": 231.6,
+   "callOi": 2805,
+   "putOi": 3032
   },
   {
-   "strike": 240.8,
-   "callOi": 6106,
-   "putOi": 2426
+   "strike": 245.7,
+   "callOi": 10270,
+   "putOi": 6728
   },
   {
-   "strike": 254.5,
-   "callOi": 5709,
-   "putOi": 1375
+   "strike": 259.7,
+   "callOi": 5362,
+   "putOi": 2021
   },
   {
-   "strike": 268.3,
-   "callOi": 2955,
-   "putOi": 537
+   "strike": 273.7,
+   "callOi": 12622,
+   "putOi": 1198
   },
   {
-   "strike": 282.0,
-   "callOi": 6375,
-   "putOi": 297
+   "strike": 287.8,
+   "callOi": 5834,
+   "putOi": 184
   }
  ],
- "maxPain": 100.0,
+ "maxPain": 150.0,
  "trend": [
-  {
-   "date": "2026-11-10",
-   "score": 29,
-   "price": 269.0
-  },
   {
    "date": "2026-11-11",
    "score": 11,
@@ -194,6 +189,11 @@
    "date": "2026-12-19",
    "score": 90,
    "price": 240.76
+  },
+  {
+   "date": "2026-12-22",
+   "score": 68,
+   "price": 245.66
   }
  ]
 }

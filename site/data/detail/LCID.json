@@ -2,15 +2,15 @@
  "ticker": "LCID",
  "name": "루시드",
  "price": 3.12,
- "dataAsOf": "2026-12-19",
- "score": 64,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 1.5배 — 강세 우위",
+ "dataAsOf": "2026-12-22",
+ "score": 22,
+ "label": "약세",
+ "ratioText": "하락 베팅이 상승의 1.4배 — 약세 우위",
  "buckets": [
   {
    "strike": 2.6,
-   "callOi": 1821,
-   "putOi": 25990
+   "callOi": 4628,
+   "putOi": 41850
   },
   {
    "strike": 2.8,
@@ -19,8 +19,8 @@
   },
   {
    "strike": 2.9,
-   "callOi": 12634,
-   "putOi": 42355
+   "callOi": 16885,
+   "putOi": 45179
   },
   {
    "strike": 3.1,
@@ -34,8 +34,8 @@
   },
   {
    "strike": 3.5,
-   "callOi": 3104,
-   "putOi": 13541
+   "callOi": 6787,
+   "putOi": 11852
   },
   {
    "strike": 3.7,
@@ -45,11 +45,6 @@
  ],
  "maxPain": 5.0,
  "trend": [
-  {
-   "date": "2026-11-10",
-   "score": 57,
-   "price": 3.6
-  },
   {
    "date": "2026-11-11",
    "score": 2,
@@ -193,6 +188,11 @@
   {
    "date": "2026-12-19",
    "score": 64,
+   "price": 3.12
+  },
+  {
+   "date": "2026-12-22",
+   "score": 22,
    "price": 3.12
   }
  ]

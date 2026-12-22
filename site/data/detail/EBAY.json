@@ -1,55 +1,50 @@
 {
  "ticker": "EBAY",
  "name": "이베이",
- "price": 101.08,
- "dataAsOf": "2026-12-19",
- "score": 19,
- "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 2.9배 — 약세 우위",
+ "price": 99.05,
+ "dataAsOf": "2026-12-22",
+ "score": 44,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 83.8,
-   "callOi": 611,
-   "putOi": 742
+   "strike": 82.1,
+   "callOi": 671,
+   "putOi": 635
   },
   {
-   "strike": 89.5,
-   "callOi": 912,
-   "putOi": 907
+   "strike": 87.7,
+   "callOi": 1030,
+   "putOi": 1723
   },
   {
-   "strike": 95.3,
-   "callOi": 648,
-   "putOi": 2560
+   "strike": 93.4,
+   "callOi": 368,
+   "putOi": 2571
   },
   {
-   "strike": 101.1,
-   "callOi": 507,
-   "putOi": 1888
+   "strike": 99.1,
+   "callOi": 978,
+   "putOi": 2541
   },
   {
-   "strike": 106.9,
-   "callOi": 1777,
-   "putOi": 2317
+   "strike": 104.7,
+   "callOi": 2305,
+   "putOi": 2971
   },
   {
-   "strike": 112.6,
-   "callOi": 9259,
-   "putOi": 4527
+   "strike": 110.4,
+   "callOi": 4241,
+   "putOi": 4737
   },
   {
-   "strike": 118.4,
-   "callOi": 2267,
-   "putOi": 431
+   "strike": 116.0,
+   "callOi": 7581,
+   "putOi": 371
   }
  ],
  "maxPain": 110.0,
  "trend": [
-  {
-   "date": "2026-11-10",
-   "score": 20,
-   "price": 120.97
-  },
   {
    "date": "2026-11-11",
    "score": 15,
@@ -194,6 +189,11 @@
    "date": "2026-12-19",
    "score": 19,
    "price": 101.08
+  },
+  {
+   "date": "2026-12-22",
+   "score": 44,
+   "price": 99.05
   }
  ]
 }

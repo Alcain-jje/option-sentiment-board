@@ -1,55 +1,50 @@
 {
  "ticker": "ABT",
  "name": "애보트",
- "price": 104.93,
- "dataAsOf": "2026-12-19",
- "score": 89,
- "label": "매우 강세",
- "ratioText": "상승 베팅이 하락의 3.5배 — 강세 우위",
+ "price": 105.55,
+ "dataAsOf": "2026-12-22",
+ "score": 76,
+ "label": "강세",
+ "ratioText": "상승 베팅이 하락의 2.8배 — 강세 우위",
  "buckets": [
   {
-   "strike": 86.9,
-   "callOi": 100,
-   "putOi": 1540
+   "strike": 87.5,
+   "callOi": 1138,
+   "putOi": 3905
   },
   {
-   "strike": 92.9,
-   "callOi": 2514,
-   "putOi": 3402
+   "strike": 93.5,
+   "callOi": 1683,
+   "putOi": 4935
   },
   {
-   "strike": 98.9,
-   "callOi": 3763,
-   "putOi": 2722
+   "strike": 99.5,
+   "callOi": 4573,
+   "putOi": 4462
   },
   {
-   "strike": 104.9,
-   "callOi": 4125,
-   "putOi": 4496
+   "strike": 105.6,
+   "callOi": 9089,
+   "putOi": 5789
   },
   {
-   "strike": 110.9,
-   "callOi": 4977,
-   "putOi": 3284
+   "strike": 111.6,
+   "callOi": 8165,
+   "putOi": 3562
   },
   {
-   "strike": 116.9,
-   "callOi": 5698,
-   "putOi": 941
+   "strike": 117.6,
+   "callOi": 34227,
+   "putOi": 2972
   },
   {
-   "strike": 122.9,
-   "callOi": 6443,
-   "putOi": 1458
+   "strike": 123.6,
+   "callOi": 3982,
+   "putOi": 576
   }
  ],
  "maxPain": 105.0,
  "trend": [
-  {
-   "date": "2026-11-10",
-   "score": 66,
-   "price": 110.51
-  },
   {
    "date": "2026-11-11",
    "score": 71,
@@ -194,6 +189,11 @@
    "date": "2026-12-19",
    "score": 89,
    "price": 104.93
+  },
+  {
+   "date": "2026-12-22",
+   "score": 76,
+   "price": 105.55
   }
  ]
 }

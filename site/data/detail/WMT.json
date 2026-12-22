@@ -1,55 +1,50 @@
 {
  "ticker": "WMT",
  "name": "월마트",
- "price": 121.78,
- "dataAsOf": "2026-12-19",
- "score": 57,
- "label": "중립",
- "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+ "price": 121.66,
+ "dataAsOf": "2026-12-22",
+ "score": 62,
+ "label": "강세",
+ "ratioText": "상승 베팅이 하락의 2.2배 — 강세 우위",
  "buckets": [
   {
-   "strike": 100.9,
-   "callOi": 4416,
-   "putOi": 30204
+   "strike": 100.8,
+   "callOi": 4586,
+   "putOi": 25908
   },
   {
-   "strike": 107.9,
-   "callOi": 15844,
-   "putOi": 42958
+   "strike": 107.8,
+   "callOi": 15944,
+   "putOi": 54357
   },
   {
-   "strike": 114.8,
-   "callOi": 8011,
-   "putOi": 52731
+   "strike": 114.7,
+   "callOi": 8959,
+   "putOi": 55670
   },
   {
-   "strike": 121.8,
-   "callOi": 31096,
-   "putOi": 34500
+   "strike": 121.7,
+   "callOi": 42855,
+   "putOi": 45188
   },
   {
-   "strike": 128.7,
-   "callOi": 28270,
-   "putOi": 6699
+   "strike": 128.6,
+   "callOi": 35195,
+   "putOi": 8422
   },
   {
-   "strike": 135.7,
-   "callOi": 33129,
-   "putOi": 896
+   "strike": 135.6,
+   "callOi": 36473,
+   "putOi": 1085
   },
   {
-   "strike": 142.7,
-   "callOi": 22968,
-   "putOi": 174
+   "strike": 142.5,
+   "callOi": 29916,
+   "putOi": 195
   }
  ],
- "maxPain": 118.0,
+ "maxPain": 120.0,
  "trend": [
-  {
-   "date": "2026-11-10",
-   "score": 6,
-   "price": 125.66
-  },
   {
    "date": "2026-11-11",
    "score": 40,
@@ -194,6 +189,11 @@
    "date": "2026-12-19",
    "score": 57,
    "price": 121.78
+  },
+  {
+   "date": "2026-12-22",
+   "score": 62,
+   "price": 121.66
   }
  ]
 }

@@ -1,55 +1,50 @@
 {
  "ticker": "NOW",
  "name": "서비스나우",
- "price": 79.49,
- "dataAsOf": "2026-12-19",
- "score": 30,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 0.8배 — 약세 우위",
+ "price": 78.59,
+ "dataAsOf": "2026-12-22",
+ "score": 52,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 65.9,
-   "callOi": 263,
-   "putOi": 2775
+   "strike": 65.1,
+   "callOi": 347,
+   "putOi": 6300
   },
   {
-   "strike": 70.4,
-   "callOi": 321,
-   "putOi": 34986
+   "strike": 69.6,
+   "callOi": 709,
+   "putOi": 34516
   },
   {
-   "strike": 74.9,
-   "callOi": 625,
-   "putOi": 17464
+   "strike": 74.1,
+   "callOi": 5934,
+   "putOi": 25547
   },
   {
-   "strike": 79.5,
-   "callOi": 3671,
-   "putOi": 17848
+   "strike": 78.6,
+   "callOi": 11251,
+   "putOi": 23706
   },
   {
-   "strike": 84.0,
-   "callOi": 8773,
-   "putOi": 16754
+   "strike": 83.1,
+   "callOi": 20573,
+   "putOi": 17543
   },
   {
-   "strike": 88.6,
-   "callOi": 15879,
-   "putOi": 15485
+   "strike": 87.6,
+   "callOi": 9535,
+   "putOi": 10929
   },
   {
-   "strike": 93.1,
-   "callOi": 19877,
-   "putOi": 22143
+   "strike": 92.1,
+   "callOi": 30566,
+   "putOi": 30556
   }
  ],
- "maxPain": 94.0,
+ "maxPain": 90.0,
  "trend": [
-  {
-   "date": "2026-11-10",
-   "score": 3,
-   "price": 102.76
-  },
   {
    "date": "2026-11-11",
    "score": 6,
@@ -194,6 +189,11 @@
    "date": "2026-12-19",
    "score": 30,
    "price": 79.49
+  },
+  {
+   "date": "2026-12-22",
+   "score": 52,
+   "price": 78.59
   }
  ]
 }

@@ -1,55 +1,50 @@
 {
  "ticker": "COF",
  "name": "캐피털원",
- "price": 170.95,
- "dataAsOf": "2026-12-19",
- "score": 14,
- "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 1.7배 — 약세 우위",
+ "price": 170.37,
+ "dataAsOf": "2026-12-22",
+ "score": 40,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 141.6,
-   "callOi": 37,
-   "putOi": 441
+   "strike": 141.2,
+   "callOi": 75,
+   "putOi": 1103
   },
   {
-   "strike": 151.4,
-   "callOi": 134,
-   "putOi": 2603
+   "strike": 150.9,
+   "callOi": 140,
+   "putOi": 3802
   },
   {
-   "strike": 161.2,
-   "callOi": 377,
-   "putOi": 3045
+   "strike": 160.6,
+   "callOi": 632,
+   "putOi": 4211
   },
   {
-   "strike": 170.9,
-   "callOi": 2269,
-   "putOi": 5374
+   "strike": 170.4,
+   "callOi": 3686,
+   "putOi": 5983
   },
   {
-   "strike": 180.7,
-   "callOi": 3617,
-   "putOi": 2812
+   "strike": 180.1,
+   "callOi": 2266,
+   "putOi": 1738
   },
   {
-   "strike": 190.5,
-   "callOi": 2260,
-   "putOi": 2151
+   "strike": 189.8,
+   "callOi": 4052,
+   "putOi": 1965
   },
   {
-   "strike": 200.3,
-   "callOi": 2322,
-   "putOi": 444
+   "strike": 199.6,
+   "callOi": 2918,
+   "putOi": 637
   }
  ],
- "maxPain": 185.0,
+ "maxPain": 180.0,
  "trend": [
-  {
-   "date": "2026-11-10",
-   "score": 7,
-   "price": 198.58
-  },
   {
    "date": "2026-11-11",
    "score": 69,
@@ -194,6 +189,11 @@
    "date": "2026-12-19",
    "score": 14,
    "price": 170.95
+  },
+  {
+   "date": "2026-12-22",
+   "score": 40,
+   "price": 170.37
   }
  ]
 }
