@@ -1,55 +1,50 @@
 {
  "ticker": "PG",
  "name": "P&G",
- "price": NaN,
- "dataAsOf": "2026-12-25",
+ "price": 176.49,
+ "dataAsOf": "2026-12-26",
  "score": 3,
  "label": "매우 약세",
  "ratioText": "하락 베팅이 상승의 2.0배 — 평소보다 뚜렷한 약세",
  "buckets": [
   {
-   "strike": NaN,
-   "callOi": 0,
+   "strike": 146.2,
+   "callOi": 3221,
+   "putOi": 8608
+  },
+  {
+   "strike": 156.3,
+   "callOi": 14489,
+   "putOi": 11559
+  },
+  {
+   "strike": 166.4,
+   "callOi": 26103,
+   "putOi": 16821
+  },
+  {
+   "strike": 176.5,
+   "callOi": 22535,
+   "putOi": 3067
+  },
+  {
+   "strike": 186.6,
+   "callOi": 15506,
+   "putOi": 82
+  },
+  {
+   "strike": 196.7,
+   "callOi": 2134,
    "putOi": 0
   },
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": NaN,
-   "callOi": 0,
+   "strike": 206.7,
+   "callOi": 96,
    "putOi": 0
   }
  ],
  "maxPain": 162.5,
  "trend": [
-  {
-   "date": "2026-11-14",
-   "score": 1,
-   "price": NaN
-  },
   {
    "date": "2026-11-17",
    "score": 47,
@@ -194,6 +189,11 @@
    "date": "2026-12-25",
    "score": 3,
    "price": NaN
+  },
+  {
+   "date": "2026-12-26",
+   "score": 3,
+   "price": 176.49
   }
  ]
 }

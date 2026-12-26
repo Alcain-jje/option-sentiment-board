@@ -1,55 +1,50 @@
 {
  "ticker": "MA",
  "name": "마스터카드",
- "price": NaN,
- "dataAsOf": "2026-12-25",
+ "price": 685.49,
+ "dataAsOf": "2026-12-26",
  "score": 67,
  "label": "강세",
  "ratioText": "상승 베팅이 하락의 1.0배 — 강세 우위",
  "buckets": [
   {
-   "strike": NaN,
-   "callOi": 0,
+   "strike": 568.0,
+   "callOi": 3271,
+   "putOi": 4369
+  },
+  {
+   "strike": 607.1,
+   "callOi": 3314,
+   "putOi": 5981
+  },
+  {
+   "strike": 646.3,
+   "callOi": 3950,
+   "putOi": 5170
+  },
+  {
+   "strike": 685.5,
+   "callOi": 5497,
+   "putOi": 747
+  },
+  {
+   "strike": 724.7,
+   "callOi": 3710,
+   "putOi": 3
+  },
+  {
+   "strike": 763.8,
+   "callOi": 528,
    "putOi": 0
   },
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": NaN,
-   "callOi": 0,
+   "strike": 803.0,
+   "callOi": 109,
    "putOi": 0
   }
  ],
  "maxPain": 610.0,
  "trend": [
-  {
-   "date": "2026-11-14",
-   "score": 13,
-   "price": NaN
-  },
   {
    "date": "2026-11-17",
    "score": 8,
@@ -194,6 +189,11 @@
    "date": "2026-12-25",
    "score": 67,
    "price": NaN
+  },
+  {
+   "date": "2026-12-26",
+   "score": 67,
+   "price": 685.49
   }
  ]
 }
