@@ -1,55 +1,50 @@
 {
  "ticker": "JNJ",
  "name": "존슨앤드존슨",
- "price": 257.76,
- "dataAsOf": "2026-12-26",
- "score": 32,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 0.8배 — 약세 우위",
+ "price": 259.13,
+ "dataAsOf": "2026-12-29",
+ "score": 44,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 213.6,
-   "callOi": 3738,
-   "putOi": 9135
+   "strike": 214.7,
+   "callOi": 3726,
+   "putOi": 9892
   },
   {
-   "strike": 228.3,
-   "callOi": 2608,
-   "putOi": 4490
+   "strike": 229.5,
+   "callOi": 2609,
+   "putOi": 4959
   },
   {
-   "strike": 243.0,
-   "callOi": 6792,
-   "putOi": 15400
+   "strike": 244.3,
+   "callOi": 7231,
+   "putOi": 18684
   },
   {
-   "strike": 257.8,
-   "callOi": 6615,
-   "putOi": 5316
+   "strike": 259.1,
+   "callOi": 10317,
+   "putOi": 5592
   },
   {
-   "strike": 272.5,
-   "callOi": 7631,
-   "putOi": 3082
+   "strike": 273.9,
+   "callOi": 20662,
+   "putOi": 3407
   },
   {
-   "strike": 287.2,
-   "callOi": 19883,
-   "putOi": 479
+   "strike": 288.7,
+   "callOi": 10573,
+   "putOi": 17
   },
   {
-   "strike": 301.9,
-   "callOi": 6249,
+   "strike": 303.6,
+   "callOi": 12472,
    "putOi": 0
   }
  ],
  "maxPain": 250.0,
  "trend": [
-  {
-   "date": "2026-11-17",
-   "score": 5,
-   "price": 282.55
-  },
   {
    "date": "2026-11-18",
    "score": 8,
@@ -194,6 +189,11 @@
    "date": "2026-12-26",
    "score": 32,
    "price": 257.76
+  },
+  {
+   "date": "2026-12-29",
+   "score": 44,
+   "price": 259.13
   }
  ]
 }

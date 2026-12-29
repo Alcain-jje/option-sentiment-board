@@ -1,55 +1,50 @@
 {
  "ticker": "VRTX",
  "name": "버텍스",
- "price": 525.41,
- "dataAsOf": "2026-12-26",
- "score": 12,
- "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 2.6배 — 약세 우위",
+ "price": 522.51,
+ "dataAsOf": "2026-12-29",
+ "score": 21,
+ "label": "약세",
+ "ratioText": "하락 베팅이 상승의 2.3배 — 약세 우위",
  "buckets": [
   {
-   "strike": 435.3,
-   "callOi": 586,
-   "putOi": 1123
+   "strike": 432.9,
+   "callOi": 41,
+   "putOi": 1204
   },
   {
-   "strike": 465.4,
-   "callOi": 230,
-   "putOi": 1017
+   "strike": 462.8,
+   "callOi": 724,
+   "putOi": 1371
   },
   {
-   "strike": 495.4,
-   "callOi": 510,
-   "putOi": 1295
+   "strike": 492.7,
+   "callOi": 350,
+   "putOi": 1227
   },
   {
-   "strike": 525.4,
-   "callOi": 1546,
-   "putOi": 907
+   "strike": 522.5,
+   "callOi": 1492,
+   "putOi": 1251
   },
   {
-   "strike": 555.4,
-   "callOi": 1163,
-   "putOi": 95
+   "strike": 552.4,
+   "callOi": 1658,
+   "putOi": 523
   },
   {
-   "strike": 585.5,
-   "callOi": 1004,
-   "putOi": 6
+   "strike": 582.2,
+   "callOi": 949,
+   "putOi": 18
   },
   {
-   "strike": 615.5,
-   "callOi": 660,
+   "strike": 612.1,
+   "callOi": 868,
    "putOi": 2
   }
  ],
- "maxPain": 500.0,
+ "maxPain": 510.0,
  "trend": [
-  {
-   "date": "2026-11-17",
-   "score": 5,
-   "price": 537.79
-  },
   {
    "date": "2026-11-18",
    "score": 22,
@@ -194,6 +189,11 @@
    "date": "2026-12-26",
    "score": 12,
    "price": 525.41
+  },
+  {
+   "date": "2026-12-29",
+   "score": 21,
+   "price": 522.51
   }
  ]
 }

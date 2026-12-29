@@ -1,55 +1,50 @@
 {
  "ticker": "BMY",
  "name": "브리스톨마이어스",
- "price": 56.53,
- "dataAsOf": "2026-12-26",
- "score": 22,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 1.7배 — 약세 우위",
+ "price": 56.93,
+ "dataAsOf": "2026-12-29",
+ "score": 56,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 46.8,
-   "callOi": 337,
-   "putOi": 5114
+   "strike": 47.2,
+   "callOi": 338,
+   "putOi": 5119
   },
   {
-   "strike": 50.1,
-   "callOi": 4125,
-   "putOi": 24276
+   "strike": 50.4,
+   "callOi": 4176,
+   "putOi": 25906
   },
   {
-   "strike": 53.3,
-   "callOi": 1851,
-   "putOi": 20286
+   "strike": 53.7,
+   "callOi": 21548,
+   "putOi": 50189
   },
   {
-   "strike": 56.5,
-   "callOi": 28163,
-   "putOi": 48272
+   "strike": 56.9,
+   "callOi": 20558,
+   "putOi": 20335
   },
   {
-   "strike": 59.8,
-   "callOi": 19638,
-   "putOi": 31595
+   "strike": 60.2,
+   "callOi": 22334,
+   "putOi": 30178
   },
   {
-   "strike": 63.0,
-   "callOi": 12065,
-   "putOi": 7136
+   "strike": 63.4,
+   "callOi": 42626,
+   "putOi": 10001
   },
   {
-   "strike": 66.2,
-   "callOi": 48142,
-   "putOi": 3669
+   "strike": 66.7,
+   "callOi": 18816,
+   "putOi": 824
   }
  ],
- "maxPain": 60.0,
+ "maxPain": 57.5,
  "trend": [
-  {
-   "date": "2026-11-17",
-   "score": 1,
-   "price": 62.93
-  },
   {
    "date": "2026-11-18",
    "score": 5,
@@ -194,6 +189,11 @@
    "date": "2026-12-26",
    "score": 22,
    "price": 56.53
+  },
+  {
+   "date": "2026-12-29",
+   "score": 56,
+   "price": 56.93
   }
  ]
 }

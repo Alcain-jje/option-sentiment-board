@@ -1,55 +1,50 @@
 {
  "ticker": "RTX",
  "name": "RTX",
- "price": 211.38,
- "dataAsOf": "2026-12-26",
- "score": 3,
- "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 1.9배 — 평소보다 뚜렷한 약세",
+ "price": 210.25,
+ "dataAsOf": "2026-12-29",
+ "score": 24,
+ "label": "약세",
+ "ratioText": "하락 베팅이 상승의 0.9배 — 약세 우위",
  "buckets": [
   {
-   "strike": 175.1,
-   "callOi": 1877,
-   "putOi": 14146
+   "strike": 174.2,
+   "callOi": 1858,
+   "putOi": 14264
   },
   {
-   "strike": 187.2,
-   "callOi": 1337,
-   "putOi": 5577
+   "strike": 186.2,
+   "callOi": 1338,
+   "putOi": 5609
   },
   {
-   "strike": 199.3,
-   "callOi": 6131,
-   "putOi": 4452
+   "strike": 198.2,
+   "callOi": 6201,
+   "putOi": 4927
   },
   {
-   "strike": 211.4,
-   "callOi": 6868,
-   "putOi": 1609
+   "strike": 210.2,
+   "callOi": 8575,
+   "putOi": 1970
   },
   {
-   "strike": 223.5,
-   "callOi": 6182,
-   "putOi": 366
+   "strike": 222.3,
+   "callOi": 7738,
+   "putOi": 350
   },
   {
-   "strike": 235.5,
-   "callOi": 5911,
+   "strike": 234.3,
+   "callOi": 6134,
    "putOi": 4
   },
   {
-   "strike": 247.6,
-   "callOi": 1622,
+   "strike": 246.3,
+   "callOi": 1625,
    "putOi": 0
   }
  ],
- "maxPain": 185.0,
+ "maxPain": 190.0,
  "trend": [
-  {
-   "date": "2026-11-17",
-   "score": 84,
-   "price": 194.89
-  },
   {
    "date": "2026-11-18",
    "score": 40,
@@ -194,6 +189,11 @@
    "date": "2026-12-26",
    "score": 3,
    "price": 211.38
+  },
+  {
+   "date": "2026-12-29",
+   "score": 24,
+   "price": 210.25
   }
  ]
 }

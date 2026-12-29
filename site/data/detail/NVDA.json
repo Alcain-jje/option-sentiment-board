@@ -1,55 +1,50 @@
 {
  "ticker": "NVDA",
  "name": "엔비디아",
- "price": 141.83,
- "dataAsOf": "2026-12-26",
- "score": 68,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 1.8배 — 강세 우위",
+ "price": 141.85,
+ "dataAsOf": "2026-12-29",
+ "score": 6,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 0.8배 — 평소보다 뚜렷한 약세",
  "buckets": [
   {
    "strike": 117.5,
-   "callOi": 57339,
-   "putOi": 279029
+   "callOi": 56099,
+   "putOi": 290686
   },
   {
    "strike": 125.6,
-   "callOi": 69067,
-   "putOi": 132439
+   "callOi": 69452,
+   "putOi": 142855
   },
   {
    "strike": 133.7,
-   "callOi": 212610,
-   "putOi": 307955
+   "callOi": 213181,
+   "putOi": 348891
   },
   {
-   "strike": 141.8,
-   "callOi": 317230,
-   "putOi": 212717
+   "strike": 141.9,
+   "callOi": 439294,
+   "putOi": 228208
   },
   {
-   "strike": 149.9,
-   "callOi": 294689,
-   "putOi": 228005
+   "strike": 150.0,
+   "callOi": 361257,
+   "putOi": 231137
   },
   {
-   "strike": 158.0,
-   "callOi": 379613,
-   "putOi": 132212
+   "strike": 158.1,
+   "callOi": 406595,
+   "putOi": 132552
   },
   {
-   "strike": 166.1,
-   "callOi": 402966,
-   "putOi": 157747
+   "strike": 166.2,
+   "callOi": 400905,
+   "putOi": 156817
   }
  ],
- "maxPain": 150.0,
+ "maxPain": 145.0,
  "trend": [
-  {
-   "date": "2026-11-17",
-   "score": 24,
-   "price": 156.14
-  },
   {
    "date": "2026-11-18",
    "score": 10,
@@ -194,6 +189,11 @@
    "date": "2026-12-26",
    "score": 68,
    "price": 141.83
+  },
+  {
+   "date": "2026-12-29",
+   "score": 6,
+   "price": 141.85
   }
  ]
 }

@@ -1,55 +1,50 @@
 {
  "ticker": "SCHW",
  "name": "찰스슈왑",
- "price": 95.54,
- "dataAsOf": "2026-12-26",
- "score": 63,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 1.1배 — 강세 우위",
+ "price": 95.2,
+ "dataAsOf": "2026-12-29",
+ "score": 36,
+ "label": "약세",
+ "ratioText": "하락 베팅이 상승의 1.5배 — 약세 우위",
  "buckets": [
   {
-   "strike": 79.2,
-   "callOi": 760,
-   "putOi": 7435
+   "strike": 78.9,
+   "callOi": 749,
+   "putOi": 7309
   },
   {
-   "strike": 84.6,
-   "callOi": 3564,
-   "putOi": 14221
+   "strike": 84.3,
+   "callOi": 3620,
+   "putOi": 14434
   },
   {
-   "strike": 90.1,
-   "callOi": 8322,
-   "putOi": 28922
+   "strike": 89.8,
+   "callOi": 4708,
+   "putOi": 26426
   },
   {
-   "strike": 95.5,
-   "callOi": 11560,
-   "putOi": 10053
+   "strike": 95.2,
+   "callOi": 16193,
+   "putOi": 15800
   },
   {
-   "strike": 101.0,
-   "callOi": 12628,
-   "putOi": 4833
+   "strike": 100.6,
+   "callOi": 16132,
+   "putOi": 4870
   },
   {
-   "strike": 106.5,
-   "callOi": 12800,
-   "putOi": 832
+   "strike": 106.1,
+   "callOi": 13138,
+   "putOi": 817
   },
   {
-   "strike": 111.9,
-   "callOi": 5958,
+   "strike": 111.5,
+   "callOi": 5940,
    "putOi": 170
   }
  ],
  "maxPain": 92.5,
  "trend": [
-  {
-   "date": "2026-11-17",
-   "score": 23,
-   "price": 92.94
-  },
   {
    "date": "2026-11-18",
    "score": 15,
@@ -194,6 +189,11 @@
    "date": "2026-12-26",
    "score": 63,
    "price": 95.54
+  },
+  {
+   "date": "2026-12-29",
+   "score": 36,
+   "price": 95.2
   }
  ]
 }

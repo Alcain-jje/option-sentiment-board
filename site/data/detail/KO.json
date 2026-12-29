@@ -1,55 +1,50 @@
 {
  "ticker": "KO",
  "name": "코카콜라",
- "price": 94.07,
- "dataAsOf": "2026-12-26",
- "score": 13,
- "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 1.0배 — 약세 우위",
+ "price": 94.86,
+ "dataAsOf": "2026-12-29",
+ "score": 32,
+ "label": "약세",
+ "ratioText": "하락 베팅이 상승의 0.7배 — 약세 우위",
  "buckets": [
   {
-   "strike": 77.9,
-   "callOi": 7901,
-   "putOi": 20142
+   "strike": 78.6,
+   "callOi": 7897,
+   "putOi": 20134
   },
   {
-   "strike": 83.3,
-   "callOi": 8670,
-   "putOi": 18496
+   "strike": 84.0,
+   "callOi": 7916,
+   "putOi": 19151
   },
   {
-   "strike": 88.7,
-   "callOi": 19491,
-   "putOi": 38887
+   "strike": 89.4,
+   "callOi": 20038,
+   "putOi": 44410
   },
   {
-   "strike": 94.1,
-   "callOi": 33222,
-   "putOi": 24398
+   "strike": 94.9,
+   "callOi": 60617,
+   "putOi": 35772
   },
   {
-   "strike": 99.4,
-   "callOi": 33168,
-   "putOi": 9838
+   "strike": 100.3,
+   "callOi": 32831,
+   "putOi": 1782
   },
   {
-   "strike": 104.8,
-   "callOi": 33062,
+   "strike": 105.7,
+   "callOi": 34682,
    "putOi": 2
   },
   {
-   "strike": 110.2,
-   "callOi": 5312,
-   "putOi": 42
+   "strike": 111.1,
+   "callOi": 5330,
+   "putOi": 41
   }
  ],
- "maxPain": 90.0,
+ "maxPain": 92.0,
  "trend": [
-  {
-   "date": "2026-11-17",
-   "score": 1,
-   "price": 99.48
-  },
   {
    "date": "2026-11-18",
    "score": 1,
@@ -194,6 +189,11 @@
    "date": "2026-12-26",
    "score": 13,
    "price": 94.07
+  },
+  {
+   "date": "2026-12-29",
+   "score": 32,
+   "price": 94.86
   }
  ]
 }

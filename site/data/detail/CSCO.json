@@ -1,55 +1,50 @@
 {
  "ticker": "CSCO",
  "name": "시스코",
- "price": 133.23,
- "dataAsOf": "2026-12-26",
- "score": 46,
- "label": "중립",
- "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+ "price": 132.2,
+ "dataAsOf": "2026-12-29",
+ "score": 15,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 1.0배 — 약세 우위",
  "buckets": [
   {
-   "strike": 110.4,
-   "callOi": 13381,
-   "putOi": 8567
+   "strike": 109.5,
+   "callOi": 13477,
+   "putOi": 9444
   },
   {
-   "strike": 118.0,
-   "callOi": 40950,
-   "putOi": 13648
+   "strike": 117.1,
+   "callOi": 40629,
+   "putOi": 16925
   },
   {
-   "strike": 125.6,
-   "callOi": 36949,
-   "putOi": 2060
+   "strike": 124.6,
+   "callOi": 36735,
+   "putOi": 8455
   },
   {
-   "strike": 133.2,
-   "callOi": 51442,
-   "putOi": 1042
+   "strike": 132.2,
+   "callOi": 57154,
+   "putOi": 5439
   },
   {
-   "strike": 140.8,
-   "callOi": 16121,
-   "putOi": 72
+   "strike": 139.8,
+   "callOi": 19682,
+   "putOi": 211
   },
   {
-   "strike": 148.5,
-   "callOi": 11284,
-   "putOi": 31
+   "strike": 147.3,
+   "callOi": 15351,
+   "putOi": 100
   },
   {
-   "strike": 156.1,
-   "callOi": 3526,
-   "putOi": 20
+   "strike": 154.9,
+   "callOi": 3644,
+   "putOi": 12
   }
  ],
- "maxPain": 100.0,
+ "maxPain": 101.0,
  "trend": [
-  {
-   "date": "2026-11-17",
-   "score": 30,
-   "price": 94.52
-  },
   {
    "date": "2026-11-18",
    "score": 22,
@@ -194,6 +189,11 @@
    "date": "2026-12-26",
    "score": 46,
    "price": 133.23
+  },
+  {
+   "date": "2026-12-29",
+   "score": 15,
+   "price": 132.2
   }
  ]
 }

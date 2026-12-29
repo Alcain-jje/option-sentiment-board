@@ -1,55 +1,50 @@
 {
  "ticker": "MAR",
  "name": "메리어트",
- "price": 403.45,
- "dataAsOf": "2026-12-26",
- "score": 68,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 1.1배 — 강세 우위",
+ "price": 406.12,
+ "dataAsOf": "2026-12-29",
+ "score": 43,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": 334.3,
-   "callOi": 535,
-   "putOi": 554
+   "strike": 336.5,
+   "callOi": 527,
+   "putOi": 555
   },
   {
-   "strike": 357.3,
+   "strike": 359.7,
+   "callOi": 379,
+   "putOi": 2517
+  },
+  {
+   "strike": 382.9,
+   "callOi": 500,
+   "putOi": 770
+  },
+  {
+   "strike": 406.1,
+   "callOi": 1413,
+   "putOi": 882
+  },
+  {
+   "strike": 429.3,
+   "callOi": 3482,
+   "putOi": 366
+  },
+  {
+   "strike": 452.5,
+   "callOi": 1561,
+   "putOi": 5
+  },
+  {
+   "strike": 475.7,
    "callOi": 262,
-   "putOi": 1741
-  },
-  {
-   "strike": 380.4,
-   "callOi": 611,
-   "putOi": 1060
-  },
-  {
-   "strike": 403.5,
-   "callOi": 1297,
-   "putOi": 811
-  },
-  {
-   "strike": 426.5,
-   "callOi": 2514,
-   "putOi": 499
-  },
-  {
-   "strike": 449.6,
-   "callOi": 2000,
-   "putOi": 40
-  },
-  {
-   "strike": 472.6,
-   "callOi": 263,
    "putOi": 0
   }
  ],
  "maxPain": 375.0,
  "trend": [
-  {
-   "date": "2026-11-17",
-   "score": 77,
-   "price": 425.7
-  },
   {
    "date": "2026-11-18",
    "score": 2,
@@ -194,6 +189,11 @@
    "date": "2026-12-26",
    "score": 68,
    "price": 403.45
+  },
+  {
+   "date": "2026-12-29",
+   "score": 43,
+   "price": 406.12
   }
  ]
 }

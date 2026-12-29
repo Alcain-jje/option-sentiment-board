@@ -1,55 +1,50 @@
 {
  "ticker": "CMCSA",
  "name": "컴캐스트",
- "price": 27.36,
- "dataAsOf": "2026-12-26",
- "score": 73,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 2.0배 — 강세 우위",
+ "price": 27.53,
+ "dataAsOf": "2026-12-29",
+ "score": 3,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 3.7배 — 평소보다 뚜렷한 약세",
  "buckets": [
   {
-   "strike": 22.7,
-   "callOi": 4096,
-   "putOi": 8263
+   "strike": 22.8,
+   "callOi": 4053,
+   "putOi": 8603
   },
   {
-   "strike": 24.2,
-   "callOi": 29405,
-   "putOi": 24143
+   "strike": 24.4,
+   "callOi": 28695,
+   "putOi": 24010
   },
   {
-   "strike": 25.8,
-   "callOi": 10294,
-   "putOi": 3936
+   "strike": 26.0,
+   "callOi": 12207,
+   "putOi": 4514
   },
   {
-   "strike": 27.4,
-   "callOi": 25996,
-   "putOi": 2167
+   "strike": 27.5,
+   "callOi": 30727,
+   "putOi": 2519
   },
   {
-   "strike": 28.9,
-   "callOi": 8043,
+   "strike": 29.1,
+   "callOi": 10717,
    "putOi": 97
   },
   {
-   "strike": 30.5,
-   "callOi": 90168,
-   "putOi": 645
+   "strike": 30.7,
+   "callOi": 90790,
+   "putOi": 648
   },
   {
-   "strike": 32.1,
-   "callOi": 2065,
-   "putOi": 218
+   "strike": 32.2,
+   "callOi": 2195,
+   "putOi": 221
   }
  ],
  "maxPain": 25.0,
  "trend": [
-  {
-   "date": "2026-11-17",
-   "score": 98,
-   "price": 25.6
-  },
   {
    "date": "2026-11-18",
    "score": 63,
@@ -194,6 +189,11 @@
    "date": "2026-12-26",
    "score": 73,
    "price": 27.36
+  },
+  {
+   "date": "2026-12-29",
+   "score": 3,
+   "price": 27.53
   }
  ]
 }

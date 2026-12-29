@@ -1,55 +1,50 @@
 {
  "ticker": "FCX",
  "name": "프리포트맥모란",
- "price": 51.18,
- "dataAsOf": "2026-12-26",
- "score": 1,
- "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 3.1배 — 평소보다 뚜렷한 약세",
+ "price": 51.47,
+ "dataAsOf": "2026-12-29",
+ "score": 32,
+ "label": "약세",
+ "ratioText": "하락 베팅이 상승의 0.9배 — 약세 우위",
  "buckets": [
   {
-   "strike": 42.4,
-   "callOi": 1134,
-   "putOi": 7608
+   "strike": 42.6,
+   "callOi": 1487,
+   "putOi": 8672
   },
   {
-   "strike": 45.3,
-   "callOi": 3618,
-   "putOi": 29630
+   "strike": 45.6,
+   "callOi": 4764,
+   "putOi": 45502
   },
   {
-   "strike": 48.3,
-   "callOi": 2412,
-   "putOi": 16076
+   "strike": 48.5,
+   "callOi": 718,
+   "putOi": 4684
   },
   {
-   "strike": 51.2,
-   "callOi": 17108,
-   "putOi": 22918
+   "strike": 51.5,
+   "callOi": 22816,
+   "putOi": 25238
   },
   {
-   "strike": 54.1,
-   "callOi": 26941,
-   "putOi": 18348
+   "strike": 54.4,
+   "callOi": 36745,
+   "putOi": 14596
   },
   {
-   "strike": 57.0,
-   "callOi": 7792,
-   "putOi": 2126
+   "strike": 57.4,
+   "callOi": 11201,
+   "putOi": 2197
   },
   {
-   "strike": 60.0,
-   "callOi": 30414,
-   "putOi": 18148
+   "strike": 60.3,
+   "callOi": 32267,
+   "putOi": 18072
   }
  ],
- "maxPain": 55.0,
+ "maxPain": 53.0,
  "trend": [
-  {
-   "date": "2026-11-17",
-   "score": 12,
-   "price": 55.19
-  },
   {
    "date": "2026-11-18",
    "score": 11,
@@ -194,6 +189,11 @@
    "date": "2026-12-26",
    "score": 1,
    "price": 51.18
+  },
+  {
+   "date": "2026-12-29",
+   "score": 32,
+   "price": 51.47
   }
  ]
 }

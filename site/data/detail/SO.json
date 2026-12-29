@@ -1,40 +1,40 @@
 {
  "ticker": "SO",
  "name": "서던컴퍼니",
- "price": 94.38,
- "dataAsOf": "2026-12-26",
- "score": 68,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 3.3배 — 강세 우위",
+ "price": 94.43,
+ "dataAsOf": "2026-12-29",
+ "score": 24,
+ "label": "약세",
+ "ratioText": "하락 베팅이 상승의 0.5배 — 약세 우위",
  "buckets": [
   {
    "strike": 78.2,
    "callOi": 298,
-   "putOi": 3271
+   "putOi": 3270
   },
   {
    "strike": 83.6,
    "callOi": 319,
-   "putOi": 3293
+   "putOi": 3416
   },
   {
    "strike": 89.0,
-   "callOi": 3716,
-   "putOi": 2499
+   "callOi": 3732,
+   "putOi": 2541
   },
   {
    "strike": 94.4,
-   "callOi": 5522,
-   "putOi": 2025
+   "callOi": 8109,
+   "putOi": 2163
   },
   {
    "strike": 99.8,
-   "callOi": 8147,
+   "callOi": 8557,
    "putOi": 163
   },
   {
    "strike": 105.2,
-   "callOi": 3404,
+   "callOi": 3405,
    "putOi": 0
   },
   {
@@ -45,11 +45,6 @@
  ],
  "maxPain": 90.0,
  "trend": [
-  {
-   "date": "2026-11-17",
-   "score": 99,
-   "price": 94.64
-  },
   {
    "date": "2026-11-18",
    "score": 98,
@@ -194,6 +189,11 @@
    "date": "2026-12-26",
    "score": 68,
    "price": 94.38
+  },
+  {
+   "date": "2026-12-29",
+   "score": 24,
+   "price": 94.43
   }
  ]
 }

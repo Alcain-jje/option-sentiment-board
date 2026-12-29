@@ -1,55 +1,50 @@
 {
  "ticker": "DIS",
  "name": "디즈니",
- "price": 136.27,
- "dataAsOf": "2026-12-26",
- "score": 81,
- "label": "매우 강세",
- "ratioText": "상승 베팅이 하락의 2.5배 — 강세 우위",
+ "price": 135.3,
+ "dataAsOf": "2026-12-29",
+ "score": 9,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 1.2배 — 평소보다 뚜렷한 약세",
  "buckets": [
   {
-   "strike": 112.9,
-   "callOi": 3764,
-   "putOi": 11746
+   "strike": 112.1,
+   "callOi": 3740,
+   "putOi": 11752
   },
   {
-   "strike": 120.7,
-   "callOi": 10373,
-   "putOi": 11480
+   "strike": 119.8,
+   "callOi": 10333,
+   "putOi": 11016
   },
   {
-   "strike": 128.5,
-   "callOi": 22844,
-   "putOi": 20378
+   "strike": 127.6,
+   "callOi": 25042,
+   "putOi": 24155
   },
   {
-   "strike": 136.3,
-   "callOi": 25956,
-   "putOi": 1369
+   "strike": 135.3,
+   "callOi": 21482,
+   "putOi": 3434
   },
   {
-   "strike": 144.1,
-   "callOi": 6375,
-   "putOi": 3
+   "strike": 143.0,
+   "callOi": 20750,
+   "putOi": 223
   },
   {
-   "strike": 151.8,
-   "callOi": 23929,
-   "putOi": 4
+   "strike": 150.8,
+   "callOi": 22569,
+   "putOi": 20
   },
   {
-   "strike": 159.6,
-   "callOi": 3225,
+   "strike": 158.5,
+   "callOi": 5338,
    "putOi": 0
   }
  ],
  "maxPain": 125.0,
  "trend": [
-  {
-   "date": "2026-11-17",
-   "score": 1,
-   "price": 118.7
-  },
   {
    "date": "2026-11-18",
    "score": 52,
@@ -194,6 +189,11 @@
    "date": "2026-12-26",
    "score": 81,
    "price": 136.27
+  },
+  {
+   "date": "2026-12-29",
+   "score": 9,
+   "price": 135.3
   }
  ]
 }

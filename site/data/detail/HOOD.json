@@ -1,55 +1,50 @@
 {
  "ticker": "HOOD",
  "name": "로빈후드",
- "price": 76.64,
- "dataAsOf": "2026-12-26",
- "score": 33,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 0.6배 — 약세 우위",
+ "price": 73.83,
+ "dataAsOf": "2026-12-29",
+ "score": 2,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 0.9배 — 평소보다 뚜렷한 약세",
  "buckets": [
   {
-   "strike": 63.5,
-   "callOi": 6742,
-   "putOi": 19928
+   "strike": 61.2,
+   "callOi": 3698,
+   "putOi": 21542
   },
   {
-   "strike": 67.9,
-   "callOi": 21846,
-   "putOi": 20244
+   "strike": 65.4,
+   "callOi": 7997,
+   "putOi": 23101
   },
   {
-   "strike": 72.3,
-   "callOi": 5594,
-   "putOi": 2904
+   "strike": 69.6,
+   "callOi": 23873,
+   "putOi": 27576
   },
   {
-   "strike": 76.6,
-   "callOi": 18506,
-   "putOi": 11586
+   "strike": 73.8,
+   "callOi": 20160,
+   "putOi": 16131
   },
   {
-   "strike": 81.0,
-   "callOi": 30348,
-   "putOi": 16250
+   "strike": 78.0,
+   "callOi": 51672,
+   "putOi": 18238
   },
   {
-   "strike": 85.4,
-   "callOi": 16865,
-   "putOi": 14621
+   "strike": 82.3,
+   "callOi": 12916,
+   "putOi": 414
   },
   {
-   "strike": 89.8,
-   "callOi": 20893,
-   "putOi": 8141
+   "strike": 86.5,
+   "callOi": 21046,
+   "putOi": 14470
   }
  ],
  "maxPain": 75.0,
  "trend": [
-  {
-   "date": "2026-11-17",
-   "score": 3,
-   "price": 72.06
-  },
   {
    "date": "2026-11-18",
    "score": 48,
@@ -194,6 +189,11 @@
    "date": "2026-12-26",
    "score": 33,
    "price": 76.64
+  },
+  {
+   "date": "2026-12-29",
+   "score": 2,
+   "price": 73.83
   }
  ]
 }

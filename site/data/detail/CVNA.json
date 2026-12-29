@@ -1,55 +1,50 @@
 {
  "ticker": "CVNA",
  "name": "카바나",
- "price": 80.65,
- "dataAsOf": "2026-12-26",
- "score": 79,
- "label": "강세",
- "ratioText": "상승 베팅이 하락의 1.5배 — 강세 우위",
+ "price": 79.92,
+ "dataAsOf": "2026-12-29",
+ "score": 18,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 1.5배 — 약세 우위",
  "buckets": [
   {
-   "strike": 66.8,
-   "callOi": 3334,
-   "putOi": 8509
+   "strike": 66.2,
+   "callOi": 3644,
+   "putOi": 11739
   },
   {
-   "strike": 71.4,
-   "callOi": 14758,
-   "putOi": 8927
+   "strike": 70.8,
+   "callOi": 15049,
+   "putOi": 11907
   },
   {
-   "strike": 76.0,
-   "callOi": 15414,
-   "putOi": 7316
+   "strike": 75.4,
+   "callOi": 13353,
+   "putOi": 7330
   },
   {
-   "strike": 80.7,
-   "callOi": 30150,
-   "putOi": 6537
+   "strike": 79.9,
+   "callOi": 39893,
+   "putOi": 10146
   },
   {
-   "strike": 85.3,
-   "callOi": 17344,
-   "putOi": 2332
+   "strike": 84.5,
+   "callOi": 19336,
+   "putOi": 3030
   },
   {
-   "strike": 89.9,
-   "callOi": 16731,
-   "putOi": 729
+   "strike": 89.1,
+   "callOi": 16026,
+   "putOi": 799
   },
   {
-   "strike": 94.5,
-   "callOi": 4424,
-   "putOi": 99
+   "strike": 93.6,
+   "callOi": 5206,
+   "putOi": 298
   }
  ],
  "maxPain": 72.0,
  "trend": [
-  {
-   "date": "2026-11-17",
-   "score": 38,
-   "price": 70.74
-  },
   {
    "date": "2026-11-18",
    "score": 52,
@@ -194,6 +189,11 @@
    "date": "2026-12-26",
    "score": 79,
    "price": 80.65
+  },
+  {
+   "date": "2026-12-29",
+   "score": 18,
+   "price": 79.92
   }
  ]
 }

@@ -1,55 +1,50 @@
 {
  "ticker": "DLTR",
  "name": "달러트리",
- "price": 147.31,
- "dataAsOf": "2026-12-26",
- "score": 7,
- "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 2.2배 — 평소보다 뚜렷한 약세",
+ "price": 153.58,
+ "dataAsOf": "2026-12-29",
+ "score": 98,
+ "label": "매우 강세",
+ "ratioText": "상승 베팅이 하락의 3.8배 — 평소보다 훨씬 강세",
  "buckets": [
   {
-   "strike": 122.1,
-   "callOi": 819,
-   "putOi": 1646
+   "strike": 127.3,
+   "callOi": 951,
+   "putOi": 1683
   },
   {
-   "strike": 130.5,
-   "callOi": 236,
-   "putOi": 459
+   "strike": 136.0,
+   "callOi": 10449,
+   "putOi": 2729
   },
   {
-   "strike": 138.9,
-   "callOi": 10091,
-   "putOi": 2668
+   "strike": 144.8,
+   "callOi": 2949,
+   "putOi": 878
   },
   {
-   "strike": 147.3,
-   "callOi": 4023,
-   "putOi": 1076
+   "strike": 153.6,
+   "callOi": 2067,
+   "putOi": 970
   },
   {
-   "strike": 155.7,
-   "callOi": 721,
-   "putOi": 327
+   "strike": 162.4,
+   "callOi": 2760,
+   "putOi": 410
   },
   {
-   "strike": 164.1,
-   "callOi": 2721,
-   "putOi": 409
-  },
-  {
-   "strike": 172.6,
-   "callOi": 340,
+   "strike": 171.1,
+   "callOi": 409,
    "putOi": 5
+  },
+  {
+   "strike": 179.9,
+   "callOi": 35,
+   "putOi": 0
   }
  ],
- "maxPain": 115.0,
+ "maxPain": 120.0,
  "trend": [
-  {
-   "date": "2026-11-17",
-   "score": 27,
-   "price": 138.7
-  },
   {
    "date": "2026-11-18",
    "score": 30,
@@ -194,6 +189,11 @@
    "date": "2026-12-26",
    "score": 7,
    "price": 147.31
+  },
+  {
+   "date": "2026-12-29",
+   "score": 98,
+   "price": 153.58
   }
  ]
 }

@@ -1,55 +1,50 @@
 {
  "ticker": "PNC",
  "name": "PNC",
- "price": 203.0,
- "dataAsOf": "2026-12-26",
- "score": 9,
+ "price": 203.13,
+ "dataAsOf": "2026-12-29",
+ "score": 7,
  "label": "매우 약세",
- "ratioText": "하락 베팅이 상승의 3.0배 — 평소보다 뚜렷한 약세",
+ "ratioText": "하락 베팅이 상승의 3.1배 — 평소보다 뚜렷한 약세",
  "buckets": [
   {
-   "strike": 168.2,
+   "strike": 168.3,
    "callOi": 175,
-   "putOi": 798
+   "putOi": 826
   },
   {
-   "strike": 179.8,
-   "callOi": 1844,
-   "putOi": 1406
+   "strike": 179.9,
+   "callOi": 1880,
+   "putOi": 1501
   },
   {
-   "strike": 191.4,
-   "callOi": 306,
-   "putOi": 1845
+   "strike": 191.5,
+   "callOi": 218,
+   "putOi": 1948
   },
   {
-   "strike": 203.0,
-   "callOi": 819,
-   "putOi": 871
+   "strike": 203.1,
+   "callOi": 1170,
+   "putOi": 1256
   },
   {
-   "strike": 214.6,
-   "callOi": 1193,
-   "putOi": 915
+   "strike": 214.7,
+   "callOi": 1578,
+   "putOi": 923
   },
   {
-   "strike": 226.2,
-   "callOi": 958,
-   "putOi": 243
+   "strike": 226.3,
+   "callOi": 948,
+   "putOi": 218
   },
   {
-   "strike": 237.8,
-   "callOi": 1951,
+   "strike": 238.0,
+   "callOi": 1946,
    "putOi": 181
   }
  ],
- "maxPain": 195.0,
+ "maxPain": 200.0,
  "trend": [
-  {
-   "date": "2026-11-17",
-   "score": 8,
-   "price": 229.61
-  },
   {
    "date": "2026-11-18",
    "score": 24,
@@ -194,6 +189,11 @@
    "date": "2026-12-26",
    "score": 9,
    "price": 203.0
+  },
+  {
+   "date": "2026-12-29",
+   "score": 7,
+   "price": 203.13
   }
  ]
 }

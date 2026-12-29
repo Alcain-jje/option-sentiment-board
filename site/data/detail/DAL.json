@@ -1,55 +1,50 @@
 {
  "ticker": "DAL",
  "name": "델타항공",
- "price": 84.25,
- "dataAsOf": "2026-12-26",
- "score": 39,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 0.7배 — 약세 우위",
+ "price": 83.58,
+ "dataAsOf": "2026-12-29",
+ "score": 11,
+ "label": "매우 약세",
+ "ratioText": "하락 베팅이 상승의 1.4배 — 약세 우위",
  "buckets": [
   {
-   "strike": 69.8,
-   "callOi": 2473,
-   "putOi": 6128
+   "strike": 69.3,
+   "callOi": 2465,
+   "putOi": 6687
   },
   {
-   "strike": 74.6,
-   "callOi": 7072,
-   "putOi": 11689
+   "strike": 74.0,
+   "callOi": 6830,
+   "putOi": 12991
   },
   {
-   "strike": 79.4,
-   "callOi": 4240,
-   "putOi": 10020
+   "strike": 78.8,
+   "callOi": 4620,
+   "putOi": 13167
   },
   {
-   "strike": 84.2,
-   "callOi": 17405,
-   "putOi": 7747
+   "strike": 83.6,
+   "callOi": 31134,
+   "putOi": 9061
   },
   {
-   "strike": 89.1,
-   "callOi": 12490,
-   "putOi": 1379
+   "strike": 88.4,
+   "callOi": 16038,
+   "putOi": 1468
   },
   {
-   "strike": 93.9,
-   "callOi": 9473,
-   "putOi": 680
+   "strike": 93.1,
+   "callOi": 9843,
+   "putOi": 690
   },
   {
-   "strike": 98.7,
-   "callOi": 6217,
+   "strike": 97.9,
+   "callOi": 6540,
    "putOi": 18
   }
  ],
- "maxPain": 77.5,
+ "maxPain": 78.0,
  "trend": [
-  {
-   "date": "2026-11-17",
-   "score": 95,
-   "price": 86.6
-  },
   {
    "date": "2026-11-18",
    "score": 8,
@@ -194,6 +189,11 @@
    "date": "2026-12-26",
    "score": 39,
    "price": 84.25
+  },
+  {
+   "date": "2026-12-29",
+   "score": 11,
+   "price": 83.58
   }
  ]
 }
