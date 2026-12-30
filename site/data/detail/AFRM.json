@@ -1,55 +1,50 @@
 {
  "ticker": "AFRM",
  "name": "어펌",
- "price": 68.36,
- "dataAsOf": "2026-12-29",
- "score": 44,
- "label": "중립",
- "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+ "price": NaN,
+ "dataAsOf": "2026-12-30",
+ "score": 21,
+ "label": "약세",
+ "ratioText": "하락 베팅이 상승의 1.0배 — 약세 우위",
  "buckets": [
   {
-   "strike": 56.6,
-   "callOi": 2604,
-   "putOi": 4929
+   "strike": NaN,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 60.5,
-   "callOi": 2664,
-   "putOi": 6890
+   "strike": NaN,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 64.5,
-   "callOi": 2166,
-   "putOi": 5033
+   "strike": NaN,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 68.4,
-   "callOi": 4821,
-   "putOi": 3718
+   "strike": NaN,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 72.3,
-   "callOi": 2506,
-   "putOi": 605
+   "strike": NaN,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 76.2,
-   "callOi": 5991,
-   "putOi": 1156
+   "strike": NaN,
+   "callOi": 0,
+   "putOi": 0
   },
   {
-   "strike": 80.1,
-   "callOi": 5268,
-   "putOi": 497
+   "strike": NaN,
+   "callOi": 0,
+   "putOi": 0
   }
  ],
  "maxPain": 65.0,
  "trend": [
-  {
-   "date": "2026-11-18",
-   "score": 0,
-   "price": 59.44
-  },
   {
    "date": "2026-11-19",
    "score": 1,
@@ -194,6 +189,11 @@
    "date": "2026-12-29",
    "score": 44,
    "price": 68.36
+  },
+  {
+   "date": "2026-12-30",
+   "score": 21,
+   "price": NaN
   }
  ]
 }
