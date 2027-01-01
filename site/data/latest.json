@@ -1,12 +1,8 @@
 {
- "updatedAt": "2026-12-31T01:40:59+00:00",
- "dataAsOf": "2026-12-31",
- "marketScore": 18,
+ "updatedAt": "2027-01-01T01:53:53+00:00",
+ "dataAsOf": "2027-01-01",
+ "marketScore": 28,
  "marketTrend": [
-  {
-   "date": "2026-11-20",
-   "score": 1
-  },
   {
    "date": "2026-11-21",
    "score": 1
@@ -122,6 +118,10 @@
   {
    "date": "2026-12-31",
    "score": 18
+  },
+  {
+   "date": "2027-01-01",
+   "score": 28
   }
  ],
  "stocks": [
@@ -130,17 +130,16 @@
    "name": "애플",
    "price": NaN,
    "chg": NaN,
-   "score": 18,
-   "label": "매우 약세",
+   "score": 34,
+   "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 164092,
-   "putVol": 173593,
-   "ratioText": "하락 베팅이 상승의 1.1배 — 약세 우위",
+   "callVol": 142960,
+   "putVol": 125783,
+   "ratioText": "하락 베팅이 상승의 0.9배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "빅테크",
    "spark": [
-    71,
     60,
     60,
     37,
@@ -149,26 +148,26 @@
     43,
     44,
     48,
-    18
+    18,
+    34
    ],
-   "scoreChg": -30
+   "scoreChg": 16
   },
   {
    "ticker": "MSFT",
    "name": "마이크로소프트",
    "price": NaN,
    "chg": NaN,
-   "score": 23,
-   "label": "약세",
+   "score": 11,
+   "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 73837,
-   "putVol": 54751,
-   "ratioText": "하락 베팅이 상승의 0.7배 — 약세 우위",
+   "callVol": 56981,
+   "putVol": 49418,
+   "ratioText": "하락 베팅이 상승의 0.9배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "빅테크",
    "spark": [
-    30,
     85,
     100,
     44,
@@ -177,26 +176,26 @@
     38,
     24,
     11,
-    23
+    23,
+    11
    ],
-   "scoreChg": 12
+   "scoreChg": -12
   },
   {
    "ticker": "GOOGL",
    "name": "알파벳",
    "price": NaN,
    "chg": NaN,
-   "score": 37,
-   "label": "약세",
+   "score": 72,
+   "label": "강세",
    "scoreMode": "percentile",
-   "callVol": 222822,
-   "putVol": 115363,
-   "ratioText": "하락 베팅이 상승의 0.5배 — 약세 우위",
+   "callVol": 221759,
+   "putVol": 84646,
+   "ratioText": "상승 베팅이 하락의 2.6배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "빅테크",
    "spark": [
-    8,
     21,
     97,
     27,
@@ -205,7 +204,8 @@
     48,
     8,
     2,
-    37
+    37,
+    72
    ],
    "scoreChg": 35
   },
@@ -214,17 +214,16 @@
    "name": "아마존",
    "price": NaN,
    "chg": NaN,
-   "score": 25,
-   "label": "약세",
+   "score": 14,
+   "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 170662,
-   "putVol": 97632,
+   "callVol": 148307,
+   "putVol": 93472,
    "ratioText": "하락 베팅이 상승의 0.6배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "빅테크",
    "spark": [
-    18,
     81,
     42,
     85,
@@ -233,26 +232,26 @@
     32,
     18,
     21,
-    25
+    25,
+    14
    ],
-   "scoreChg": 4
+   "scoreChg": -11
   },
   {
    "ticker": "META",
    "name": "메타",
    "price": NaN,
    "chg": NaN,
-   "score": 1,
+   "score": 4,
    "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 88926,
-   "putVol": 75360,
+   "callVol": 67191,
+   "putVol": 51960,
    "ratioText": "하락 베팅이 상승의 0.8배 — 평소보다 뚜렷한 약세",
    "status": "ok",
    "stale": false,
    "sector": "빅테크",
    "spark": [
-    66,
     6,
     24,
     13,
@@ -261,26 +260,26 @@
     7,
     11,
     0,
-    1
+    1,
+    4
    ],
-   "scoreChg": 1
+   "scoreChg": 3
   },
   {
    "ticker": "NFLX",
    "name": "넷플릭스",
    "price": NaN,
    "chg": NaN,
-   "score": 54,
-   "label": "중립",
+   "score": 36,
+   "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 146262,
-   "putVol": 74246,
-   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+   "callVol": 112276,
+   "putVol": 68566,
+   "ratioText": "하락 베팅이 상승의 0.6배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "빅테크",
    "spark": [
-    9,
     70,
     78,
     56,
@@ -289,26 +288,26 @@
     9,
     15,
     78,
-    54
+    54,
+    36
    ],
-   "scoreChg": -24
+   "scoreChg": -18
   },
   {
    "ticker": "UBER",
    "name": "우버",
    "price": NaN,
    "chg": NaN,
-   "score": 12,
-   "label": "매우 약세",
+   "score": 34,
+   "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 51950,
-   "putVol": 56633,
-   "ratioText": "하락 베팅이 상승의 1.1배 — 약세 우위",
+   "callVol": 51726,
+   "putVol": 38961,
+   "ratioText": "하락 베팅이 상승의 0.8배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "빅테크",
    "spark": [
-    2,
     10,
     27,
     5,
@@ -317,26 +316,26 @@
     2,
     5,
     3,
-    12
+    12,
+    34
    ],
-   "scoreChg": 9
+   "scoreChg": 22
   },
   {
    "ticker": "ABNB",
    "name": "에어비앤비",
    "price": NaN,
    "chg": NaN,
-   "score": 95,
-   "label": "매우 강세",
+   "score": 37,
+   "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 3680,
-   "putVol": 1390,
-   "ratioText": "상승 베팅이 하락의 2.6배 — 평소보다 훨씬 강세",
+   "callVol": 2029,
+   "putVol": 1956,
+   "ratioText": "하락 베팅이 상승의 1.0배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "빅테크",
    "spark": [
-    89,
     78,
     95,
     93,
@@ -345,26 +344,26 @@
     81,
     82,
     70,
-    95
+    95,
+    37
    ],
-   "scoreChg": 25
+   "scoreChg": -58
   },
   {
    "ticker": "NVDA",
    "name": "엔비디아",
    "price": NaN,
    "chg": NaN,
-   "score": 10,
-   "label": "매우 약세",
+   "score": 26,
+   "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 1143640,
-   "putVol": 847590,
-   "ratioText": "하락 베팅이 상승의 0.7배 — 평소보다 뚜렷한 약세",
+   "callVol": 809930,
+   "putVol": 551579,
+   "ratioText": "하락 베팅이 상승의 0.7배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "반도체",
    "spark": [
-    22,
     95,
     82,
     14,
@@ -373,9 +372,10 @@
     68,
     6,
     15,
-    10
+    10,
+    26
    ],
-   "scoreChg": -5
+   "scoreChg": 16
   },
   {
    "ticker": "AVGO",
@@ -385,14 +385,13 @@
    "score": 29,
    "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 70510,
-   "putVol": 51217,
+   "callVol": 62938,
+   "putVol": 45736,
    "ratioText": "하락 베팅이 상승의 0.7배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "반도체",
    "spark": [
-    69,
     96,
     31,
     54,
@@ -401,26 +400,26 @@
     87,
     75,
     88,
+    29,
     29
    ],
-   "scoreChg": -59
+   "scoreChg": 0
   },
   {
    "ticker": "AMD",
    "name": "AMD",
    "price": NaN,
    "chg": NaN,
-   "score": 69,
+   "score": 73,
    "label": "강세",
    "scoreMode": "percentile",
-   "callVol": 81030,
-   "putVol": 57255,
-   "ratioText": "상승 베팅이 하락의 1.4배 — 강세 우위",
+   "callVol": 88035,
+   "putVol": 58501,
+   "ratioText": "상승 베팅이 하락의 1.5배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "반도체",
    "spark": [
-    85,
     97,
     56,
     52,
@@ -429,26 +428,26 @@
     43,
     66,
     84,
-    69
+    69,
+    73
    ],
-   "scoreChg": -15
+   "scoreChg": 4
   },
   {
    "ticker": "QCOM",
    "name": "퀄컴",
    "price": NaN,
    "chg": NaN,
-   "score": 1,
+   "score": 4,
    "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 8887,
-   "putVol": 11820,
-   "ratioText": "하락 베팅이 상승의 1.3배 — 평소보다 뚜렷한 약세",
+   "callVol": 13378,
+   "putVol": 16615,
+   "ratioText": "하락 베팅이 상승의 1.2배 — 평소보다 뚜렷한 약세",
    "status": "ok",
    "stale": false,
    "sector": "반도체",
    "spark": [
-    6,
     71,
     4,
     80,
@@ -457,26 +456,26 @@
     68,
     4,
     3,
-    1
+    1,
+    4
    ],
-   "scoreChg": -2
+   "scoreChg": 3
   },
   {
    "ticker": "INTC",
    "name": "인텔",
    "price": NaN,
    "chg": NaN,
-   "score": 1,
+   "score": 3,
    "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 129692,
-   "putVol": 243036,
-   "ratioText": "하락 베팅이 상승의 1.9배 — 평소보다 뚜렷한 약세",
+   "callVol": 116009,
+   "putVol": 175855,
+   "ratioText": "하락 베팅이 상승의 1.5배 — 평소보다 뚜렷한 약세",
    "status": "ok",
    "stale": false,
    "sector": "반도체",
    "spark": [
-    5,
     13,
     14,
     68,
@@ -485,26 +484,26 @@
     89,
     52,
     9,
-    1
+    1,
+    3
    ],
-   "scoreChg": -8
+   "scoreChg": 2
   },
   {
    "ticker": "MU",
    "name": "마이크론",
    "price": NaN,
    "chg": NaN,
-   "score": 22,
+   "score": 35,
    "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 260314,
-   "putVol": 222715,
-   "ratioText": "하락 베팅이 상승의 0.9배 — 약세 우위",
+   "callVol": 176050,
+   "putVol": 138103,
+   "ratioText": "하락 베팅이 상승의 0.8배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "반도체",
    "spark": [
-    90,
     99,
     97,
     97,
@@ -513,26 +512,26 @@
     60,
     98,
     76,
-    22
+    22,
+    35
    ],
-   "scoreChg": -54
+   "scoreChg": 13
   },
   {
    "ticker": "TXN",
    "name": "텍사스인스트루먼트",
    "price": NaN,
    "chg": NaN,
-   "score": 98,
-   "label": "매우 강세",
+   "score": 44,
+   "label": "중립",
    "scoreMode": "percentile",
-   "callVol": 8418,
-   "putVol": 2971,
-   "ratioText": "상승 베팅이 하락의 2.8배 — 평소보다 훨씬 강세",
+   "callVol": 2797,
+   "putVol": 2218,
+   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
    "status": "ok",
    "stale": false,
    "sector": "반도체",
    "spark": [
-    84,
     24,
     7,
     13,
@@ -541,26 +540,26 @@
     60,
     53,
     42,
-    98
+    98,
+    44
    ],
-   "scoreChg": 56
+   "scoreChg": -54
   },
   {
    "ticker": "ARM",
    "name": "Arm",
    "price": NaN,
    "chg": NaN,
-   "score": 2,
+   "score": 8,
    "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 17382,
-   "putVol": 54717,
-   "ratioText": "하락 베팅이 상승의 3.1배 — 평소보다 뚜렷한 약세",
+   "callVol": 7070,
+   "putVol": 15143,
+   "ratioText": "하락 베팅이 상승의 2.1배 — 평소보다 뚜렷한 약세",
    "status": "ok",
    "stale": false,
    "sector": "반도체",
    "spark": [
-    34,
     78,
     30,
     23,
@@ -569,26 +568,26 @@
     9,
     14,
     18,
-    2
+    2,
+    8
    ],
-   "scoreChg": -16
+   "scoreChg": 6
   },
   {
    "ticker": "SMCI",
    "name": "슈퍼마이크로",
    "price": NaN,
    "chg": NaN,
-   "score": 18,
-   "label": "매우 약세",
+   "score": 78,
+   "label": "강세",
    "scoreMode": "percentile",
-   "callVol": 35895,
-   "putVol": 21034,
-   "ratioText": "하락 베팅이 상승의 0.6배 — 약세 우위",
+   "callVol": 84789,
+   "putVol": 22480,
+   "ratioText": "상승 베팅이 하락의 3.8배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "반도체",
    "spark": [
-    17,
     77,
     27,
     8,
@@ -597,26 +596,26 @@
     57,
     7,
     66,
-    18
+    18,
+    78
    ],
-   "scoreChg": -48
+   "scoreChg": 60
   },
   {
    "ticker": "AMAT",
    "name": "어플라이드머티어리얼즈",
    "price": NaN,
    "chg": NaN,
-   "score": 16,
+   "score": 17,
    "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 12905,
-   "putVol": 21170,
+   "callVol": 13591,
+   "putVol": 22038,
    "ratioText": "하락 베팅이 상승의 1.6배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "반도체",
    "spark": [
-    31,
     98,
     77,
     81,
@@ -625,26 +624,26 @@
     4,
     27,
     12,
-    16
+    16,
+    17
    ],
-   "scoreChg": 4
+   "scoreChg": 1
   },
   {
    "ticker": "LRCX",
    "name": "램리서치",
    "price": NaN,
    "chg": NaN,
-   "score": 9,
+   "score": 12,
    "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 11308,
-   "putVol": 25115,
-   "ratioText": "하락 베팅이 상승의 2.2배 — 평소보다 뚜렷한 약세",
+   "callVol": 17051,
+   "putVol": 29887,
+   "ratioText": "하락 베팅이 상승의 1.8배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "반도체",
    "spark": [
-    8,
     97,
     65,
     77,
@@ -653,26 +652,26 @@
     7,
     49,
     10,
-    9
+    9,
+    12
    ],
-   "scoreChg": -1
+   "scoreChg": 3
   },
   {
    "ticker": "KLAC",
    "name": "KLA",
    "price": NaN,
    "chg": NaN,
-   "score": 74,
-   "label": "강세",
+   "score": 92,
+   "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 5880,
-   "putVol": 4717,
-   "ratioText": "상승 베팅이 하락의 1.2배 — 강세 우위",
+   "callVol": 8976,
+   "putVol": 3960,
+   "ratioText": "상승 베팅이 하락의 2.3배 — 평소보다 훨씬 강세",
    "status": "ok",
    "stale": false,
    "sector": "반도체",
    "spark": [
-    92,
     48,
     56,
     96,
@@ -681,26 +680,26 @@
     80,
     73,
     82,
-    74
+    74,
+    92
    ],
-   "scoreChg": -8
+   "scoreChg": 18
   },
   {
    "ticker": "ORCL",
    "name": "오라클",
    "price": NaN,
    "chg": NaN,
-   "score": 35,
+   "score": 27,
    "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 62034,
-   "putVol": 43194,
-   "ratioText": "하락 베팅이 상승의 0.7배 — 약세 우위",
+   "callVol": 49252,
+   "putVol": 37104,
+   "ratioText": "하락 베팅이 상승의 0.8배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "소프트웨어",
    "spark": [
-    15,
     45,
     44,
     11,
@@ -709,26 +708,26 @@
     17,
     16,
     45,
-    35
+    35,
+    27
    ],
-   "scoreChg": -10
+   "scoreChg": -8
   },
   {
    "ticker": "CRM",
    "name": "세일즈포스",
    "price": NaN,
    "chg": NaN,
-   "score": 27,
-   "label": "약세",
+   "score": 8,
+   "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 20801,
-   "putVol": 21973,
-   "ratioText": "하락 베팅이 상승의 1.1배 — 약세 우위",
+   "callVol": 11937,
+   "putVol": 17844,
+   "ratioText": "하락 베팅이 상승의 1.5배 — 평소보다 뚜렷한 약세",
    "status": "ok",
    "stale": false,
    "sector": "소프트웨어",
    "spark": [
-    0,
     3,
     47,
     12,
@@ -737,26 +736,26 @@
     3,
     18,
     16,
-    27
+    27,
+    8
    ],
-   "scoreChg": 11
+   "scoreChg": -19
   },
   {
    "ticker": "ADBE",
    "name": "어도비",
    "price": NaN,
    "chg": NaN,
-   "score": 28,
+   "score": 39,
    "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 8406,
-   "putVol": 9761,
-   "ratioText": "하락 베팅이 상승의 1.2배 — 약세 우위",
+   "callVol": 8119,
+   "putVol": 8096,
+   "ratioText": "하락 베팅이 상승의 1.0배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "소프트웨어",
    "spark": [
-    3,
     51,
     32,
     89,
@@ -765,26 +764,26 @@
     6,
     5,
     16,
-    28
+    28,
+    39
    ],
-   "scoreChg": 12
+   "scoreChg": 11
   },
   {
    "ticker": "NOW",
    "name": "서비스나우",
    "price": NaN,
    "chg": NaN,
-   "score": 13,
+   "score": 19,
    "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 33258,
-   "putVol": 42732,
-   "ratioText": "하락 베팅이 상승의 1.3배 — 약세 우위",
+   "callVol": 22243,
+   "putVol": 25668,
+   "ratioText": "하락 베팅이 상승의 1.2배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "소프트웨어",
    "spark": [
-    6,
     30,
     52,
     36,
@@ -793,26 +792,26 @@
     22,
     4,
     21,
-    13
+    13,
+    19
    ],
-   "scoreChg": -8
+   "scoreChg": 6
   },
   {
    "ticker": "INTU",
    "name": "인튜이트",
    "price": NaN,
    "chg": NaN,
-   "score": 11,
+   "score": 3,
    "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 3337,
-   "putVol": 6541,
-   "ratioText": "하락 베팅이 상승의 2.0배 — 약세 우위",
+   "callVol": 2557,
+   "putVol": 7539,
+   "ratioText": "하락 베팅이 상승의 2.9배 — 평소보다 뚜렷한 약세",
    "status": "ok",
    "stale": false,
    "sector": "소프트웨어",
    "spark": [
-    1,
     0,
     0,
     0,
@@ -821,26 +820,26 @@
     1,
     3,
     3,
-    11
+    11,
+    3
    ],
-   "scoreChg": 8
+   "scoreChg": -8
   },
   {
    "ticker": "SNOW",
    "name": "스노우플레이크",
    "price": NaN,
    "chg": NaN,
-   "score": 92,
+   "score": 94,
    "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 21836,
-   "putVol": 10638,
-   "ratioText": "상승 베팅이 하락의 2.1배 — 평소보다 훨씬 강세",
+   "callVol": 13925,
+   "putVol": 6422,
+   "ratioText": "상승 베팅이 하락의 2.2배 — 평소보다 훨씬 강세",
    "status": "ok",
    "stale": false,
    "sector": "소프트웨어",
    "spark": [
-    22,
     97,
     28,
     52,
@@ -849,26 +848,26 @@
     52,
     97,
     85,
-    92
+    92,
+    94
    ],
-   "scoreChg": 7
+   "scoreChg": 2
   },
   {
    "ticker": "PANW",
    "name": "팔로알토",
    "price": NaN,
    "chg": NaN,
-   "score": 82,
-   "label": "매우 강세",
+   "score": 29,
+   "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 55836,
-   "putVol": 41072,
-   "ratioText": "상승 베팅이 하락의 1.4배 — 강세 우위",
+   "callVol": 16707,
+   "putVol": 21403,
+   "ratioText": "하락 베팅이 상승의 1.3배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "소프트웨어",
    "spark": [
-    53,
     77,
     84,
     82,
@@ -877,26 +876,26 @@
     66,
     52,
     82,
-    82
+    82,
+    29
    ],
-   "scoreChg": 0
+   "scoreChg": -53
   },
   {
    "ticker": "SHOP",
    "name": "쇼피파이",
    "price": NaN,
    "chg": NaN,
-   "score": 88,
-   "label": "매우 강세",
+   "score": 2,
+   "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 9199,
-   "putVol": 4820,
-   "ratioText": "상승 베팅이 하락의 1.9배 — 강세 우위",
+   "callVol": 6677,
+   "putVol": 19036,
+   "ratioText": "하락 베팅이 상승의 2.9배 — 평소보다 뚜렷한 약세",
    "status": "ok",
    "stale": false,
    "sector": "소프트웨어",
    "spark": [
-    20,
     18,
     58,
     3,
@@ -905,26 +904,26 @@
     53,
     31,
     67,
-    88
+    88,
+    2
    ],
-   "scoreChg": 21
+   "scoreChg": -86
   },
   {
    "ticker": "PLTR",
    "name": "팔란티어",
    "price": NaN,
    "chg": NaN,
-   "score": 57,
-   "label": "중립",
+   "score": 19,
+   "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 251221,
-   "putVol": 153592,
-   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+   "callVol": 85746,
+   "putVol": 72068,
+   "ratioText": "하락 베팅이 상승의 0.8배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "소프트웨어",
    "spark": [
-    58,
     86,
     67,
     14,
@@ -933,26 +932,26 @@
     82,
     70,
     37,
-    57
+    57,
+    19
    ],
-   "scoreChg": 20
+   "scoreChg": -38
   },
   {
    "ticker": "CSCO",
    "name": "시스코",
    "price": NaN,
    "chg": NaN,
-   "score": 44,
-   "label": "중립",
+   "score": 100,
+   "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 40731,
-   "putVol": 26335,
-   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+   "callVol": 238868,
+   "putVol": 13861,
+   "ratioText": "상승 베팅이 하락의 17.2배 — 평소보다 훨씬 강세",
    "status": "ok",
    "stale": false,
    "sector": "소프트웨어",
    "spark": [
-    69,
     86,
     24,
     26,
@@ -961,26 +960,26 @@
     46,
     15,
     55,
-    44
+    44,
+    100
    ],
-   "scoreChg": -11
+   "scoreChg": 56
   },
   {
    "ticker": "JPM",
    "name": "JP모건",
    "price": NaN,
    "chg": NaN,
-   "score": 38,
-   "label": "약세",
+   "score": 40,
+   "label": "중립",
    "scoreMode": "percentile",
-   "callVol": 14778,
-   "putVol": 13040,
-   "ratioText": "하락 베팅이 상승의 0.9배 — 약세 우위",
+   "callVol": 13511,
+   "putVol": 11805,
+   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
    "status": "ok",
    "stale": false,
    "sector": "금융",
    "spark": [
-    33,
     37,
     33,
     44,
@@ -989,26 +988,26 @@
     27,
     0,
     2,
-    38
+    38,
+    40
    ],
-   "scoreChg": 36
+   "scoreChg": 2
   },
   {
    "ticker": "BAC",
    "name": "뱅크오브아메리카",
    "price": NaN,
    "chg": NaN,
-   "score": 5,
-   "label": "매우 약세",
+   "score": 60,
+   "label": "강세",
    "scoreMode": "percentile",
-   "callVol": 29068,
-   "putVol": 64227,
-   "ratioText": "하락 베팅이 상승의 2.2배 — 평소보다 뚜렷한 약세",
+   "callVol": 46150,
+   "putVol": 30658,
+   "ratioText": "상승 베팅이 하락의 1.5배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "금융",
    "spark": [
-    4,
     24,
     22,
     16,
@@ -1017,26 +1016,26 @@
     22,
     2,
     7,
-    5
+    5,
+    60
    ],
-   "scoreChg": -2
+   "scoreChg": 55
   },
   {
    "ticker": "GS",
    "name": "골드만삭스",
    "price": NaN,
    "chg": NaN,
-   "score": 57,
-   "label": "중립",
+   "score": 62,
+   "label": "강세",
    "scoreMode": "percentile",
-   "callVol": 15092,
-   "putVol": 12896,
-   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+   "callVol": 12710,
+   "putVol": 10096,
+   "ratioText": "상승 베팅이 하락의 1.3배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "금융",
    "spark": [
-    81,
     78,
     79,
     74,
@@ -1045,26 +1044,26 @@
     69,
     45,
     62,
-    57
+    57,
+    62
    ],
-   "scoreChg": -5
+   "scoreChg": 5
   },
   {
    "ticker": "WFC",
    "name": "웰스파고",
    "price": NaN,
    "chg": NaN,
-   "score": 46,
+   "score": 48,
    "label": "중립",
    "scoreMode": "percentile",
-   "callVol": 9532,
-   "putVol": 9033,
+   "callVol": 9503,
+   "putVol": 8827,
    "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
    "status": "ok",
    "stale": false,
    "sector": "금융",
    "spark": [
-    1,
     8,
     61,
     12,
@@ -1073,26 +1072,26 @@
     62,
     41,
     23,
-    46
+    46,
+    48
    ],
-   "scoreChg": 23
+   "scoreChg": 2
   },
   {
    "ticker": "C",
    "name": "씨티그룹",
    "price": NaN,
    "chg": NaN,
-   "score": 23,
-   "label": "약세",
+   "score": 9,
+   "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 11998,
-   "putVol": 10722,
-   "ratioText": "하락 베팅이 상승의 0.9배 — 약세 우위",
+   "callVol": 8853,
+   "putVol": 10899,
+   "ratioText": "하락 베팅이 상승의 1.2배 — 평소보다 뚜렷한 약세",
    "status": "ok",
    "stale": false,
    "sector": "금융",
    "spark": [
-    3,
     44,
     31,
     61,
@@ -1101,26 +1100,26 @@
     35,
     7,
     7,
-    23
+    23,
+    9
    ],
-   "scoreChg": 16
+   "scoreChg": -14
   },
   {
    "ticker": "MS",
    "name": "모건스탠리",
    "price": NaN,
    "chg": NaN,
-   "score": 3,
+   "score": 7,
    "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 5044,
-   "putVol": 10288,
-   "ratioText": "하락 베팅이 상승의 2.0배 — 평소보다 뚜렷한 약세",
+   "callVol": 5939,
+   "putVol": 9762,
+   "ratioText": "하락 베팅이 상승의 1.6배 — 평소보다 뚜렷한 약세",
    "status": "ok",
    "stale": false,
    "sector": "금융",
    "spark": [
-    3,
     4,
     43,
     46,
@@ -1129,26 +1128,26 @@
     1,
     13,
     4,
-    3
+    3,
+    7
    ],
-   "scoreChg": -1
+   "scoreChg": 4
   },
   {
    "ticker": "SCHW",
    "name": "찰스슈왑",
    "price": NaN,
    "chg": NaN,
-   "score": 21,
+   "score": 38,
    "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 3912,
-   "putVol": 8018,
-   "ratioText": "하락 베팅이 상승의 2.0배 — 약세 우위",
+   "callVol": 3219,
+   "putVol": 4916,
+   "ratioText": "하락 베팅이 상승의 1.5배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "금융",
    "spark": [
-    1,
     16,
     7,
     9,
@@ -1157,26 +1156,26 @@
     63,
     36,
     25,
-    21
+    21,
+    38
    ],
-   "scoreChg": -4
+   "scoreChg": 17
   },
   {
    "ticker": "BLK",
    "name": "블랙록",
    "price": NaN,
    "chg": NaN,
-   "score": 57,
+   "score": 45,
    "label": "중립",
    "scoreMode": "percentile",
-   "callVol": 1499,
-   "putVol": 1557,
+   "callVol": 912,
+   "putVol": 1152,
    "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
    "status": "ok",
    "stale": false,
    "sector": "금융",
    "spark": [
-    89,
     40,
     59,
     45,
@@ -1185,26 +1184,26 @@
     52,
     61,
     70,
-    57
+    57,
+    45
    ],
-   "scoreChg": -13
+   "scoreChg": -12
   },
   {
    "ticker": "BRK-B",
    "name": "버크셔해서웨이",
    "price": NaN,
    "chg": NaN,
-   "score": 24,
+   "score": 22,
    "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 9060,
-   "putVol": 10124,
-   "ratioText": "하락 베팅이 상승의 1.1배 — 약세 우위",
+   "callVol": 4133,
+   "putVol": 5070,
+   "ratioText": "하락 베팅이 상승의 1.2배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "금융",
    "spark": [
-    43,
     39,
     47,
     44,
@@ -1213,26 +1212,26 @@
     51,
     80,
     88,
-    24
+    24,
+    22
    ],
-   "scoreChg": -64
+   "scoreChg": -2
   },
   {
    "ticker": "AXP",
    "name": "아메리칸익스프레스",
    "price": NaN,
    "chg": NaN,
-   "score": 68,
-   "label": "강세",
+   "score": 91,
+   "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 5049,
-   "putVol": 4185,
-   "ratioText": "상승 베팅이 하락의 1.2배 — 강세 우위",
+   "callVol": 6641,
+   "putVol": 2782,
+   "ratioText": "상승 베팅이 하락의 2.4배 — 평소보다 훨씬 강세",
    "status": "ok",
    "stale": false,
    "sector": "금융",
    "spark": [
-    75,
     51,
     72,
     14,
@@ -1241,26 +1240,26 @@
     28,
     47,
     7,
-    68
+    68,
+    91
    ],
-   "scoreChg": 61
+   "scoreChg": 23
   },
   {
    "ticker": "V",
    "name": "비자",
    "price": NaN,
    "chg": NaN,
-   "score": 2,
-   "label": "매우 약세",
+   "score": 50,
+   "label": "중립",
    "scoreMode": "percentile",
-   "callVol": 5527,
-   "putVol": 11862,
-   "ratioText": "하락 베팅이 상승의 2.1배 — 평소보다 뚜렷한 약세",
+   "callVol": 6162,
+   "putVol": 6049,
+   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
    "status": "ok",
    "stale": false,
    "sector": "핀테크",
    "spark": [
-    35,
     36,
     24,
     44,
@@ -1269,26 +1268,26 @@
     72,
     19,
     25,
-    2
+    2,
+    50
    ],
-   "scoreChg": -23
+   "scoreChg": 48
   },
   {
    "ticker": "MA",
    "name": "마스터카드",
    "price": NaN,
    "chg": NaN,
-   "score": 36,
-   "label": "약세",
+   "score": 7,
+   "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 2380,
-   "putVol": 3020,
-   "ratioText": "하락 베팅이 상승의 1.3배 — 약세 우위",
+   "callVol": 1865,
+   "putVol": 3609,
+   "ratioText": "하락 베팅이 상승의 1.9배 — 평소보다 뚜렷한 약세",
    "status": "ok",
    "stale": false,
    "sector": "핀테크",
    "spark": [
-    28,
     31,
     12,
     56,
@@ -1297,26 +1296,26 @@
     67,
     15,
     88,
-    36
+    36,
+    7
    ],
-   "scoreChg": -52
+   "scoreChg": -29
   },
   {
    "ticker": "PYPL",
    "name": "페이팔",
    "price": NaN,
    "chg": NaN,
-   "score": 58,
-   "label": "중립",
+   "score": 16,
+   "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 22141,
-   "putVol": 8001,
-   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+   "callVol": 15037,
+   "putVol": 10905,
+   "ratioText": "하락 베팅이 상승의 0.7배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "핀테크",
    "spark": [
-    3,
     46,
     9,
     11,
@@ -1325,26 +1324,26 @@
     28,
     10,
     20,
-    58
+    58,
+    16
    ],
-   "scoreChg": 38
+   "scoreChg": -42
   },
   {
    "ticker": "SOFI",
    "name": "소파이",
    "price": NaN,
    "chg": NaN,
-   "score": 6,
+   "score": 8,
    "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 70780,
-   "putVol": 46772,
-   "ratioText": "하락 베팅이 상승의 0.7배 — 평소보다 뚜렷한 약세",
+   "callVol": 44083,
+   "putVol": 26997,
+   "ratioText": "하락 베팅이 상승의 0.6배 — 평소보다 뚜렷한 약세",
    "status": "ok",
    "stale": false,
    "sector": "핀테크",
    "spark": [
-    12,
     34,
     10,
     4,
@@ -1353,26 +1352,26 @@
     48,
     2,
     2,
-    6
+    6,
+    8
    ],
-   "scoreChg": 4
+   "scoreChg": 2
   },
   {
    "ticker": "AFRM",
    "name": "어펌",
    "price": NaN,
    "chg": NaN,
-   "score": 22,
-   "label": "약세",
+   "score": 56,
+   "label": "중립",
    "scoreMode": "percentile",
-   "callVol": 3878,
-   "putVol": 3947,
-   "ratioText": "하락 베팅이 상승의 1.0배 — 약세 우위",
+   "callVol": 5531,
+   "putVol": 4230,
+   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
    "status": "ok",
    "stale": false,
    "sector": "핀테크",
    "spark": [
-    61,
     88,
     39,
     73,
@@ -1381,26 +1380,26 @@
     22,
     44,
     21,
-    22
+    22,
+    56
    ],
-   "scoreChg": 1
+   "scoreChg": 34
   },
   {
    "ticker": "HOOD",
    "name": "로빈후드",
    "price": NaN,
    "chg": NaN,
-   "score": 18,
+   "score": 12,
    "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 92453,
-   "putVol": 63187,
+   "callVol": 48105,
+   "putVol": 34658,
    "ratioText": "하락 베팅이 상승의 0.7배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "핀테크",
    "spark": [
-    4,
     87,
     10,
     25,
@@ -1409,26 +1408,26 @@
     33,
     2,
     18,
-    18
+    18,
+    12
    ],
-   "scoreChg": 0
+   "scoreChg": -6
   },
   {
    "ticker": "LLY",
    "name": "일라이릴리",
    "price": NaN,
    "chg": NaN,
-   "score": 43,
-   "label": "중립",
+   "score": 61,
+   "label": "강세",
    "scoreMode": "percentile",
-   "callVol": 9045,
-   "putVol": 12983,
-   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+   "callVol": 7628,
+   "putVol": 9162,
+   "ratioText": "상승 베팅이 하락의 0.8배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "헬스케어",
    "spark": [
-    64,
     48,
     85,
     83,
@@ -1437,26 +1436,26 @@
     39,
     44,
     49,
-    43
+    43,
+    61
    ],
-   "scoreChg": -6
+   "scoreChg": 18
   },
   {
    "ticker": "UNH",
    "name": "유나이티드헬스",
    "price": NaN,
    "chg": NaN,
-   "score": 68,
-   "label": "강세",
+   "score": 10,
+   "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 15313,
-   "putVol": 9543,
-   "ratioText": "상승 베팅이 하락의 1.6배 — 강세 우위",
+   "callVol": 9011,
+   "putVol": 10498,
+   "ratioText": "하락 베팅이 상승의 1.2배 — 평소보다 뚜렷한 약세",
    "status": "ok",
    "stale": false,
    "sector": "헬스케어",
    "spark": [
-    5,
     5,
     88,
     72,
@@ -1465,26 +1464,26 @@
     22,
     38,
     39,
-    68
+    68,
+    10
    ],
-   "scoreChg": 29
+   "scoreChg": -58
   },
   {
    "ticker": "JNJ",
    "name": "존슨앤드존슨",
    "price": NaN,
    "chg": NaN,
-   "score": 16,
-   "label": "매우 약세",
+   "score": 28,
+   "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 5416,
-   "putVol": 5897,
-   "ratioText": "하락 베팅이 상승의 1.1배 — 약세 우위",
+   "callVol": 5063,
+   "putVol": 4646,
+   "ratioText": "하락 베팅이 상승의 0.9배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "헬스케어",
    "spark": [
-    15,
     40,
     65,
     26,
@@ -1493,26 +1492,26 @@
     32,
     44,
     12,
-    16
+    16,
+    28
    ],
-   "scoreChg": 4
+   "scoreChg": 12
   },
   {
    "ticker": "ABBV",
    "name": "애브비",
    "price": NaN,
    "chg": NaN,
-   "score": 12,
+   "score": 14,
    "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 4136,
-   "putVol": 5757,
-   "ratioText": "하락 베팅이 상승의 1.4배 — 약세 우위",
+   "callVol": 2871,
+   "putVol": 3875,
+   "ratioText": "하락 베팅이 상승의 1.3배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "헬스케어",
    "spark": [
-    11,
     21,
     4,
     15,
@@ -1521,26 +1520,26 @@
     13,
     12,
     8,
-    12
+    12,
+    14
    ],
-   "scoreChg": 4
+   "scoreChg": 2
   },
   {
    "ticker": "MRK",
    "name": "머크",
    "price": NaN,
    "chg": NaN,
-   "score": 52,
-   "label": "중립",
+   "score": 36,
+   "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 8431,
-   "putVol": 3614,
-   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+   "callVol": 6023,
+   "putVol": 3264,
+   "ratioText": "하락 베팅이 상승의 0.5배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "헬스케어",
    "spark": [
-    89,
     33,
     65,
     18,
@@ -1549,26 +1548,26 @@
     1,
     25,
     41,
-    52
+    52,
+    36
    ],
-   "scoreChg": 11
+   "scoreChg": -16
   },
   {
    "ticker": "PFE",
    "name": "화이자",
    "price": NaN,
    "chg": NaN,
-   "score": 68,
-   "label": "강세",
+   "score": 38,
+   "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 16964,
-   "putVol": 5739,
-   "ratioText": "상승 베팅이 하락의 3.0배 — 강세 우위",
+   "callVol": 12108,
+   "putVol": 6829,
+   "ratioText": "하락 베팅이 상승의 0.6배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "헬스케어",
    "spark": [
-    17,
     87,
     68,
     20,
@@ -1577,26 +1576,26 @@
     66,
     65,
     2,
-    68
+    68,
+    38
    ],
-   "scoreChg": 66
+   "scoreChg": -30
   },
   {
    "ticker": "AMGN",
    "name": "암젠",
    "price": NaN,
    "chg": NaN,
-   "score": 16,
-   "label": "매우 약세",
+   "score": 51,
+   "label": "중립",
    "scoreMode": "percentile",
-   "callVol": 2796,
-   "putVol": 4487,
-   "ratioText": "하락 베팅이 상승의 1.6배 — 약세 우위",
+   "callVol": 2017,
+   "putVol": 1506,
+   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
    "status": "ok",
    "stale": false,
    "sector": "헬스케어",
    "spark": [
-    31,
     27,
     24,
     29,
@@ -1605,26 +1604,26 @@
     68,
     40,
     17,
-    16
+    16,
+    51
    ],
-   "scoreChg": -1
+   "scoreChg": 35
   },
   {
    "ticker": "GILD",
    "name": "길리어드",
    "price": NaN,
    "chg": NaN,
-   "score": 97,
+   "score": 95,
    "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 20018,
-   "putVol": 1049,
-   "ratioText": "상승 베팅이 하락의 19.1배 — 평소보다 훨씬 강세",
+   "callVol": 17628,
+   "putVol": 1024,
+   "ratioText": "상승 베팅이 하락의 17.2배 — 평소보다 훨씬 강세",
    "status": "ok",
    "stale": false,
    "sector": "헬스케어",
    "spark": [
-    91,
     96,
     93,
     97,
@@ -1633,26 +1632,26 @@
     98,
     94,
     95,
-    97
+    97,
+    95
    ],
-   "scoreChg": 2
+   "scoreChg": -2
   },
   {
    "ticker": "ABT",
    "name": "애보트",
    "price": NaN,
    "chg": NaN,
-   "score": 76,
-   "label": "강세",
+   "score": 87,
+   "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 6203,
-   "putVol": 2201,
-   "ratioText": "상승 베팅이 하락의 2.8배 — 강세 우위",
+   "callVol": 6833,
+   "putVol": 2012,
+   "ratioText": "상승 베팅이 하락의 3.4배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "헬스케어",
    "spark": [
-    56,
     89,
     76,
     59,
@@ -1661,26 +1660,26 @@
     74,
     62,
     76,
-    76
+    76,
+    87
    ],
-   "scoreChg": 0
+   "scoreChg": 11
   },
   {
    "ticker": "TMO",
    "name": "써모피셔",
    "price": NaN,
    "chg": NaN,
-   "score": 84,
-   "label": "매우 강세",
+   "score": 38,
+   "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 1926,
-   "putVol": 1185,
-   "ratioText": "상승 베팅이 하락의 1.6배 — 강세 우위",
+   "callVol": 1147,
+   "putVol": 1519,
+   "ratioText": "하락 베팅이 상승의 1.3배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "헬스케어",
    "spark": [
-    55,
     65,
     68,
     60,
@@ -1689,26 +1688,26 @@
     58,
     40,
     16,
-    84
+    84,
+    38
    ],
-   "scoreChg": 68
+   "scoreChg": -46
   },
   {
    "ticker": "MRNA",
    "name": "모더나",
    "price": NaN,
    "chg": NaN,
-   "score": 78,
-   "label": "강세",
+   "score": 89,
+   "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 46809,
-   "putVol": 23955,
-   "ratioText": "상승 베팅이 하락의 2.0배 — 강세 우위",
+   "callVol": 33098,
+   "putVol": 12082,
+   "ratioText": "상승 베팅이 하락의 2.7배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "바이오",
    "spark": [
-    77,
     90,
     68,
     56,
@@ -1717,26 +1716,26 @@
     68,
     21,
     62,
-    78
+    78,
+    89
    ],
-   "scoreChg": 16
+   "scoreChg": 11
   },
   {
    "ticker": "VRTX",
    "name": "버텍스",
    "price": NaN,
    "chg": NaN,
-   "score": 29,
+   "score": 21,
    "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 806,
-   "putVol": 1748,
-   "ratioText": "하락 베팅이 상승의 2.2배 — 약세 우위",
+   "callVol": 581,
+   "putVol": 1336,
+   "ratioText": "하락 베팅이 상승의 2.3배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "바이오",
    "spark": [
-    62,
     6,
     78,
     24,
@@ -1745,26 +1744,26 @@
     12,
     21,
     12,
-    29
+    29,
+    21
    ],
-   "scoreChg": 17
+   "scoreChg": -8
   },
   {
    "ticker": "WMT",
    "name": "월마트",
    "price": NaN,
    "chg": NaN,
-   "score": 16,
+   "score": 13,
    "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 16474,
-   "putVol": 16813,
+   "callVol": 16004,
+   "putVol": 16643,
    "ratioText": "하락 베팅이 상승의 1.0배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "소비유통",
    "spark": [
-    10,
     57,
     62,
     44,
@@ -1773,26 +1772,26 @@
     26,
     51,
     58,
-    16
+    16,
+    13
    ],
-   "scoreChg": -42
+   "scoreChg": -3
   },
   {
    "ticker": "COST",
    "name": "코스트코",
    "price": NaN,
    "chg": NaN,
-   "score": 18,
-   "label": "매우 약세",
+   "score": 28,
+   "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 7911,
-   "putVol": 15527,
-   "ratioText": "하락 베팅이 상승의 2.0배 — 약세 우위",
+   "callVol": 7079,
+   "putVol": 11434,
+   "ratioText": "하락 베팅이 상승의 1.6배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "소비유통",
    "spark": [
-    62,
     23,
     30,
     58,
@@ -1801,26 +1800,26 @@
     20,
     38,
     28,
-    18
+    18,
+    28
    ],
-   "scoreChg": -10
+   "scoreChg": 10
   },
   {
    "ticker": "HD",
    "name": "홈디포",
    "price": NaN,
    "chg": NaN,
-   "score": 8,
+   "score": 1,
    "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 4263,
-   "putVol": 5249,
-   "ratioText": "하락 베팅이 상승의 1.2배 — 평소보다 뚜렷한 약세",
+   "callVol": 4981,
+   "putVol": 9486,
+   "ratioText": "하락 베팅이 상승의 1.9배 — 평소보다 뚜렷한 약세",
    "status": "ok",
    "stale": false,
    "sector": "소비유통",
    "spark": [
-    66,
     44,
     41,
     62,
@@ -1829,26 +1828,26 @@
     3,
     7,
     18,
-    8
+    8,
+    1
    ],
-   "scoreChg": -10
+   "scoreChg": -7
   },
   {
    "ticker": "TGT",
    "name": "타깃",
    "price": NaN,
    "chg": NaN,
-   "score": 57,
-   "label": "중립",
+   "score": 1,
+   "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 11031,
-   "putVol": 5792,
-   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+   "callVol": 2979,
+   "putVol": 4487,
+   "ratioText": "하락 베팅이 상승의 1.5배 — 평소보다 뚜렷한 약세",
    "status": "ok",
    "stale": false,
    "sector": "소비유통",
    "spark": [
-    4,
     3,
     54,
     45,
@@ -1857,26 +1856,26 @@
     77,
     75,
     24,
-    57
+    57,
+    1
    ],
-   "scoreChg": 33
+   "scoreChg": -56
   },
   {
    "ticker": "LOW",
    "name": "로우스",
    "price": NaN,
    "chg": NaN,
-   "score": 29,
-   "label": "약세",
+   "score": 12,
+   "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 1116,
-   "putVol": 1443,
-   "ratioText": "하락 베팅이 상승의 1.3배 — 약세 우위",
+   "callVol": 887,
+   "putVol": 1952,
+   "ratioText": "하락 베팅이 상승의 2.2배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "소비유통",
    "spark": [
-    9,
     50,
     72,
     56,
@@ -1885,26 +1884,26 @@
     28,
     22,
     33,
-    29
+    29,
+    12
    ],
-   "scoreChg": -4
+   "scoreChg": -17
   },
   {
    "ticker": "PG",
    "name": "P&G",
    "price": NaN,
    "chg": NaN,
-   "score": 15,
+   "score": 12,
    "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 4267,
-   "putVol": 5480,
-   "ratioText": "하락 베팅이 상승의 1.3배 — 약세 우위",
+   "callVol": 3741,
+   "putVol": 5162,
+   "ratioText": "하락 베팅이 상승의 1.4배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "소비유통",
    "spark": [
-    18,
     8,
     13,
     3,
@@ -1913,26 +1912,26 @@
     3,
     3,
     7,
-    15
+    15,
+    12
    ],
-   "scoreChg": 8
+   "scoreChg": -3
   },
   {
    "ticker": "NKE",
    "name": "나이키",
    "price": NaN,
    "chg": NaN,
-   "score": 6,
+   "score": 10,
    "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 25796,
-   "putVol": 46258,
-   "ratioText": "하락 베팅이 상승의 1.8배 — 평소보다 뚜렷한 약세",
+   "callVol": 18862,
+   "putVol": 25703,
+   "ratioText": "하락 베팅이 상승의 1.4배 — 평소보다 뚜렷한 약세",
    "status": "ok",
    "stale": false,
    "sector": "소비유통",
    "spark": [
-    14,
     26,
     39,
     8,
@@ -1941,26 +1940,26 @@
     67,
     5,
     9,
-    6
+    6,
+    10
    ],
-   "scoreChg": -3
+   "scoreChg": 4
   },
   {
    "ticker": "KO",
    "name": "코카콜라",
    "price": NaN,
    "chg": NaN,
-   "score": 18,
-   "label": "매우 약세",
+   "score": 25,
+   "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 10966,
-   "putVol": 9386,
-   "ratioText": "하락 베팅이 상승의 0.9배 — 약세 우위",
+   "callVol": 11393,
+   "putVol": 8465,
+   "ratioText": "하락 베팅이 상승의 0.7배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "음식료",
    "spark": [
-    82,
     23,
     41,
     46,
@@ -1969,26 +1968,26 @@
     13,
     32,
     52,
-    18
+    18,
+    25
    ],
-   "scoreChg": -34
+   "scoreChg": 7
   },
   {
    "ticker": "PEP",
    "name": "펩시코",
    "price": NaN,
    "chg": NaN,
-   "score": 53,
+   "score": 57,
    "label": "중립",
    "scoreMode": "percentile",
-   "callVol": 6087,
-   "putVol": 4067,
+   "callVol": 4550,
+   "putVol": 2974,
    "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
    "status": "ok",
    "stale": false,
    "sector": "음식료",
    "spark": [
-    31,
     77,
     69,
     79,
@@ -1997,26 +1996,26 @@
     28,
     55,
     32,
-    53
+    53,
+    57
    ],
-   "scoreChg": 21
+   "scoreChg": 4
   },
   {
    "ticker": "MCD",
    "name": "맥도날드",
    "price": NaN,
    "chg": NaN,
-   "score": 57,
-   "label": "중립",
+   "score": 15,
+   "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 7332,
-   "putVol": 4165,
-   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+   "callVol": 6006,
+   "putVol": 5384,
+   "ratioText": "하락 베팅이 상승의 0.9배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "음식료",
    "spark": [
-    29,
     50,
     41,
     36,
@@ -2025,26 +2024,26 @@
     19,
     80,
     48,
-    57
+    57,
+    15
    ],
-   "scoreChg": 9
+   "scoreChg": -42
   },
   {
    "ticker": "SBUX",
    "name": "스타벅스",
    "price": NaN,
    "chg": NaN,
-   "score": 62,
-   "label": "강세",
+   "score": 43,
+   "label": "중립",
    "scoreMode": "percentile",
-   "callVol": 6924,
-   "putVol": 3958,
-   "ratioText": "상승 베팅이 하락의 1.7배 — 강세 우위",
+   "callVol": 7935,
+   "putVol": 5537,
+   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
    "status": "ok",
    "stale": false,
    "sector": "음식료",
    "spark": [
-    61,
     74,
     48,
     87,
@@ -2053,26 +2052,26 @@
     26,
     96,
     79,
-    62
+    62,
+    43
    ],
-   "scoreChg": -17
+   "scoreChg": -19
   },
   {
    "ticker": "CMG",
    "name": "치폴레",
    "price": NaN,
    "chg": NaN,
-   "score": 55,
-   "label": "중립",
+   "score": 17,
+   "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 10328,
-   "putVol": 6281,
-   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+   "callVol": 6443,
+   "putVol": 7689,
+   "ratioText": "하락 베팅이 상승의 1.2배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "음식료",
    "spark": [
-    6,
     17,
     14,
     68,
@@ -2081,26 +2080,26 @@
     27,
     10,
     60,
-    55
+    55,
+    17
    ],
-   "scoreChg": -5
+   "scoreChg": -38
   },
   {
    "ticker": "TSLA",
    "name": "테슬라",
    "price": NaN,
    "chg": NaN,
-   "score": 84,
-   "label": "매우 강세",
+   "score": 56,
+   "label": "중립",
    "scoreMode": "percentile",
-   "callVol": 299425,
-   "putVol": 175751,
-   "ratioText": "상승 베팅이 하락의 1.7배 — 강세 우위",
+   "callVol": 295474,
+   "putVol": 208748,
+   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
    "status": "ok",
    "stale": false,
    "sector": "자동차",
    "spark": [
-    50,
     40,
     20,
     20,
@@ -2109,26 +2108,26 @@
     80,
     84,
     88,
-    84
+    84,
+    56
    ],
-   "scoreChg": -4
+   "scoreChg": -28
   },
   {
    "ticker": "F",
    "name": "포드",
    "price": NaN,
    "chg": NaN,
-   "score": 23,
+   "score": 20,
    "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 13813,
-   "putVol": 8468,
-   "ratioText": "하락 베팅이 상승의 0.6배 — 약세 우위",
+   "callVol": 14653,
+   "putVol": 9796,
+   "ratioText": "하락 베팅이 상승의 0.7배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "자동차",
    "spark": [
-    7,
     33,
     94,
     52,
@@ -2137,26 +2136,26 @@
     85,
     38,
     68,
-    23
+    23,
+    20
    ],
-   "scoreChg": -45
+   "scoreChg": -3
   },
   {
    "ticker": "GM",
    "name": "GM",
    "price": NaN,
    "chg": NaN,
-   "score": 33,
+   "score": 31,
    "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 3772,
-   "putVol": 3113,
-   "ratioText": "하락 베팅이 상승의 0.8배 — 약세 우위",
+   "callVol": 4255,
+   "putVol": 3780,
+   "ratioText": "하락 베팅이 상승의 0.9배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "자동차",
    "spark": [
-    78,
     52,
     50,
     24,
@@ -2165,26 +2164,26 @@
     22,
     47,
     46,
-    33
+    33,
+    31
    ],
-   "scoreChg": -13
+   "scoreChg": -2
   },
   {
    "ticker": "RIVN",
    "name": "리비안",
    "price": NaN,
    "chg": NaN,
-   "score": 43,
-   "label": "중립",
+   "score": 87,
+   "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 32387,
-   "putVol": 13402,
-   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+   "callVol": 56856,
+   "putVol": 12036,
+   "ratioText": "상승 베팅이 하락의 4.7배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "자동차",
    "spark": [
-    92,
     74,
     72,
     63,
@@ -2193,26 +2192,26 @@
     68,
     12,
     93,
-    43
+    43,
+    87
    ],
-   "scoreChg": -50
+   "scoreChg": 44
   },
   {
    "ticker": "LCID",
    "name": "루시드",
    "price": NaN,
    "chg": NaN,
-   "score": 30,
-   "label": "약세",
+   "score": 92,
+   "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 6064,
-   "putVol": 7046,
-   "ratioText": "하락 베팅이 상승의 1.2배 — 약세 우위",
+   "callVol": 9409,
+   "putVol": 3158,
+   "ratioText": "상승 베팅이 하락의 3.0배 — 평소보다 훨씬 강세",
    "status": "ok",
    "stale": false,
    "sector": "자동차",
    "spark": [
-    65,
     64,
     22,
     26,
@@ -2221,26 +2220,26 @@
     14,
     4,
     12,
-    30
+    30,
+    92
    ],
-   "scoreChg": 18
+   "scoreChg": 62
   },
   {
    "ticker": "XOM",
    "name": "엑슨모빌",
    "price": NaN,
    "chg": NaN,
-   "score": 6,
-   "label": "매우 약세",
+   "score": 52,
+   "label": "중립",
    "scoreMode": "percentile",
-   "callVol": 8984,
-   "putVol": 8091,
-   "ratioText": "하락 베팅이 상승의 0.9배 — 평소보다 뚜렷한 약세",
+   "callVol": 18907,
+   "putVol": 6022,
+   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
    "status": "ok",
    "stale": false,
    "sector": "에너지",
    "spark": [
-    1,
     54,
     30,
     56,
@@ -2249,26 +2248,26 @@
     37,
     28,
     23,
-    6
+    6,
+    52
    ],
-   "scoreChg": -17
+   "scoreChg": 46
   },
   {
    "ticker": "CVX",
    "name": "셰브론",
    "price": NaN,
    "chg": NaN,
-   "score": 85,
-   "label": "매우 강세",
+   "score": 39,
+   "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 17863,
-   "putVol": 4121,
-   "ratioText": "상승 베팅이 하락의 4.3배 — 강세 우위",
+   "callVol": 9145,
+   "putVol": 4283,
+   "ratioText": "하락 베팅이 상승의 0.5배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "에너지",
    "spark": [
-    8,
     65,
     89,
     75,
@@ -2277,26 +2276,26 @@
     38,
     49,
     62,
-    85
+    85,
+    39
    ],
-   "scoreChg": 23
+   "scoreChg": -46
   },
   {
    "ticker": "COP",
    "name": "코노코필립스",
    "price": NaN,
    "chg": NaN,
-   "score": 22,
+   "score": 23,
    "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 15477,
-   "putVol": 10616,
+   "callVol": 15606,
+   "putVol": 10504,
    "ratioText": "하락 베팅이 상승의 0.7배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "에너지",
    "spark": [
-    74,
     78,
     72,
     55,
@@ -2305,26 +2304,26 @@
     29,
     43,
     39,
-    22
+    22,
+    23
    ],
-   "scoreChg": -17
+   "scoreChg": 1
   },
   {
    "ticker": "SLB",
    "name": "슐럼버거",
    "price": NaN,
    "chg": NaN,
-   "score": 12,
+   "score": 4,
    "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 4795,
-   "putVol": 4698,
-   "ratioText": "하락 베팅이 상승의 1.0배 — 약세 우위",
+   "callVol": 2951,
+   "putVol": 4045,
+   "ratioText": "하락 베팅이 상승의 1.4배 — 평소보다 뚜렷한 약세",
    "status": "ok",
    "stale": false,
    "sector": "에너지",
    "spark": [
-    0,
     17,
     52,
     31,
@@ -2333,26 +2332,26 @@
     32,
     42,
     19,
-    12
+    12,
+    4
    ],
-   "scoreChg": -7
+   "scoreChg": -8
   },
   {
    "ticker": "OXY",
    "name": "옥시덴탈",
    "price": NaN,
    "chg": NaN,
-   "score": 10,
-   "label": "매우 약세",
+   "score": 79,
+   "label": "강세",
    "scoreMode": "percentile",
-   "callVol": 9226,
-   "putVol": 5777,
-   "ratioText": "하락 베팅이 상승의 0.6배 — 평소보다 뚜렷한 약세",
+   "callVol": 35016,
+   "putVol": 5516,
+   "ratioText": "상승 베팅이 하락의 6.3배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "에너지",
    "spark": [
-    18,
     62,
     62,
     46,
@@ -2361,26 +2360,26 @@
     72,
     55,
     74,
-    10
+    10,
+    79
    ],
-   "scoreChg": -64
+   "scoreChg": 69
   },
   {
    "ticker": "EOG",
    "name": "EOG리소시스",
    "price": NaN,
    "chg": NaN,
-   "score": 3,
+   "score": 5,
    "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 628,
-   "putVol": 1112,
-   "ratioText": "하락 베팅이 상승의 1.8배 — 평소보다 뚜렷한 약세",
+   "callVol": 557,
+   "putVol": 880,
+   "ratioText": "하락 베팅이 상승의 1.6배 — 평소보다 뚜렷한 약세",
    "status": "ok",
    "stale": false,
    "sector": "에너지",
    "spark": [
-    4,
     7,
     31,
     8,
@@ -2389,26 +2388,26 @@
     28,
     0,
     0,
-    3
+    3,
+    5
    ],
-   "scoreChg": 3
+   "scoreChg": 2
   },
   {
    "ticker": "BA",
    "name": "보잉",
    "price": NaN,
    "chg": NaN,
-   "score": 4,
+   "score": 15,
    "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 15572,
-   "putVol": 74643,
-   "ratioText": "하락 베팅이 상승의 4.8배 — 평소보다 뚜렷한 약세",
+   "callVol": 15646,
+   "putVol": 43124,
+   "ratioText": "하락 베팅이 상승의 2.8배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "산업방산",
    "spark": [
-    4,
     11,
     30,
     12,
@@ -2417,26 +2416,26 @@
     20,
     4,
     11,
-    4
+    4,
+    15
    ],
-   "scoreChg": -7
+   "scoreChg": 11
   },
   {
    "ticker": "CAT",
    "name": "캐터필러",
    "price": NaN,
    "chg": NaN,
-   "score": 60,
-   "label": "강세",
+   "score": 48,
+   "label": "중립",
    "scoreMode": "percentile",
-   "callVol": 12041,
-   "putVol": 14683,
-   "ratioText": "상승 베팅이 하락의 0.8배 — 강세 우위",
+   "callVol": 7491,
+   "putVol": 10003,
+   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
    "status": "ok",
    "stale": false,
    "sector": "산업방산",
    "spark": [
-    11,
     18,
     56,
     65,
@@ -2445,9 +2444,10 @@
     15,
     32,
     52,
-    60
+    60,
+    48
    ],
-   "scoreChg": 8
+   "scoreChg": -12
   },
   {
    "ticker": "GE",
@@ -2457,14 +2457,13 @@
    "score": 38,
    "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 4532,
-   "putVol": 3917,
-   "ratioText": "하락 베팅이 상승의 0.9배 — 약세 우위",
+   "callVol": 4496,
+   "putVol": 3803,
+   "ratioText": "하락 베팅이 상승의 0.8배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "산업방산",
    "spark": [
-    72,
     56,
     53,
     43,
@@ -2473,26 +2472,26 @@
     58,
     80,
     86,
+    38,
     38
    ],
-   "scoreChg": -48
+   "scoreChg": 0
   },
   {
    "ticker": "DE",
    "name": "존디어",
    "price": NaN,
    "chg": NaN,
-   "score": 100,
+   "score": 99,
    "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 11139,
-   "putVol": 1312,
-   "ratioText": "상승 베팅이 하락의 8.5배 — 평소보다 훨씬 강세",
+   "callVol": 9559,
+   "putVol": 1609,
+   "ratioText": "상승 베팅이 하락의 5.9배 — 평소보다 훨씬 강세",
    "status": "ok",
    "stale": false,
    "sector": "산업방산",
    "spark": [
-    60,
     70,
     74,
     61,
@@ -2501,26 +2500,26 @@
     43,
     33,
     69,
-    100
+    100,
+    99
    ],
-   "scoreChg": 31
+   "scoreChg": -1
   },
   {
    "ticker": "HON",
    "name": "하니웰",
    "price": NaN,
    "chg": NaN,
-   "score": 65,
+   "score": 68,
    "label": "강세",
    "scoreMode": "percentile",
-   "callVol": 736,
-   "putVol": 545,
+   "callVol": 586,
+   "putVol": 416,
    "ratioText": "상승 베팅이 하락의 1.4배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "산업방산",
    "spark": [
-    52,
     17,
     79,
     70,
@@ -2529,26 +2528,26 @@
     18,
     84,
     75,
-    65
+    65,
+    68
    ],
-   "scoreChg": -10
+   "scoreChg": 3
   },
   {
    "ticker": "UNP",
    "name": "유니온퍼시픽",
    "price": NaN,
    "chg": NaN,
-   "score": 68,
+   "score": 70,
    "label": "강세",
    "scoreMode": "percentile",
-   "callVol": 2271,
-   "putVol": 602,
-   "ratioText": "상승 베팅이 하락의 3.8배 — 강세 우위",
+   "callVol": 2450,
+   "putVol": 563,
+   "ratioText": "상승 베팅이 하락의 4.4배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "산업방산",
    "spark": [
-    53,
     73,
     84,
     19,
@@ -2557,26 +2556,26 @@
     76,
     75,
     63,
-    68
+    68,
+    70
    ],
-   "scoreChg": 5
+   "scoreChg": 2
   },
   {
    "ticker": "RTX",
    "name": "RTX",
    "price": NaN,
    "chg": NaN,
-   "score": 20,
-   "label": "약세",
+   "score": 5,
+   "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 2359,
-   "putVol": 2395,
-   "ratioText": "하락 베팅이 상승의 1.0배 — 약세 우위",
+   "callVol": 1796,
+   "putVol": 3057,
+   "ratioText": "하락 베팅이 상승의 1.7배 — 평소보다 뚜렷한 약세",
    "status": "ok",
    "stale": false,
    "sector": "산업방산",
    "spark": [
-    4,
     5,
     85,
     9,
@@ -2585,26 +2584,26 @@
     3,
     24,
     61,
-    20
+    20,
+    5
    ],
-   "scoreChg": -41
+   "scoreChg": -15
   },
   {
    "ticker": "LMT",
    "name": "록히드마틴",
    "price": NaN,
    "chg": NaN,
-   "score": 75,
+   "score": 77,
    "label": "강세",
    "scoreMode": "percentile",
-   "callVol": 2845,
-   "putVol": 1400,
-   "ratioText": "상승 베팅이 하락의 2.0배 — 강세 우위",
+   "callVol": 1663,
+   "putVol": 778,
+   "ratioText": "상승 베팅이 하락의 2.1배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "산업방산",
    "spark": [
-    89,
     90,
     83,
     19,
@@ -2613,26 +2612,26 @@
     70,
     85,
     66,
-    75
+    75,
+    77
    ],
-   "scoreChg": 9
+   "scoreChg": 2
   },
   {
    "ticker": "DAL",
    "name": "델타항공",
    "price": NaN,
    "chg": NaN,
-   "score": 83,
-   "label": "매우 강세",
+   "score": 5,
+   "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 32390,
-   "putVol": 6160,
-   "ratioText": "상승 베팅이 하락의 5.3배 — 강세 우위",
+   "callVol": 7783,
+   "putVol": 11992,
+   "ratioText": "하락 베팅이 상승의 1.5배 — 평소보다 뚜렷한 약세",
    "status": "ok",
    "stale": false,
    "sector": "항공여행",
    "spark": [
-    14,
     69,
     33,
     26,
@@ -2641,26 +2640,26 @@
     39,
     11,
     29,
-    83
+    83,
+    5
    ],
-   "scoreChg": 54
+   "scoreChg": -78
   },
   {
    "ticker": "AAL",
    "name": "아메리칸항공",
    "price": NaN,
    "chg": NaN,
-   "score": 100,
-   "label": "매우 강세",
+   "score": 12,
+   "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 39406,
-   "putVol": 10440,
-   "ratioText": "상승 베팅이 하락의 3.8배 — 평소보다 훨씬 강세",
+   "callVol": 19661,
+   "putVol": 32028,
+   "ratioText": "하락 베팅이 상승의 1.6배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "항공여행",
    "spark": [
-    46,
     77,
     60,
     40,
@@ -2669,26 +2668,26 @@
     41,
     70,
     18,
-    100
+    100,
+    12
    ],
-   "scoreChg": 82
+   "scoreChg": -88
   },
   {
    "ticker": "T",
    "name": "AT&T",
    "price": NaN,
    "chg": NaN,
-   "score": 42,
+   "score": 56,
    "label": "중립",
    "scoreMode": "percentile",
-   "callVol": 18322,
-   "putVol": 14566,
+   "callVol": 6924,
+   "putVol": 3955,
    "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
    "status": "ok",
    "stale": false,
    "sector": "통신미디어",
    "spark": [
-    42,
     81,
     66,
     56,
@@ -2697,7 +2696,8 @@
     14,
     4,
     28,
-    42
+    42,
+    56
    ],
    "scoreChg": 14
   },
@@ -2706,17 +2706,16 @@
    "name": "버라이즌",
    "price": NaN,
    "chg": NaN,
-   "score": 12,
-   "label": "매우 약세",
+   "score": 21,
+   "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 9782,
-   "putVol": 14037,
-   "ratioText": "하락 베팅이 상승의 1.4배 — 약세 우위",
+   "callVol": 7562,
+   "putVol": 8464,
+   "ratioText": "하락 베팅이 상승의 1.1배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "통신미디어",
    "spark": [
-    31,
     86,
     61,
     27,
@@ -2725,26 +2724,26 @@
     22,
     80,
     5,
-    12
+    12,
+    21
    ],
-   "scoreChg": 7
+   "scoreChg": 9
   },
   {
    "ticker": "CMCSA",
    "name": "컴캐스트",
    "price": NaN,
    "chg": NaN,
-   "score": 77,
-   "label": "강세",
+   "score": 18,
+   "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 4541,
-   "putVol": 2128,
-   "ratioText": "상승 베팅이 하락의 2.1배 — 강세 우위",
+   "callVol": 3499,
+   "putVol": 5744,
+   "ratioText": "하락 베팅이 상승의 1.6배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "통신미디어",
    "spark": [
-    96,
     85,
     85,
     76,
@@ -2753,26 +2752,26 @@
     73,
     3,
     28,
-    77
+    77,
+    18
    ],
-   "scoreChg": 49
+   "scoreChg": -59
   },
   {
    "ticker": "DIS",
    "name": "디즈니",
    "price": NaN,
    "chg": NaN,
-   "score": 36,
-   "label": "약세",
+   "score": 57,
+   "label": "중립",
    "scoreMode": "percentile",
-   "callVol": 14301,
-   "putVol": 10509,
-   "ratioText": "하락 베팅이 상승의 0.7배 — 약세 우위",
+   "callVol": 12919,
+   "putVol": 7373,
+   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
    "status": "ok",
    "stale": false,
    "sector": "통신미디어",
    "spark": [
-    92,
     97,
     97,
     90,
@@ -2781,26 +2780,26 @@
     81,
     9,
     44,
-    36
+    36,
+    57
    ],
-   "scoreChg": -8
+   "scoreChg": 21
   },
   {
    "ticker": "COIN",
    "name": "코인베이스",
    "price": NaN,
    "chg": NaN,
-   "score": 75,
-   "label": "강세",
+   "score": 31,
+   "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 92049,
-   "putVol": 48234,
-   "ratioText": "상승 베팅이 하락의 1.9배 — 강세 우위",
+   "callVol": 55636,
+   "putVol": 47206,
+   "ratioText": "하락 베팅이 상승의 0.8배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "크립토밈",
    "spark": [
-    18,
     31,
     37,
     39,
@@ -2809,26 +2808,26 @@
     14,
     11,
     10,
-    75
+    75,
+    31
    ],
-   "scoreChg": 65
+   "scoreChg": -44
   },
   {
    "ticker": "MSTR",
    "name": "스트래티지",
    "price": NaN,
    "chg": NaN,
-   "score": 78,
+   "score": 60,
    "label": "강세",
    "scoreMode": "percentile",
-   "callVol": 212210,
-   "putVol": 111128,
-   "ratioText": "상승 베팅이 하락의 1.9배 — 강세 우위",
+   "callVol": 192644,
+   "putVol": 114335,
+   "ratioText": "상승 베팅이 하락의 1.7배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "크립토밈",
    "spark": [
-    6,
     30,
     7,
     67,
@@ -2837,26 +2836,26 @@
     85,
     83,
     80,
-    78
+    78,
+    60
    ],
-   "scoreChg": -2
+   "scoreChg": -18
   },
   {
    "ticker": "MARA",
    "name": "마라홀딩스",
    "price": NaN,
    "chg": NaN,
-   "score": 15,
-   "label": "매우 약세",
+   "score": 92,
+   "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 43197,
-   "putVol": 26734,
-   "ratioText": "하락 베팅이 상승의 0.6배 — 약세 우위",
+   "callVol": 110212,
+   "putVol": 21876,
+   "ratioText": "상승 베팅이 하락의 5.0배 — 평소보다 훨씬 강세",
    "status": "ok",
    "stale": false,
    "sector": "크립토밈",
    "spark": [
-    52,
     99,
     48,
     9,
@@ -2865,26 +2864,26 @@
     85,
     67,
     28,
-    15
+    15,
+    92
    ],
-   "scoreChg": -13
+   "scoreChg": 77
   },
   {
    "ticker": "RIOT",
    "name": "라이엇",
    "price": NaN,
    "chg": NaN,
-   "score": 97,
-   "label": "매우 강세",
+   "score": 72,
+   "label": "강세",
    "scoreMode": "percentile",
-   "callVol": 331859,
-   "putVol": 25173,
-   "ratioText": "상승 베팅이 하락의 13.2배 — 평소보다 훨씬 강세",
+   "callVol": 29089,
+   "putVol": 5714,
+   "ratioText": "상승 베팅이 하락의 5.1배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "크립토밈",
    "spark": [
-    83,
     100,
     98,
     76,
@@ -2893,26 +2892,26 @@
     77,
     72,
     33,
-    97
+    97,
+    72
    ],
-   "scoreChg": 64
+   "scoreChg": -25
   },
   {
    "ticker": "GME",
    "name": "게임스톱",
    "price": NaN,
    "chg": NaN,
-   "score": 1,
-   "label": "매우 약세",
+   "score": 25,
+   "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 59784,
-   "putVol": 23829,
-   "ratioText": "하락 베팅이 상승의 0.4배 — 평소보다 뚜렷한 약세",
+   "callVol": 55058,
+   "putVol": 12151,
+   "ratioText": "하락 베팅이 상승의 0.2배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "크립토밈",
    "spark": [
-    4,
     24,
     19,
     47,
@@ -2921,26 +2920,26 @@
     82,
     18,
     14,
-    1
+    1,
+    25
    ],
-   "scoreChg": -13
+   "scoreChg": 24
   },
   {
    "ticker": "SPOT",
    "name": "스포티파이",
    "price": NaN,
    "chg": NaN,
-   "score": 78,
-   "label": "강세",
+   "score": 39,
+   "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 2782,
-   "putVol": 1725,
-   "ratioText": "상승 베팅이 하락의 1.6배 — 강세 우위",
+   "callVol": 1253,
+   "putVol": 1211,
+   "ratioText": "하락 베팅이 상승의 1.0배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "빅테크",
    "spark": [
-    89,
     63,
     80,
     28,
@@ -2949,26 +2948,26 @@
     7,
     91,
     92,
-    78
+    78,
+    39
    ],
-   "scoreChg": -14
+   "scoreChg": -39
   },
   {
    "ticker": "PINS",
    "name": "핀터레스트",
    "price": NaN,
    "chg": NaN,
-   "score": 34,
-   "label": "약세",
+   "score": 87,
+   "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 3128,
-   "putVol": 2378,
-   "ratioText": "하락 베팅이 상승의 0.8배 — 약세 우위",
+   "callVol": 6549,
+   "putVol": 2105,
+   "ratioText": "상승 베팅이 하락의 3.1배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "빅테크",
    "spark": [
-    99,
     41,
     98,
     73,
@@ -2977,26 +2976,26 @@
     40,
     98,
     96,
-    34
+    34,
+    87
    ],
-   "scoreChg": -62
+   "scoreChg": 53
   },
   {
    "ticker": "SNAP",
    "name": "스냅",
    "price": NaN,
    "chg": NaN,
-   "score": 17,
-   "label": "매우 약세",
+   "score": 87,
+   "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 41639,
-   "putVol": 21072,
-   "ratioText": "하락 베팅이 상승의 0.5배 — 약세 우위",
+   "callVol": 36390,
+   "putVol": 7360,
+   "ratioText": "상승 베팅이 하락의 4.9배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "빅테크",
    "spark": [
-    53,
     32,
     58,
     68,
@@ -3005,26 +3004,26 @@
     89,
     28,
     41,
-    17
+    17,
+    87
    ],
-   "scoreChg": -24
+   "scoreChg": 70
   },
   {
    "ticker": "RDDT",
    "name": "레딧",
    "price": NaN,
    "chg": NaN,
-   "score": 19,
+   "score": 2,
    "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 9375,
-   "putVol": 10453,
-   "ratioText": "하락 베팅이 상승의 1.1배 — 약세 우위",
+   "callVol": 8960,
+   "putVol": 21891,
+   "ratioText": "하락 베팅이 상승의 2.4배 — 평소보다 뚜렷한 약세",
    "status": "ok",
    "stale": false,
    "sector": "빅테크",
    "spark": [
-    22,
     23,
     35,
     21,
@@ -3033,26 +3032,26 @@
     3,
     13,
     2,
-    19
+    19,
+    2
    ],
-   "scoreChg": 17
+   "scoreChg": -17
   },
   {
    "ticker": "DASH",
    "name": "도어대시",
    "price": NaN,
    "chg": NaN,
-   "score": 84,
-   "label": "매우 강세",
+   "score": 72,
+   "label": "강세",
    "scoreMode": "percentile",
-   "callVol": 3660,
-   "putVol": 1187,
-   "ratioText": "상승 베팅이 하락의 3.1배 — 강세 우위",
+   "callVol": 3077,
+   "putVol": 1764,
+   "ratioText": "상승 베팅이 하락의 1.7배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "빅테크",
    "spark": [
-    95,
     80,
     95,
     81,
@@ -3061,9 +3060,10 @@
     89,
     77,
     69,
-    84
+    84,
+    72
    ],
-   "scoreChg": 15
+   "scoreChg": -12
   },
   {
    "ticker": "ROKU",
@@ -3099,17 +3099,16 @@
    "name": "데이터도그",
    "price": NaN,
    "chg": NaN,
-   "score": 43,
-   "label": "중립",
+   "score": 23,
+   "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 10085,
-   "putVol": 10539,
-   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+   "callVol": 6102,
+   "putVol": 8061,
+   "ratioText": "하락 베팅이 상승의 1.3배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "빅테크",
    "spark": [
-    3,
     26,
     22,
     18,
@@ -3118,26 +3117,26 @@
     15,
     25,
     7,
-    43
+    43,
+    23
    ],
-   "scoreChg": 36
+   "scoreChg": -20
   },
   {
    "ticker": "NET",
    "name": "클라우드플레어",
    "price": NaN,
    "chg": NaN,
-   "score": 53,
-   "label": "중립",
+   "score": 62,
+   "label": "강세",
    "scoreMode": "percentile",
-   "callVol": 25053,
-   "putVol": 23056,
-   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+   "callVol": 10110,
+   "putVol": 8695,
+   "ratioText": "상승 베팅이 하락의 1.2배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "빅테크",
    "spark": [
-    38,
     83,
     50,
     59,
@@ -3146,26 +3145,26 @@
     64,
     52,
     41,
-    53
+    53,
+    62
    ],
-   "scoreChg": 12
+   "scoreChg": 9
   },
   {
    "ticker": "MRVL",
    "name": "마벨",
    "price": NaN,
    "chg": NaN,
-   "score": 13,
-   "label": "매우 약세",
+   "score": 30,
+   "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 27743,
-   "putVol": 24917,
-   "ratioText": "하락 베팅이 상승의 0.9배 — 약세 우위",
+   "callVol": 30671,
+   "putVol": 22198,
+   "ratioText": "하락 베팅이 상승의 0.7배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "반도체",
    "spark": [
-    78,
     35,
     6,
     35,
@@ -3174,26 +3173,26 @@
     2,
     40,
     6,
-    13
+    13,
+    30
    ],
-   "scoreChg": 7
+   "scoreChg": 17
   },
   {
    "ticker": "NXPI",
    "name": "NXP",
    "price": NaN,
    "chg": NaN,
-   "score": 43,
-   "label": "중립",
+   "score": 79,
+   "label": "강세",
    "scoreMode": "percentile",
-   "callVol": 809,
-   "putVol": 694,
-   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+   "callVol": 4179,
+   "putVol": 953,
+   "ratioText": "상승 베팅이 하락의 4.4배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "반도체",
    "spark": [
-    46,
     30,
     60,
     59,
@@ -3202,26 +3201,26 @@
     88,
     37,
     6,
-    43
+    43,
+    79
    ],
-   "scoreChg": 37
+   "scoreChg": 36
   },
   {
    "ticker": "MCHP",
    "name": "마이크로칩",
    "price": NaN,
    "chg": NaN,
-   "score": 95,
-   "label": "매우 강세",
+   "score": 79,
+   "label": "강세",
    "scoreMode": "percentile",
-   "callVol": 18858,
-   "putVol": 1915,
-   "ratioText": "상승 베팅이 하락의 9.8배 — 평소보다 훨씬 강세",
+   "callVol": 6184,
+   "putVol": 1668,
+   "ratioText": "상승 베팅이 하락의 3.7배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "반도체",
    "spark": [
-    18,
     85,
     35,
     48,
@@ -3230,26 +3229,26 @@
     91,
     22,
     21,
-    95
+    95,
+    79
    ],
-   "scoreChg": 74
+   "scoreChg": -16
   },
   {
    "ticker": "ON",
    "name": "온세미",
    "price": NaN,
    "chg": NaN,
-   "score": 92,
-   "label": "매우 강세",
+   "score": 17,
+   "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 14027,
-   "putVol": 3789,
-   "ratioText": "상승 베팅이 하락의 3.7배 — 평소보다 훨씬 강세",
+   "callVol": 2687,
+   "putVol": 4143,
+   "ratioText": "하락 베팅이 상승의 1.5배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "반도체",
    "spark": [
-    88,
     49,
     41,
     44,
@@ -3258,26 +3257,26 @@
     34,
     48,
     21,
-    92
+    92,
+    17
    ],
-   "scoreChg": 71
+   "scoreChg": -75
   },
   {
    "ticker": "ASML",
    "name": "ASML",
    "price": NaN,
    "chg": NaN,
-   "score": 19,
+   "score": 18,
    "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 8189,
-   "putVol": 10941,
-   "ratioText": "하락 베팅이 상승의 1.3배 — 약세 우위",
+   "callVol": 5979,
+   "putVol": 8110,
+   "ratioText": "하락 베팅이 상승의 1.4배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "반도체",
    "spark": [
-    53,
     86,
     41,
     77,
@@ -3286,26 +3285,26 @@
     46,
     95,
     67,
-    19
+    19,
+    18
    ],
-   "scoreChg": -48
+   "scoreChg": -1
   },
   {
    "ticker": "TSM",
    "name": "TSMC",
    "price": NaN,
    "chg": NaN,
-   "score": 29,
-   "label": "약세",
+   "score": 48,
+   "label": "중립",
    "scoreMode": "percentile",
-   "callVol": 30465,
-   "putVol": 33499,
-   "ratioText": "하락 베팅이 상승의 1.1배 — 약세 우위",
+   "callVol": 30505,
+   "putVol": 29639,
+   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
    "status": "ok",
    "stale": false,
    "sector": "반도체",
    "spark": [
-    75,
     81,
     3,
     92,
@@ -3314,26 +3313,26 @@
     28,
     22,
     35,
-    29
+    29,
+    48
    ],
-   "scoreChg": -6
+   "scoreChg": 19
   },
   {
    "ticker": "ADI",
    "name": "아나로그디바이스",
    "price": NaN,
    "chg": NaN,
-   "score": 28,
-   "label": "약세",
+   "score": 72,
+   "label": "강세",
    "scoreMode": "percentile",
-   "callVol": 1454,
-   "putVol": 1668,
-   "ratioText": "하락 베팅이 상승의 1.1배 — 약세 우위",
+   "callVol": 3042,
+   "putVol": 1760,
+   "ratioText": "상승 베팅이 하락의 1.7배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "반도체",
    "spark": [
-    52,
     15,
     91,
     77,
@@ -3342,26 +3341,26 @@
     33,
     64,
     42,
-    28
+    28,
+    72
    ],
-   "scoreChg": -14
+   "scoreChg": 44
   },
   {
    "ticker": "WDAY",
    "name": "워크데이",
    "price": NaN,
    "chg": NaN,
-   "score": 82,
-   "label": "매우 강세",
+   "score": 48,
+   "label": "중립",
    "scoreMode": "percentile",
-   "callVol": 1454,
-   "putVol": 929,
-   "ratioText": "상승 베팅이 하락의 1.6배 — 강세 우위",
+   "callVol": 1525,
+   "putVol": 1367,
+   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
    "status": "ok",
    "stale": false,
    "sector": "소프트웨어",
    "spark": [
-    0,
     9,
     25,
     11,
@@ -3370,26 +3369,26 @@
     57,
     42,
     62,
-    82
+    82,
+    48
    ],
-   "scoreChg": 20
+   "scoreChg": -34
   },
   {
    "ticker": "TEAM",
    "name": "아틀라시안",
    "price": NaN,
    "chg": NaN,
-   "score": 11,
+   "score": 12,
    "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 1798,
-   "putVol": 2937,
-   "ratioText": "하락 베팅이 상승의 1.6배 — 약세 우위",
+   "callVol": 841,
+   "putVol": 1295,
+   "ratioText": "하락 베팅이 상승의 1.5배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "소프트웨어",
    "spark": [
-    69,
     45,
     73,
     50,
@@ -3398,26 +3397,26 @@
     28,
     0,
     32,
-    11
+    11,
+    12
    ],
-   "scoreChg": -21
+   "scoreChg": 1
   },
   {
    "ticker": "DOCU",
    "name": "도큐사인",
    "price": NaN,
    "chg": NaN,
-   "score": 80,
+   "score": 83,
    "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 2323,
-   "putVol": 1721,
-   "ratioText": "상승 베팅이 하락의 1.3배 — 강세 우위",
+   "callVol": 1235,
+   "putVol": 814,
+   "ratioText": "상승 베팅이 하락의 1.5배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "소프트웨어",
    "spark": [
-    81,
     62,
     88,
     71,
@@ -3426,26 +3425,26 @@
     61,
     88,
     80,
-    80
+    80,
+    83
    ],
-   "scoreChg": 0
+   "scoreChg": 3
   },
   {
    "ticker": "TWLO",
    "name": "트윌리오",
    "price": NaN,
    "chg": NaN,
-   "score": 64,
-   "label": "강세",
+   "score": 80,
+   "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 5112,
-   "putVol": 4009,
-   "ratioText": "상승 베팅이 하락의 1.3배 — 강세 우위",
+   "callVol": 2027,
+   "putVol": 1201,
+   "ratioText": "상승 베팅이 하락의 1.7배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "소프트웨어",
    "spark": [
-    0,
     23,
     62,
     9,
@@ -3454,26 +3453,26 @@
     47,
     65,
     78,
-    64
+    64,
+    80
    ],
-   "scoreChg": -14
+   "scoreChg": 16
   },
   {
    "ticker": "DELL",
    "name": "델",
    "price": NaN,
    "chg": NaN,
-   "score": 30,
-   "label": "약세",
+   "score": 63,
+   "label": "강세",
    "scoreMode": "percentile",
-   "callVol": 15186,
-   "putVol": 16255,
-   "ratioText": "하락 베팅이 상승의 1.1배 — 약세 우위",
+   "callVol": 11856,
+   "putVol": 10030,
+   "ratioText": "상승 베팅이 하락의 1.2배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "소프트웨어",
    "spark": [
-    61,
     53,
     72,
     58,
@@ -3482,26 +3481,26 @@
     27,
     38,
     72,
-    30
+    30,
+    63
    ],
-   "scoreChg": -42
+   "scoreChg": 33
   },
   {
    "ticker": "IBM",
    "name": "IBM",
    "price": NaN,
    "chg": NaN,
-   "score": 98,
-   "label": "매우 강세",
+   "score": 14,
+   "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 30944,
-   "putVol": 6094,
-   "ratioText": "상승 베팅이 하락의 5.1배 — 평소보다 훨씬 강세",
+   "callVol": 11730,
+   "putVol": 7591,
+   "ratioText": "하락 베팅이 상승의 0.6배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "소프트웨어",
    "spark": [
-    85,
     90,
     78,
     81,
@@ -3510,26 +3509,26 @@
     64,
     78,
     84,
-    98
+    98,
+    14
    ],
-   "scoreChg": 14
+   "scoreChg": -84
   },
   {
    "ticker": "ANET",
    "name": "아리스타",
    "price": NaN,
    "chg": NaN,
-   "score": 76,
-   "label": "강세",
+   "score": 43,
+   "label": "중립",
    "scoreMode": "percentile",
-   "callVol": 9025,
-   "putVol": 4826,
-   "ratioText": "상승 베팅이 하락의 1.9배 — 강세 우위",
+   "callVol": 6030,
+   "putVol": 4352,
+   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
    "status": "ok",
    "stale": false,
    "sector": "소프트웨어",
    "spark": [
-    86,
     77,
     4,
     23,
@@ -3538,26 +3537,26 @@
     76,
     0,
     2,
-    76
+    76,
+    43
    ],
-   "scoreChg": 74
+   "scoreChg": -33
   },
   {
    "ticker": "USB",
    "name": "US뱅코프",
    "price": NaN,
    "chg": NaN,
-   "score": 94,
+   "score": 99,
    "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 19810,
-   "putVol": 6656,
-   "ratioText": "상승 베팅이 하락의 3.0배 — 평소보다 훨씬 강세",
+   "callVol": 15570,
+   "putVol": 4040,
+   "ratioText": "상승 베팅이 하락의 3.9배 — 평소보다 훨씬 강세",
    "status": "ok",
    "stale": false,
    "sector": "금융",
    "spark": [
-    6,
     7,
     59,
     15,
@@ -3566,26 +3565,26 @@
     78,
     30,
     57,
-    94
+    94,
+    99
    ],
-   "scoreChg": 37
+   "scoreChg": 5
   },
   {
    "ticker": "PNC",
    "name": "PNC",
    "price": NaN,
    "chg": NaN,
-   "score": 16,
-   "label": "매우 약세",
+   "score": 48,
+   "label": "중립",
    "scoreMode": "percentile",
-   "callVol": 793,
-   "putVol": 2235,
-   "ratioText": "하락 베팅이 상승의 2.8배 — 약세 우위",
+   "callVol": 944,
+   "putVol": 1386,
+   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
    "status": "ok",
    "stale": false,
    "sector": "금융",
    "spark": [
-    36,
     34,
     30,
     32,
@@ -3594,26 +3593,26 @@
     9,
     7,
     20,
-    16
+    16,
+    48
    ],
-   "scoreChg": -4
+   "scoreChg": 32
   },
   {
    "ticker": "COF",
    "name": "캐피털원",
    "price": NaN,
    "chg": NaN,
-   "score": 4,
-   "label": "매우 약세",
+   "score": 37,
+   "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 1324,
-   "putVol": 4825,
-   "ratioText": "하락 베팅이 상승의 3.6배 — 평소보다 뚜렷한 약세",
+   "callVol": 5386,
+   "putVol": 5965,
+   "ratioText": "하락 베팅이 상승의 1.1배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "금융",
    "spark": [
-    2,
     14,
     40,
     3,
@@ -3622,9 +3621,10 @@
     3,
     0,
     2,
-    4
+    4,
+    37
    ],
-   "scoreChg": 2
+   "scoreChg": 33
   },
   {
    "ticker": "MET",
@@ -3640,45 +3640,25 @@
    "name": "푸르덴셜",
    "price": NaN,
    "chg": NaN,
-   "score": 22,
-   "label": "약세",
-   "scoreMode": "percentile",
-   "callVol": 601,
-   "putVol": 438,
-   "ratioText": "하락 베팅이 상승의 0.7배 — 약세 우위",
-   "status": "ok",
+   "status": "insufficient",
    "stale": false,
-   "sector": "금융",
-   "spark": [
-    49,
-    29,
-    66,
-    59,
-    64,
-    56,
-    62,
-    62,
-    68,
-    22
-   ],
-   "scoreChg": -46
+   "sector": "금융"
   },
   {
    "ticker": "AIG",
    "name": "AIG",
    "price": NaN,
    "chg": NaN,
-   "score": 85,
+   "score": 98,
    "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 1821,
-   "putVol": 712,
-   "ratioText": "상승 베팅이 하락의 2.6배 — 강세 우위",
+   "callVol": 1647,
+   "putVol": 290,
+   "ratioText": "상승 베팅이 하락의 5.7배 — 평소보다 훨씬 강세",
    "status": "ok",
    "stale": false,
    "sector": "금융",
    "spark": [
-    93,
     95,
     95,
     92,
@@ -3687,26 +3667,26 @@
     90,
     90,
     91,
-    85
+    85,
+    98
    ],
-   "scoreChg": -6
+   "scoreChg": 13
   },
   {
    "ticker": "SPGI",
    "name": "S&P글로벌",
    "price": NaN,
    "chg": NaN,
-   "score": 39,
-   "label": "약세",
+   "score": 40,
+   "label": "중립",
    "scoreMode": "percentile",
-   "callVol": 607,
-   "putVol": 840,
-   "ratioText": "하락 베팅이 상승의 1.4배 — 약세 우위",
+   "callVol": 528,
+   "putVol": 729,
+   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
    "status": "ok",
    "stale": false,
    "sector": "금융",
    "spark": [
-    96,
     88,
     78,
     67,
@@ -3715,26 +3695,26 @@
     36,
     57,
     42,
-    39
+    39,
+    40
    ],
-   "scoreChg": -3
+   "scoreChg": 1
   },
   {
    "ticker": "ICE",
    "name": "인터콘티넨탈익스체인지",
    "price": NaN,
    "chg": NaN,
-   "score": 48,
-   "label": "중립",
+   "score": 84,
+   "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 1271,
-   "putVol": 958,
-   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+   "callVol": 887,
+   "putVol": 264,
+   "ratioText": "상승 베팅이 하락의 3.4배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "금융",
    "spark": [
-    79,
     92,
     87,
     99,
@@ -3743,26 +3723,26 @@
     91,
     71,
     34,
-    48
+    48,
+    84
    ],
-   "scoreChg": 14
+   "scoreChg": 36
   },
   {
    "ticker": "CME",
    "name": "CME그룹",
    "price": NaN,
    "chg": NaN,
-   "score": 47,
-   "label": "중립",
+   "score": 69,
+   "label": "강세",
    "scoreMode": "percentile",
-   "callVol": 1549,
-   "putVol": 1377,
-   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+   "callVol": 1032,
+   "putVol": 627,
+   "ratioText": "상승 베팅이 하락의 1.6배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "금융",
    "spark": [
-    95,
     80,
     87,
     64,
@@ -3771,26 +3751,26 @@
     70,
     68,
     78,
-    47
+    47,
+    69
    ],
-   "scoreChg": -31
+   "scoreChg": 22
   },
   {
    "ticker": "PGR",
    "name": "프로그레시브",
    "price": NaN,
    "chg": NaN,
-   "score": 74,
-   "label": "강세",
+   "score": 95,
+   "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 1144,
-   "putVol": 774,
-   "ratioText": "상승 베팅이 하락의 1.5배 — 강세 우위",
+   "callVol": 1907,
+   "putVol": 729,
+   "ratioText": "상승 베팅이 하락의 2.6배 — 평소보다 훨씬 강세",
    "status": "ok",
    "stale": false,
    "sector": "금융",
    "spark": [
-    61,
     98,
     40,
     56,
@@ -3799,26 +3779,26 @@
     96,
     91,
     42,
-    74
+    74,
+    95
    ],
-   "scoreChg": 32
+   "scoreChg": 21
   },
   {
    "ticker": "BMY",
    "name": "브리스톨마이어스",
    "price": NaN,
    "chg": NaN,
-   "score": 100,
-   "label": "매우 강세",
+   "score": 59,
+   "label": "중립",
    "scoreMode": "percentile",
-   "callVol": 59741,
-   "putVol": 8225,
-   "ratioText": "상승 베팅이 하락의 7.3배 — 평소보다 훨씬 강세",
+   "callVol": 13961,
+   "putVol": 10585,
+   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
    "status": "ok",
    "stale": false,
    "sector": "헬스케어",
    "spark": [
-    0,
     8,
     23,
     17,
@@ -3827,26 +3807,26 @@
     22,
     56,
     45,
-    100
+    100,
+    59
    ],
-   "scoreChg": 55
+   "scoreChg": -41
   },
   {
    "ticker": "CI",
    "name": "시그나",
    "price": NaN,
    "chg": NaN,
-   "score": 30,
-   "label": "약세",
+   "score": 41,
+   "label": "중립",
    "scoreMode": "percentile",
-   "callVol": 2107,
-   "putVol": 2499,
-   "ratioText": "하락 베팅이 상승의 1.2배 — 약세 우위",
+   "callVol": 1986,
+   "putVol": 2066,
+   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
    "status": "ok",
    "stale": false,
    "sector": "헬스케어",
    "spark": [
-    90,
     63,
     82,
     74,
@@ -3855,26 +3835,26 @@
     79,
     70,
     72,
-    30
+    30,
+    41
    ],
-   "scoreChg": -42
+   "scoreChg": 11
   },
   {
    "ticker": "HUM",
    "name": "휴마나",
    "price": NaN,
    "chg": NaN,
-   "score": 93,
+   "score": 92,
    "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 6101,
-   "putVol": 2577,
-   "ratioText": "상승 베팅이 하락의 2.4배 — 평소보다 훨씬 강세",
+   "callVol": 6298,
+   "putVol": 2772,
+   "ratioText": "상승 베팅이 하락의 2.3배 — 평소보다 훨씬 강세",
    "status": "ok",
    "stale": false,
    "sector": "헬스케어",
    "spark": [
-    68,
     81,
     44,
     44,
@@ -3883,26 +3863,26 @@
     98,
     96,
     95,
-    93
+    93,
+    92
    ],
-   "scoreChg": -2
+   "scoreChg": -1
   },
   {
    "ticker": "ELV",
    "name": "엘레반스",
    "price": NaN,
    "chg": NaN,
-   "score": 85,
-   "label": "매우 강세",
+   "score": 64,
+   "label": "강세",
    "scoreMode": "percentile",
-   "callVol": 1140,
-   "putVol": 278,
-   "ratioText": "상승 베팅이 하락의 4.1배 — 강세 우위",
+   "callVol": 797,
+   "putVol": 274,
+   "ratioText": "상승 베팅이 하락의 2.9배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "헬스케어",
    "spark": [
-    22,
     72,
     92,
     70,
@@ -3911,26 +3891,26 @@
     72,
     67,
     63,
-    85
+    85,
+    64
    ],
-   "scoreChg": 22
+   "scoreChg": -21
   },
   {
    "ticker": "ISRG",
    "name": "인튜이티브서지컬",
    "price": NaN,
    "chg": NaN,
-   "score": 52,
-   "label": "중립",
+   "score": 91,
+   "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 2945,
-   "putVol": 2937,
-   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+   "callVol": 6659,
+   "putVol": 3987,
+   "ratioText": "상승 베팅이 하락의 1.7배 — 평소보다 훨씬 강세",
    "status": "ok",
    "stale": false,
    "sector": "헬스케어",
    "spark": [
-    39,
     3,
     65,
     25,
@@ -3939,9 +3919,10 @@
     48,
     42,
     52,
-    52
+    52,
+    91
    ],
-   "scoreChg": 0
+   "scoreChg": 39
   },
   {
    "ticker": "MDT",
@@ -3951,14 +3932,13 @@
    "score": 93,
    "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 6535,
-   "putVol": 1255,
-   "ratioText": "상승 베팅이 하락의 5.2배 — 평소보다 훨씬 강세",
+   "callVol": 6266,
+   "putVol": 1150,
+   "ratioText": "상승 베팅이 하락의 5.4배 — 평소보다 훨씬 강세",
    "status": "ok",
    "stale": false,
    "sector": "헬스케어",
    "spark": [
-    72,
     90,
     45,
     98,
@@ -3967,26 +3947,26 @@
     88,
     70,
     82,
+    93,
     93
    ],
-   "scoreChg": 11
+   "scoreChg": 0
   },
   {
    "ticker": "SYK",
    "name": "스트라이커",
    "price": NaN,
    "chg": NaN,
-   "score": 21,
+   "score": 23,
    "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 1010,
-   "putVol": 1627,
-   "ratioText": "하락 베팅이 상승의 1.6배 — 약세 우위",
+   "callVol": 461,
+   "putVol": 668,
+   "ratioText": "하락 베팅이 상승의 1.4배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "헬스케어",
    "spark": [
-    17,
     4,
     79,
     36,
@@ -3995,26 +3975,26 @@
     13,
     47,
     49,
-    21
+    21,
+    23
    ],
-   "scoreChg": -28
+   "scoreChg": 2
   },
   {
    "ticker": "BSX",
    "name": "보스턴사이언티픽",
    "price": NaN,
    "chg": NaN,
-   "score": 32,
-   "label": "약세",
+   "score": 98,
+   "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 2468,
-   "putVol": 5329,
-   "ratioText": "하락 베팅이 상승의 2.2배 — 약세 우위",
+   "callVol": 13300,
+   "putVol": 2817,
+   "ratioText": "상승 베팅이 하락의 4.7배 — 평소보다 훨씬 강세",
    "status": "ok",
    "stale": false,
    "sector": "헬스케어",
    "spark": [
-    23,
     61,
     57,
     85,
@@ -4023,26 +4003,26 @@
     48,
     48,
     36,
-    32
+    32,
+    98
    ],
-   "scoreChg": -4
+   "scoreChg": 66
   },
   {
    "ticker": "DHR",
    "name": "다나허",
    "price": NaN,
    "chg": NaN,
-   "score": 3,
+   "score": 18,
    "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 766,
-   "putVol": 2728,
-   "ratioText": "하락 베팅이 상승의 3.6배 — 평소보다 뚜렷한 약세",
+   "callVol": 1455,
+   "putVol": 2336,
+   "ratioText": "하락 베팅이 상승의 1.6배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "헬스케어",
    "spark": [
-    5,
     15,
     86,
     52,
@@ -4051,26 +4031,26 @@
     92,
     12,
     18,
-    3
+    3,
+    18
    ],
-   "scoreChg": -15
+   "scoreChg": 15
   },
   {
    "ticker": "REGN",
    "name": "리제네론",
    "price": NaN,
    "chg": NaN,
-   "score": 63,
-   "label": "강세",
+   "score": 33,
+   "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 1549,
-   "putVol": 1361,
-   "ratioText": "상승 베팅이 하락의 1.1배 — 강세 우위",
+   "callVol": 960,
+   "putVol": 1152,
+   "ratioText": "하락 베팅이 상승의 1.2배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "헬스케어",
    "spark": [
-    29,
     12,
     15,
     7,
@@ -4079,26 +4059,26 @@
     10,
     9,
     18,
-    63
+    63,
+    33
    ],
-   "scoreChg": 45
+   "scoreChg": -30
   },
   {
    "ticker": "BIIB",
    "name": "바이오젠",
    "price": NaN,
    "chg": NaN,
-   "score": 85,
-   "label": "매우 강세",
+   "score": 66,
+   "label": "강세",
    "scoreMode": "percentile",
-   "callVol": 1473,
-   "putVol": 731,
-   "ratioText": "상승 베팅이 하락의 2.0배 — 강세 우위",
+   "callVol": 661,
+   "putVol": 487,
+   "ratioText": "상승 베팅이 하락의 1.4배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "바이오",
    "spark": [
-    42,
     51,
     53,
     45,
@@ -4107,26 +4087,26 @@
     74,
     55,
     91,
-    85
+    85,
+    66
    ],
-   "scoreChg": -6
+   "scoreChg": -19
   },
   {
    "ticker": "TJX",
    "name": "TJX",
    "price": NaN,
    "chg": NaN,
-   "score": 52,
-   "label": "중립",
+   "score": 86,
+   "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 1561,
-   "putVol": 1515,
-   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+   "callVol": 1392,
+   "putVol": 670,
+   "ratioText": "상승 베팅이 하락의 2.1배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "소비유통",
    "spark": [
-    89,
     96,
     91,
     83,
@@ -4135,26 +4115,26 @@
     96,
     97,
     90,
-    52
+    52,
+    86
    ],
-   "scoreChg": -38
+   "scoreChg": 34
   },
   {
    "ticker": "ROST",
    "name": "로스스토어스",
    "price": NaN,
    "chg": NaN,
-   "score": 24,
-   "label": "약세",
+   "score": 77,
+   "label": "강세",
    "scoreMode": "percentile",
-   "callVol": 1626,
-   "putVol": 4920,
-   "ratioText": "하락 베팅이 상승의 3.0배 — 약세 우위",
+   "callVol": 1097,
+   "putVol": 941,
+   "ratioText": "상승 베팅이 하락의 1.2배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "소비유통",
    "spark": [
-    35,
     81,
     57,
     82,
@@ -4163,26 +4143,26 @@
     100,
     79,
     68,
-    24
+    24,
+    77
    ],
-   "scoreChg": -44
+   "scoreChg": 53
   },
   {
    "ticker": "DG",
    "name": "달러제너럴",
    "price": NaN,
    "chg": NaN,
-   "score": 20,
+   "score": 34,
    "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 1223,
-   "putVol": 1448,
-   "ratioText": "하락 베팅이 상승의 1.2배 — 약세 우위",
+   "callVol": 884,
+   "putVol": 836,
+   "ratioText": "하락 베팅이 상승의 0.9배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "소비유통",
    "spark": [
-    33,
     37,
     28,
     25,
@@ -4191,26 +4171,26 @@
     3,
     62,
     32,
-    20
+    20,
+    34
    ],
-   "scoreChg": -12
+   "scoreChg": 14
   },
   {
    "ticker": "DLTR",
    "name": "달러트리",
    "price": NaN,
    "chg": NaN,
-   "score": 63,
+   "score": 60,
    "label": "강세",
    "scoreMode": "percentile",
-   "callVol": 2070,
-   "putVol": 1484,
+   "callVol": 1329,
+   "putVol": 979,
    "ratioText": "상승 베팅이 하락의 1.4배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "소비유통",
    "spark": [
-    86,
     74,
     62,
     78,
@@ -4219,26 +4199,26 @@
     7,
     98,
     60,
-    63
+    63,
+    60
    ],
-   "scoreChg": 3
+   "scoreChg": -3
   },
   {
    "ticker": "ULTA",
    "name": "울타뷰티",
    "price": NaN,
    "chg": NaN,
-   "score": 15,
+   "score": 6,
    "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 1141,
-   "putVol": 2082,
-   "ratioText": "하락 베팅이 상승의 1.8배 — 약세 우위",
+   "callVol": 760,
+   "putVol": 1685,
+   "ratioText": "하락 베팅이 상승의 2.2배 — 평소보다 뚜렷한 약세",
    "status": "ok",
    "stale": false,
    "sector": "소비유통",
    "spark": [
-    37,
     5,
     2,
     9,
@@ -4247,26 +4227,26 @@
     27,
     38,
     34,
-    15
+    15,
+    6
    ],
-   "scoreChg": -19
+   "scoreChg": -9
   },
   {
    "ticker": "EBAY",
    "name": "이베이",
    "price": NaN,
    "chg": NaN,
-   "score": 12,
-   "label": "매우 약세",
+   "score": 39,
+   "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 1944,
-   "putVol": 7481,
-   "ratioText": "하락 베팅이 상승의 3.8배 — 약세 우위",
+   "callVol": 1709,
+   "putVol": 2297,
+   "ratioText": "하락 베팅이 상승의 1.3배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "소비유통",
    "spark": [
-    14,
     19,
     44,
     43,
@@ -4275,26 +4255,26 @@
     65,
     42,
     30,
-    12
+    12,
+    39
    ],
-   "scoreChg": -18
+   "scoreChg": 27
   },
   {
    "ticker": "CHWY",
    "name": "츄이",
    "price": NaN,
    "chg": NaN,
-   "score": 22,
-   "label": "약세",
+   "score": 79,
+   "label": "강세",
    "scoreMode": "percentile",
-   "callVol": 3350,
-   "putVol": 3531,
-   "ratioText": "하락 베팅이 상승의 1.1배 — 약세 우위",
+   "callVol": 3770,
+   "putVol": 1727,
+   "ratioText": "상승 베팅이 하락의 2.2배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "소비유통",
    "spark": [
-    4,
     11,
     48,
     13,
@@ -4303,26 +4283,26 @@
     12,
     49,
     30,
-    22
+    22,
+    79
    ],
-   "scoreChg": -8
+   "scoreChg": 57
   },
   {
    "ticker": "LULU",
    "name": "룰루레몬",
    "price": NaN,
    "chg": NaN,
-   "score": 47,
+   "score": 43,
    "label": "중립",
    "scoreMode": "percentile",
-   "callVol": 8799,
-   "putVol": 8133,
+   "callVol": 6077,
+   "putVol": 5866,
    "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
    "status": "ok",
    "stale": false,
    "sector": "소비유통",
    "spark": [
-    2,
     40,
     60,
     75,
@@ -4331,26 +4311,26 @@
     22,
     73,
     69,
-    47
+    47,
+    43
    ],
-   "scoreChg": -22
+   "scoreChg": -4
   },
   {
    "ticker": "MDLZ",
    "name": "몬델리즈",
    "price": NaN,
    "chg": NaN,
-   "score": 100,
+   "score": 97,
    "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 5107,
-   "putVol": 643,
-   "ratioText": "상승 베팅이 하락의 7.9배 — 평소보다 훨씬 강세",
+   "callVol": 3207,
+   "putVol": 541,
+   "ratioText": "상승 베팅이 하락의 5.9배 — 평소보다 훨씬 강세",
    "status": "ok",
    "stale": false,
    "sector": "음식료",
    "spark": [
-    50,
     36,
     57,
     34,
@@ -4359,26 +4339,26 @@
     52,
     68,
     50,
-    100
+    100,
+    97
    ],
-   "scoreChg": 50
+   "scoreChg": -3
   },
   {
    "ticker": "MO",
    "name": "알트리아",
    "price": NaN,
    "chg": NaN,
-   "score": 88,
+   "score": 95,
    "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 16169,
-   "putVol": 4514,
-   "ratioText": "상승 베팅이 하락의 3.6배 — 강세 우위",
+   "callVol": 12687,
+   "putVol": 2351,
+   "ratioText": "상승 베팅이 하락의 5.4배 — 평소보다 훨씬 강세",
    "status": "ok",
    "stale": false,
    "sector": "음식료",
    "spark": [
-    64,
     53,
     18,
     79,
@@ -4387,26 +4367,26 @@
     100,
     92,
     98,
-    88
+    88,
+    95
    ],
-   "scoreChg": -10
+   "scoreChg": 7
   },
   {
    "ticker": "PM",
    "name": "필립모리스",
    "price": NaN,
    "chg": NaN,
-   "score": 97,
+   "score": 98,
    "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 16897,
-   "putVol": 1792,
-   "ratioText": "상승 베팅이 하락의 9.4배 — 평소보다 훨씬 강세",
+   "callVol": 16623,
+   "putVol": 1506,
+   "ratioText": "상승 베팅이 하락의 11.0배 — 평소보다 훨씬 강세",
    "status": "ok",
    "stale": false,
    "sector": "음식료",
    "spark": [
-    79,
     84,
     87,
     44,
@@ -4415,26 +4395,26 @@
     99,
     97,
     98,
-    97
+    97,
+    98
    ],
-   "scoreChg": -1
+   "scoreChg": 1
   },
   {
    "ticker": "KHC",
    "name": "크래프트하인즈",
    "price": NaN,
    "chg": NaN,
-   "score": 79,
-   "label": "강세",
+   "score": 18,
+   "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 47827,
-   "putVol": 3413,
-   "ratioText": "상승 베팅이 하락의 14.0배 — 강세 우위",
+   "callVol": 4323,
+   "putVol": 3159,
+   "ratioText": "하락 베팅이 상승의 0.7배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "음식료",
    "spark": [
-    84,
     35,
     28,
     39,
@@ -4443,26 +4423,26 @@
     50,
     26,
     81,
-    79
+    79,
+    18
    ],
-   "scoreChg": -2
+   "scoreChg": -61
   },
   {
    "ticker": "KDP",
    "name": "큐리그닥터페퍼",
    "price": NaN,
    "chg": NaN,
-   "score": 40,
+   "score": 57,
    "label": "중립",
    "scoreMode": "percentile",
-   "callVol": 1670,
-   "putVol": 1384,
+   "callVol": 3737,
+   "putVol": 1318,
    "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
    "status": "ok",
    "stale": false,
    "sector": "음식료",
    "spark": [
-    14,
     14,
     34,
     22,
@@ -4471,26 +4451,26 @@
     3,
     3,
     4,
-    40
+    40,
+    57
    ],
-   "scoreChg": 36
+   "scoreChg": 17
   },
   {
    "ticker": "STZ",
    "name": "컨스텔레이션브랜즈",
    "price": NaN,
    "chg": NaN,
-   "score": 25,
+   "score": 36,
    "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 1036,
-   "putVol": 1465,
-   "ratioText": "하락 베팅이 상승의 1.4배 — 약세 우위",
+   "callVol": 1403,
+   "putVol": 1746,
+   "ratioText": "하락 베팅이 상승의 1.2배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "음식료",
    "spark": [
-    10,
     24,
     11,
     21,
@@ -4499,9 +4479,10 @@
     40,
     66,
     21,
-    25
+    25,
+    36
    ],
-   "scoreChg": 4
+   "scoreChg": 11
   },
   {
    "ticker": "TM",
@@ -4517,17 +4498,16 @@
    "name": "필립스66",
    "price": NaN,
    "chg": NaN,
-   "score": 57,
+   "score": 49,
    "label": "중립",
    "scoreMode": "percentile",
-   "callVol": 4499,
-   "putVol": 1263,
+   "callVol": 4232,
+   "putVol": 1632,
    "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
    "status": "ok",
    "stale": false,
    "sector": "에너지",
    "spark": [
-    68,
     60,
     57,
     58,
@@ -4536,26 +4516,26 @@
     57,
     59,
     61,
-    57
+    57,
+    49
    ],
-   "scoreChg": -4
+   "scoreChg": -8
   },
   {
    "ticker": "MPC",
    "name": "마라톤페트롤리엄",
    "price": NaN,
    "chg": NaN,
-   "score": 38,
-   "label": "약세",
+   "score": 58,
+   "label": "중립",
    "scoreMode": "percentile",
-   "callVol": 1035,
-   "putVol": 1145,
-   "ratioText": "하락 베팅이 상승의 1.1배 — 약세 우위",
+   "callVol": 1470,
+   "putVol": 1278,
+   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
    "status": "ok",
    "stale": false,
    "sector": "에너지",
    "spark": [
-    5,
     9,
     50,
     16,
@@ -4564,26 +4544,26 @@
     9,
     88,
     76,
-    38
+    38,
+    58
    ],
-   "scoreChg": -38
+   "scoreChg": 20
   },
   {
    "ticker": "VLO",
    "name": "발레로",
    "price": NaN,
    "chg": NaN,
-   "score": 69,
+   "score": 62,
    "label": "강세",
    "scoreMode": "percentile",
-   "callVol": 3885,
-   "putVol": 2076,
-   "ratioText": "상승 베팅이 하락의 1.9배 — 강세 우위",
+   "callVol": 3371,
+   "putVol": 2138,
+   "ratioText": "상승 베팅이 하락의 1.6배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "에너지",
    "spark": [
-    88,
     56,
     64,
     78,
@@ -4592,26 +4572,26 @@
     84,
     60,
     72,
-    69
+    69,
+    62
    ],
-   "scoreChg": -3
+   "scoreChg": -7
   },
   {
    "ticker": "KMI",
    "name": "킨더모건",
    "price": NaN,
    "chg": NaN,
-   "score": 1,
+   "score": 15,
    "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 1450,
-   "putVol": 5260,
-   "ratioText": "하락 베팅이 상승의 3.6배 — 평소보다 뚜렷한 약세",
+   "callVol": 3221,
+   "putVol": 4131,
+   "ratioText": "하락 베팅이 상승의 1.3배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "에너지",
    "spark": [
-    54,
     98,
     78,
     3,
@@ -4620,26 +4600,26 @@
     12,
     18,
     39,
-    1
+    1,
+    15
    ],
-   "scoreChg": -38
+   "scoreChg": 14
   },
   {
    "ticker": "WMB",
    "name": "윌리엄스",
    "price": NaN,
    "chg": NaN,
-   "score": 18,
-   "label": "매우 약세",
+   "score": 27,
+   "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 1508,
-   "putVol": 3107,
-   "ratioText": "하락 베팅이 상승의 2.1배 — 약세 우위",
+   "callVol": 1963,
+   "putVol": 3197,
+   "ratioText": "하락 베팅이 상승의 1.6배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "에너지",
    "spark": [
-    38,
     38,
     68,
     26,
@@ -4648,26 +4628,26 @@
     25,
     25,
     22,
-    18
+    18,
+    27
    ],
-   "scoreChg": -4
+   "scoreChg": 9
   },
   {
    "ticker": "ENPH",
    "name": "엔페이즈",
    "price": NaN,
    "chg": NaN,
-   "score": 98,
+   "score": 95,
    "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 11026,
-   "putVol": 2668,
-   "ratioText": "상승 베팅이 하락의 4.1배 — 평소보다 훨씬 강세",
+   "callVol": 7161,
+   "putVol": 1951,
+   "ratioText": "상승 베팅이 하락의 3.7배 — 평소보다 훨씬 강세",
    "status": "ok",
    "stale": false,
    "sector": "에너지",
    "spark": [
-    53,
     72,
     91,
     31,
@@ -4676,26 +4656,26 @@
     62,
     94,
     83,
-    98
+    98,
+    95
    ],
-   "scoreChg": 15
+   "scoreChg": -3
   },
   {
    "ticker": "FSLR",
    "name": "퍼스트솔라",
    "price": NaN,
    "chg": NaN,
-   "score": 5,
+   "score": 1,
    "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 8045,
-   "putVol": 9581,
-   "ratioText": "하락 베팅이 상승의 1.2배 — 평소보다 뚜렷한 약세",
+   "callVol": 7647,
+   "putVol": 12752,
+   "ratioText": "하락 베팅이 상승의 1.7배 — 평소보다 뚜렷한 약세",
    "status": "ok",
    "stale": false,
    "sector": "에너지",
    "spark": [
-    5,
     74,
     94,
     75,
@@ -4704,9 +4684,10 @@
     73,
     81,
     63,
-    5
+    5,
+    1
    ],
-   "scoreChg": -58
+   "scoreChg": -4
   },
   {
    "ticker": "MMM",
@@ -4716,14 +4697,13 @@
    "score": 3,
    "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 1438,
-   "putVol": 3783,
+   "callVol": 1476,
+   "putVol": 3877,
    "ratioText": "하락 베팅이 상승의 2.6배 — 평소보다 뚜렷한 약세",
    "status": "ok",
    "stale": false,
    "sector": "산업방산",
    "spark": [
-    12,
     1,
     0,
     1,
@@ -4732,26 +4712,26 @@
     3,
     37,
     72,
+    3,
     3
    ],
-   "scoreChg": -69
+   "scoreChg": 0
   },
   {
    "ticker": "EMR",
    "name": "에머슨",
    "price": NaN,
    "chg": NaN,
-   "score": 83,
-   "label": "매우 강세",
+   "score": 21,
+   "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 1948,
-   "putVol": 302,
-   "ratioText": "상승 베팅이 하락의 6.5배 — 강세 우위",
+   "callVol": 1087,
+   "putVol": 791,
+   "ratioText": "하락 베팅이 상승의 0.7배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "산업방산",
    "spark": [
-    12,
     42,
     70,
     14,
@@ -4760,26 +4740,26 @@
     57,
     41,
     32,
-    83
+    83,
+    21
    ],
-   "scoreChg": 51
+   "scoreChg": -62
   },
   {
    "ticker": "ETN",
    "name": "이튼",
    "price": NaN,
    "chg": NaN,
-   "score": 49,
+   "score": 48,
    "label": "중립",
    "scoreMode": "percentile",
-   "callVol": 1199,
-   "putVol": 1424,
+   "callVol": 1444,
+   "putVol": 1828,
    "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
    "status": "ok",
    "stale": false,
    "sector": "산업방산",
    "spark": [
-    46,
     21,
     48,
     47,
@@ -4788,26 +4768,26 @@
     22,
     28,
     57,
-    49
+    49,
+    48
    ],
-   "scoreChg": -8
+   "scoreChg": -1
   },
   {
    "ticker": "ITW",
    "name": "일리노이툴웍스",
    "price": NaN,
    "chg": NaN,
-   "score": 56,
-   "label": "중립",
+   "score": 62,
+   "label": "강세",
    "scoreMode": "percentile",
-   "callVol": 1349,
-   "putVol": 303,
-   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+   "callVol": 2879,
+   "putVol": 301,
+   "ratioText": "상승 베팅이 하락의 9.6배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "산업방산",
    "spark": [
-    43,
     58,
     12,
     33,
@@ -4816,9 +4796,10 @@
     42,
     51,
     61,
-    56
+    56,
+    62
    ],
-   "scoreChg": -5
+   "scoreChg": 6
   },
   {
    "ticker": "GD",
@@ -4834,17 +4815,16 @@
    "name": "노스럽그러먼",
    "price": NaN,
    "chg": NaN,
-   "score": 4,
+   "score": 16,
    "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 716,
-   "putVol": 2091,
-   "ratioText": "하락 베팅이 상승의 2.9배 — 평소보다 뚜렷한 약세",
+   "callVol": 837,
+   "putVol": 1548,
+   "ratioText": "하락 베팅이 상승의 1.8배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "산업방산",
    "spark": [
-    39,
     5,
     11,
     17,
@@ -4853,26 +4833,26 @@
     8,
     1,
     4,
-    4
+    4,
+    16
    ],
-   "scoreChg": 0
+   "scoreChg": 12
   },
   {
    "ticker": "CSX",
    "name": "CSX",
    "price": NaN,
    "chg": NaN,
-   "score": 12,
-   "label": "매우 약세",
+   "score": 87,
+   "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 1352,
-   "putVol": 1580,
-   "ratioText": "하락 베팅이 상승의 1.2배 — 약세 우위",
+   "callVol": 18352,
+   "putVol": 1991,
+   "ratioText": "상승 베팅이 하락의 9.2배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "산업방산",
    "spark": [
-    66,
     55,
     5,
     8,
@@ -4881,26 +4861,26 @@
     5,
     23,
     3,
-    12
+    12,
+    87
    ],
-   "scoreChg": 9
+   "scoreChg": 75
   },
   {
    "ticker": "FDX",
    "name": "페덱스",
    "price": NaN,
    "chg": NaN,
-   "score": 38,
-   "label": "약세",
+   "score": 17,
+   "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 1156,
-   "putVol": 1392,
-   "ratioText": "하락 베팅이 상승의 1.2배 — 약세 우위",
+   "callVol": 1064,
+   "putVol": 1640,
+   "ratioText": "하락 베팅이 상승의 1.5배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "산업방산",
    "spark": [
-    9,
     3,
     33,
     36,
@@ -4909,26 +4889,26 @@
     17,
     12,
     68,
-    38
+    38,
+    17
    ],
-   "scoreChg": -30
+   "scoreChg": -21
   },
   {
    "ticker": "LUV",
    "name": "사우스웨스트",
    "price": NaN,
    "chg": NaN,
-   "score": 99,
-   "label": "매우 강세",
+   "score": 71,
+   "label": "강세",
    "scoreMode": "percentile",
-   "callVol": 18339,
-   "putVol": 1629,
-   "ratioText": "상승 베팅이 하락의 11.3배 — 평소보다 훨씬 강세",
+   "callVol": 7487,
+   "putVol": 2966,
+   "ratioText": "상승 베팅이 하락의 2.5배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "항공여행",
    "spark": [
-    99,
     96,
     67,
     88,
@@ -4937,26 +4917,26 @@
     96,
     76,
     53,
-    99
+    99,
+    71
    ],
-   "scoreChg": 46
+   "scoreChg": -28
   },
   {
    "ticker": "UAL",
    "name": "유나이티드항공",
    "price": NaN,
    "chg": NaN,
-   "score": 75,
-   "label": "강세",
+   "score": 5,
+   "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 7498,
-   "putVol": 3660,
-   "ratioText": "상승 베팅이 하락의 2.0배 — 강세 우위",
+   "callVol": 6974,
+   "putVol": 10247,
+   "ratioText": "하락 베팅이 상승의 1.5배 — 평소보다 뚜렷한 약세",
    "status": "ok",
    "stale": false,
    "sector": "항공여행",
    "spark": [
-    30,
     43,
     75,
     19,
@@ -4965,26 +4945,26 @@
     76,
     57,
     69,
-    75
+    75,
+    5
    ],
-   "scoreChg": 6
+   "scoreChg": -70
   },
   {
    "ticker": "CCL",
    "name": "카니발",
    "price": NaN,
    "chg": NaN,
-   "score": 22,
-   "label": "약세",
+   "score": 15,
+   "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 7688,
-   "putVol": 10196,
-   "ratioText": "하락 베팅이 상승의 1.3배 — 약세 우위",
+   "callVol": 15348,
+   "putVol": 24816,
+   "ratioText": "하락 베팅이 상승의 1.6배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "항공여행",
    "spark": [
-    39,
     72,
     85,
     56,
@@ -4993,9 +4973,10 @@
     14,
     4,
     22,
-    22
+    22,
+    15
    ],
-   "scoreChg": 0
+   "scoreChg": -7
   },
   {
    "ticker": "RCL",
@@ -5005,14 +4986,13 @@
    "score": 98,
    "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 12151,
-   "putVol": 2203,
-   "ratioText": "상승 베팅이 하락의 5.5배 — 평소보다 훨씬 강세",
+   "callVol": 11711,
+   "putVol": 1818,
+   "ratioText": "상승 베팅이 하락의 6.4배 — 평소보다 훨씬 강세",
    "status": "ok",
    "stale": false,
    "sector": "항공여행",
    "spark": [
-    46,
     61,
     57,
     39,
@@ -5020,6 +5000,7 @@
     100,
     100,
     97,
+    98,
     98,
     98
    ],
@@ -5030,17 +5011,16 @@
    "name": "노르웨이지안크루즈",
    "price": NaN,
    "chg": NaN,
-   "score": 19,
-   "label": "매우 약세",
+   "score": 22,
+   "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 6891,
-   "putVol": 8211,
-   "ratioText": "하락 베팅이 상승의 1.2배 — 약세 우위",
+   "callVol": 5853,
+   "putVol": 6338,
+   "ratioText": "하락 베팅이 상승의 1.1배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "항공여행",
    "spark": [
-    96,
     97,
     78,
     44,
@@ -5049,26 +5029,26 @@
     4,
     5,
     1,
-    19
+    19,
+    22
    ],
-   "scoreChg": 18
+   "scoreChg": 3
   },
   {
    "ticker": "MAR",
    "name": "메리어트",
    "price": NaN,
    "chg": NaN,
-   "score": 48,
-   "label": "중립",
+   "score": 7,
+   "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 898,
-   "putVol": 988,
-   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+   "callVol": 892,
+   "putVol": 2042,
+   "ratioText": "하락 베팅이 상승의 2.3배 — 평소보다 뚜렷한 약세",
    "status": "ok",
    "stale": false,
    "sector": "항공여행",
    "spark": [
-    44,
     17,
     69,
     70,
@@ -5077,26 +5057,26 @@
     68,
     43,
     48,
-    48
+    48,
+    7
    ],
-   "scoreChg": 0
+   "scoreChg": -41
   },
   {
    "ticker": "BKNG",
    "name": "부킹홀딩스",
    "price": NaN,
    "chg": NaN,
-   "score": 6,
+   "score": 18,
    "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 3230,
-   "putVol": 7836,
-   "ratioText": "하락 베팅이 상승의 2.4배 — 평소보다 뚜렷한 약세",
+   "callVol": 4059,
+   "putVol": 6118,
+   "ratioText": "하락 베팅이 상승의 1.5배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "항공여행",
    "spark": [
-    0,
     0,
     0,
     1,
@@ -5105,26 +5085,26 @@
     4,
     5,
     6,
-    6
+    6,
+    18
    ],
-   "scoreChg": 0
+   "scoreChg": 12
   },
   {
    "ticker": "TMUS",
    "name": "T모바일",
    "price": NaN,
    "chg": NaN,
-   "score": 16,
+   "score": 7,
    "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 1606,
-   "putVol": 1991,
-   "ratioText": "하락 베팅이 상승의 1.2배 — 약세 우위",
+   "callVol": 1515,
+   "putVol": 2256,
+   "ratioText": "하락 베팅이 상승의 1.5배 — 평소보다 뚜렷한 약세",
    "status": "ok",
    "stale": false,
    "sector": "통신미디어",
    "spark": [
-    22,
     44,
     69,
     6,
@@ -5133,26 +5113,26 @@
     68,
     11,
     34,
-    16
+    16,
+    7
    ],
-   "scoreChg": -18
+   "scoreChg": -9
   },
   {
    "ticker": "CHTR",
    "name": "차터커뮤니케이션",
    "price": NaN,
    "chg": NaN,
-   "score": 58,
-   "label": "중립",
+   "score": 4,
+   "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 4088,
-   "putVol": 3242,
-   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+   "callVol": 1430,
+   "putVol": 2920,
+   "ratioText": "하락 베팅이 상승의 2.0배 — 평소보다 뚜렷한 약세",
    "status": "ok",
    "stale": false,
    "sector": "통신미디어",
    "spark": [
-    25,
     62,
     45,
     43,
@@ -5161,9 +5141,10 @@
     82,
     63,
     92,
-    58
+    58,
+    4
    ],
-   "scoreChg": -34
+   "scoreChg": -54
   },
   {
    "ticker": "WBD",
@@ -5228,17 +5209,16 @@
    "name": "테이크투",
    "price": NaN,
    "chg": NaN,
-   "score": 68,
-   "label": "강세",
+   "score": 40,
+   "label": "중립",
    "scoreMode": "percentile",
-   "callVol": 3595,
-   "putVol": 2873,
-   "ratioText": "상승 베팅이 하락의 1.3배 — 강세 우위",
+   "callVol": 3727,
+   "putVol": 4743,
+   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
    "status": "ok",
    "stale": false,
    "sector": "통신미디어",
    "spark": [
-    51,
     5,
     16,
     38,
@@ -5247,26 +5227,26 @@
     34,
     45,
     59,
-    68
+    68,
+    40
    ],
-   "scoreChg": 9
+   "scoreChg": -28
   },
   {
    "ticker": "CLSK",
    "name": "클린스파크",
    "price": NaN,
    "chg": NaN,
-   "score": 93,
-   "label": "매우 강세",
+   "score": 2,
+   "label": "매우 약세",
    "scoreMode": "percentile",
-   "callVol": 25995,
-   "putVol": 3842,
-   "ratioText": "상승 베팅이 하락의 6.8배 — 평소보다 훨씬 강세",
+   "callVol": 4483,
+   "putVol": 4273,
+   "ratioText": "하락 베팅이 상승의 1.0배 — 평소보다 뚜렷한 약세",
    "status": "ok",
    "stale": false,
    "sector": "크립토밈",
    "spark": [
-    96,
     89,
     65,
     45,
@@ -5275,26 +5255,26 @@
     66,
     3,
     72,
-    93
+    93,
+    2
    ],
-   "scoreChg": 21
+   "scoreChg": -91
   },
   {
    "ticker": "CVNA",
    "name": "카바나",
    "price": NaN,
    "chg": NaN,
-   "score": 100,
+   "score": 83,
    "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 32131,
-   "putVol": 8946,
-   "ratioText": "상승 베팅이 하락의 3.6배 — 평소보다 훨씬 강세",
+   "callVol": 21410,
+   "putVol": 13048,
+   "ratioText": "상승 베팅이 하락의 1.6배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "크립토밈",
    "spark": [
-    68,
     96,
     91,
     31,
@@ -5303,26 +5283,26 @@
     79,
     18,
     34,
-    100
+    100,
+    83
    ],
-   "scoreChg": 66
+   "scoreChg": -17
   },
   {
    "ticker": "PLD",
    "name": "프로로지스",
    "price": NaN,
    "chg": NaN,
-   "score": 40,
+   "score": 50,
    "label": "중립",
    "scoreMode": "percentile",
-   "callVol": 745,
-   "putVol": 1312,
+   "callVol": 825,
+   "putVol": 1126,
    "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
    "status": "ok",
    "stale": false,
    "sector": "리츠",
    "spark": [
-    56,
     62,
     54,
     80,
@@ -5331,9 +5311,10 @@
     55,
     61,
     35,
-    40
+    40,
+    50
    ],
-   "scoreChg": 5
+   "scoreChg": 10
   },
   {
    "ticker": "AMT",
@@ -5343,14 +5324,13 @@
    "score": 99,
    "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 5764,
-   "putVol": 587,
-   "ratioText": "상승 베팅이 하락의 9.8배 — 평소보다 훨씬 강세",
+   "callVol": 5999,
+   "putVol": 460,
+   "ratioText": "상승 베팅이 하락의 13.0배 — 평소보다 훨씬 강세",
    "status": "ok",
    "stale": false,
    "sector": "리츠",
    "spark": [
-    62,
     61,
     73,
     92,
@@ -5358,6 +5338,7 @@
     73,
     78,
     100,
+    99,
     99,
     99
    ],
@@ -5368,26 +5349,44 @@
    "name": "에퀴닉스",
    "price": NaN,
    "chg": NaN,
-   "status": "insufficient",
+   "score": 52,
+   "label": "중립",
+   "scoreMode": "percentile",
+   "callVol": 759,
+   "putVol": 467,
+   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+   "status": "ok",
    "stale": false,
-   "sector": "리츠"
+   "sector": "리츠",
+   "spark": [
+    47,
+    49,
+    46,
+    41,
+    41,
+    23,
+    51,
+    17,
+    15,
+    52
+   ],
+   "scoreChg": 37
   },
   {
    "ticker": "SPG",
    "name": "사이먼프로퍼티",
    "price": NaN,
    "chg": NaN,
-   "score": 93,
+   "score": 89,
    "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 5898,
-   "putVol": 221,
-   "ratioText": "상승 베팅이 하락의 26.7배 — 평소보다 훨씬 강세",
+   "callVol": 5776,
+   "putVol": 326,
+   "ratioText": "상승 베팅이 하락의 17.7배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "리츠",
    "spark": [
-    94,
     94,
     78,
     58,
@@ -5396,7 +5395,8 @@
     99,
     100,
     97,
-    93
+    93,
+    89
    ],
    "scoreChg": -4
   },
@@ -5405,17 +5405,16 @@
    "name": "리얼티인컴",
    "price": NaN,
    "chg": NaN,
-   "score": 98,
+   "score": 93,
    "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 3580,
-   "putVol": 601,
-   "ratioText": "상승 베팅이 하락의 6.0배 — 평소보다 훨씬 강세",
+   "callVol": 3807,
+   "putVol": 934,
+   "ratioText": "상승 베팅이 하락의 4.1배 — 평소보다 훨씬 강세",
    "status": "ok",
    "stale": false,
    "sector": "리츠",
    "spark": [
-    29,
     98,
     55,
     97,
@@ -5424,26 +5423,26 @@
     58,
     90,
     65,
-    98
+    98,
+    93
    ],
-   "scoreChg": 33
+   "scoreChg": -5
   },
   {
    "ticker": "NEE",
    "name": "넥스트에라에너지",
    "price": NaN,
    "chg": NaN,
-   "score": 52,
+   "score": 54,
    "label": "중립",
    "scoreMode": "percentile",
-   "callVol": 3357,
-   "putVol": 2208,
+   "callVol": 9901,
+   "putVol": 6011,
    "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
    "status": "ok",
    "stale": false,
    "sector": "유틸리티",
    "spark": [
-    37,
     57,
     44,
     23,
@@ -5452,26 +5451,26 @@
     7,
     10,
     69,
-    52
+    52,
+    54
    ],
-   "scoreChg": -17
+   "scoreChg": 2
   },
   {
    "ticker": "DUK",
    "name": "듀크에너지",
    "price": NaN,
    "chg": NaN,
-   "score": 69,
-   "label": "강세",
+   "score": 23,
+   "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 1208,
-   "putVol": 305,
-   "ratioText": "상승 베팅이 하락의 4.0배 — 강세 우위",
+   "callVol": 683,
+   "putVol": 577,
+   "ratioText": "하락 베팅이 상승의 0.8배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "유틸리티",
    "spark": [
-    38,
     43,
     95,
     92,
@@ -5480,26 +5479,26 @@
     85,
     100,
     92,
-    69
+    69,
+    23
    ],
-   "scoreChg": -23
+   "scoreChg": -46
   },
   {
    "ticker": "SO",
    "name": "서던컴퍼니",
    "price": NaN,
    "chg": NaN,
-   "score": 30,
-   "label": "약세",
+   "score": 69,
+   "label": "강세",
    "scoreMode": "percentile",
-   "callVol": 968,
-   "putVol": 454,
-   "ratioText": "하락 베팅이 상승의 0.5배 — 약세 우위",
+   "callVol": 1243,
+   "putVol": 362,
+   "ratioText": "상승 베팅이 하락의 3.4배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "유틸리티",
    "spark": [
-    32,
     86,
     73,
     23,
@@ -5508,26 +5507,26 @@
     68,
     24,
     18,
-    30
+    30,
+    69
    ],
-   "scoreChg": 12
+   "scoreChg": 39
   },
   {
    "ticker": "D",
    "name": "도미니언에너지",
    "price": NaN,
    "chg": NaN,
-   "score": 64,
-   "label": "강세",
+   "score": 55,
+   "label": "중립",
    "scoreMode": "percentile",
-   "callVol": 1588,
-   "putVol": 300,
-   "ratioText": "상승 베팅이 하락의 5.3배 — 강세 우위",
+   "callVol": 1408,
+   "putVol": 337,
+   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
    "status": "ok",
    "stale": false,
    "sector": "유틸리티",
    "spark": [
-    78,
     77,
     94,
     82,
@@ -5536,26 +5535,26 @@
     92,
     85,
     85,
-    64
+    64,
+    55
    ],
-   "scoreChg": -21
+   "scoreChg": -9
   },
   {
    "ticker": "LIN",
    "name": "린데",
    "price": NaN,
    "chg": NaN,
-   "score": 27,
-   "label": "약세",
+   "score": 70,
+   "label": "강세",
    "scoreMode": "percentile",
-   "callVol": 700,
-   "putVol": 843,
-   "ratioText": "하락 베팅이 상승의 1.2배 — 약세 우위",
+   "callVol": 958,
+   "putVol": 622,
+   "ratioText": "상승 베팅이 하락의 1.5배 — 강세 우위",
    "status": "ok",
    "stale": false,
    "sector": "소재",
    "spark": [
-    20,
     56,
     17,
     73,
@@ -5564,26 +5563,26 @@
     43,
     49,
     35,
-    27
+    27,
+    70
    ],
-   "scoreChg": -8
+   "scoreChg": 43
   },
   {
    "ticker": "FCX",
    "name": "프리포트맥모란",
    "price": NaN,
    "chg": NaN,
-   "score": 56,
-   "label": "중립",
+   "score": 98,
+   "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 17567,
-   "putVol": 11321,
-   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
+   "callVol": 79469,
+   "putVol": 20084,
+   "ratioText": "상승 베팅이 하락의 4.0배 — 평소보다 훨씬 강세",
    "status": "ok",
    "stale": false,
    "sector": "소재",
    "spark": [
-    0,
     33,
     78,
     31,
@@ -5592,26 +5591,26 @@
     1,
     32,
     4,
-    56
+    56,
+    98
    ],
-   "scoreChg": 52
+   "scoreChg": 42
   },
   {
    "ticker": "NEM",
    "name": "뉴몬트",
    "price": NaN,
    "chg": NaN,
-   "score": 32,
-   "label": "약세",
+   "score": 50,
+   "label": "중립",
    "scoreMode": "percentile",
-   "callVol": 4796,
-   "putVol": 3549,
-   "ratioText": "하락 베팅이 상승의 0.7배 — 약세 우위",
+   "callVol": 4449,
+   "putVol": 2843,
+   "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
    "status": "ok",
    "stale": false,
    "sector": "소재",
    "spark": [
-    73,
     22,
     30,
     2,
@@ -5620,26 +5619,26 @@
     3,
     17,
     34,
-    32
+    32,
+    50
    ],
-   "scoreChg": -2
+   "scoreChg": 18
   },
   {
    "ticker": "NUE",
    "name": "뉴코어",
    "price": NaN,
    "chg": NaN,
-   "score": 100,
+   "score": 99,
    "label": "매우 강세",
    "scoreMode": "percentile",
-   "callVol": 12118,
-   "putVol": 947,
-   "ratioText": "상승 베팅이 하락의 12.8배 — 평소보다 훨씬 강세",
+   "callVol": 4547,
+   "putVol": 759,
+   "ratioText": "상승 베팅이 하락의 6.0배 — 평소보다 훨씬 강세",
    "status": "ok",
    "stale": false,
    "sector": "소재",
    "spark": [
-    2,
     22,
     42,
     53,
@@ -5648,26 +5647,26 @@
     64,
     13,
     62,
-    100
+    100,
+    99
    ],
-   "scoreChg": 38
+   "scoreChg": -1
   },
   {
    "ticker": "DOW",
    "name": "다우",
    "price": NaN,
    "chg": NaN,
-   "score": 33,
+   "score": 23,
    "label": "약세",
    "scoreMode": "percentile",
-   "callVol": 2579,
-   "putVol": 2042,
-   "ratioText": "하락 베팅이 상승의 0.8배 — 약세 우위",
+   "callVol": 2577,
+   "putVol": 2749,
+   "ratioText": "하락 베팅이 상승의 1.1배 — 약세 우위",
    "status": "ok",
    "stale": false,
    "sector": "소재",
    "spark": [
-    18,
     95,
     59,
     75,
@@ -5676,9 +5675,10 @@
     35,
     39,
     56,
-    33
+    33,
+    23
    ],
-   "scoreChg": -23
+   "scoreChg": -10
   }
  ]
 }
