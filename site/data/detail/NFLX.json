@@ -1,55 +1,50 @@
 {
  "ticker": "NFLX",
  "name": "넷플릭스",
- "price": NaN,
- "dataAsOf": "2027-01-01",
- "score": 36,
+ "price": 62.34,
+ "dataAsOf": "2027-01-02",
+ "score": 37,
  "label": "약세",
  "ratioText": "하락 베팅이 상승의 0.6배 — 약세 우위",
  "buckets": [
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 51.7,
+   "callOi": 5040,
+   "putOi": 158169
   },
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 55.2,
+   "callOi": 2450,
+   "putOi": 44697
   },
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 58.8,
+   "callOi": 37995,
+   "putOi": 89540
   },
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 62.3,
+   "callOi": 58405,
+   "putOi": 58625
   },
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 65.9,
+   "callOi": 95688,
+   "putOi": 79669
   },
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 69.5,
+   "callOi": 81304,
+   "putOi": 54596
   },
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 73.0,
+   "callOi": 30637,
+   "putOi": 7011
   }
  ],
  "maxPain": 60.0,
  "trend": [
-  {
-   "date": "2026-11-21",
-   "score": 19,
-   "price": NaN
-  },
   {
    "date": "2026-11-24",
    "score": 67,
@@ -194,6 +189,11 @@
    "date": "2027-01-01",
    "score": 36,
    "price": NaN
+  },
+  {
+   "date": "2027-01-02",
+   "score": 37,
+   "price": 62.34
   }
  ]
 }

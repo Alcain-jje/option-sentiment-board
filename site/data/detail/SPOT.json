@@ -1,55 +1,50 @@
 {
  "ticker": "SPOT",
  "name": "스포티파이",
- "price": NaN,
- "dataAsOf": "2027-01-01",
- "score": 39,
- "label": "약세",
- "ratioText": "하락 베팅이 상승의 1.0배 — 약세 우위",
+ "price": 624.02,
+ "dataAsOf": "2027-01-02",
+ "score": 40,
+ "label": "중립",
+ "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 517.0,
+   "callOi": 1128,
+   "putOi": 2007
   },
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 552.7,
+   "callOi": 1310,
+   "putOi": 3002
   },
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 588.4,
+   "callOi": 1613,
+   "putOi": 1802
   },
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 624.0,
+   "callOi": 2772,
+   "putOi": 840
   },
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 659.7,
+   "callOi": 2498,
+   "putOi": 318
   },
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 695.3,
+   "callOi": 2092,
+   "putOi": 97
   },
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 731.0,
+   "callOi": 626,
+   "putOi": 48
   }
  ],
  "maxPain": 570.0,
  "trend": [
-  {
-   "date": "2026-11-21",
-   "score": 34,
-   "price": NaN
-  },
   {
    "date": "2026-11-24",
    "score": 91,
@@ -194,6 +189,11 @@
    "date": "2027-01-01",
    "score": 39,
    "price": NaN
+  },
+  {
+   "date": "2027-01-02",
+   "score": 40,
+   "price": 624.02
   }
  ]
 }

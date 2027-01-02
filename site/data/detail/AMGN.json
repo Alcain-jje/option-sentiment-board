@@ -1,55 +1,50 @@
 {
  "ticker": "AMGN",
  "name": "암젠",
- "price": NaN,
- "dataAsOf": "2027-01-01",
+ "price": 470.33,
+ "dataAsOf": "2027-01-02",
  "score": 51,
  "label": "중립",
  "ratioText": "상승·하락 베팅 비슷 — 관망 분위기",
  "buckets": [
   {
-   "strike": NaN,
-   "callOi": 0,
+   "strike": 389.7,
+   "callOi": 2803,
+   "putOi": 4304
+  },
+  {
+   "strike": 416.6,
+   "callOi": 2579,
+   "putOi": 5628
+  },
+  {
+   "strike": 443.5,
+   "callOi": 3292,
+   "putOi": 3503
+  },
+  {
+   "strike": 470.3,
+   "callOi": 5085,
+   "putOi": 4761
+  },
+  {
+   "strike": 497.2,
+   "callOi": 5396,
+   "putOi": 332
+  },
+  {
+   "strike": 524.1,
+   "callOi": 2340,
    "putOi": 0
   },
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 551.0,
+   "callOi": 965,
+   "putOi": 2
   }
  ],
  "maxPain": 435.0,
  "trend": [
-  {
-   "date": "2026-11-21",
-   "score": 84,
-   "price": NaN
-  },
   {
    "date": "2026-11-24",
    "score": 97,
@@ -194,6 +189,11 @@
    "date": "2027-01-01",
    "score": 51,
    "price": NaN
+  },
+  {
+   "date": "2027-01-02",
+   "score": 51,
+   "price": 470.33
   }
  ]
 }

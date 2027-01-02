@@ -1,55 +1,50 @@
 {
  "ticker": "DUK",
  "name": "듀크에너지",
- "price": NaN,
- "dataAsOf": "2027-01-01",
+ "price": 127.08,
+ "dataAsOf": "2027-01-02",
  "score": 23,
  "label": "약세",
  "ratioText": "하락 베팅이 상승의 0.8배 — 약세 우위",
  "buckets": [
   {
-   "strike": NaN,
-   "callOi": 0,
+   "strike": 105.3,
+   "callOi": 147,
+   "putOi": 1189
+  },
+  {
+   "strike": 112.6,
+   "callOi": 551,
+   "putOi": 3570
+  },
+  {
+   "strike": 119.8,
+   "callOi": 1116,
+   "putOi": 1035
+  },
+  {
+   "strike": 127.1,
+   "callOi": 8223,
+   "putOi": 2540
+  },
+  {
+   "strike": 134.3,
+   "callOi": 5234,
    "putOi": 0
   },
   {
-   "strike": NaN,
-   "callOi": 0,
+   "strike": 141.6,
+   "callOi": 6688,
    "putOi": 0
   },
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
+   "strike": 148.9,
+   "callOi": 1700,
+   "putOi": 1
   }
  ],
  "maxPain": 125.0,
  "trend": [
-  {
-   "date": "2026-11-20",
-   "score": 88,
-   "price": NaN
-  },
   {
    "date": "2026-11-21",
    "score": 68,
@@ -194,6 +189,11 @@
    "date": "2027-01-01",
    "score": 23,
    "price": NaN
+  },
+  {
+   "date": "2027-01-02",
+   "score": 23,
+   "price": 127.08
   }
  ]
 }

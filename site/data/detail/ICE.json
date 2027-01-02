@@ -1,55 +1,50 @@
 {
  "ticker": "ICE",
  "name": "인터콘티넨탈익스체인지",
- "price": NaN,
- "dataAsOf": "2027-01-01",
- "score": 84,
+ "price": 179.72,
+ "dataAsOf": "2027-01-02",
+ "score": 83,
  "label": "매우 강세",
  "ratioText": "상승 베팅이 하락의 3.4배 — 강세 우위",
  "buckets": [
   {
-   "strike": NaN,
-   "callOi": 0,
+   "strike": 148.9,
+   "callOi": 1003,
+   "putOi": 1039
+  },
+  {
+   "strike": 159.2,
+   "callOi": 2598,
+   "putOi": 2874
+  },
+  {
+   "strike": 169.5,
+   "callOi": 1282,
+   "putOi": 2259
+  },
+  {
+   "strike": 179.7,
+   "callOi": 2642,
+   "putOi": 535
+  },
+  {
+   "strike": 190.0,
+   "callOi": 4523,
+   "putOi": 72
+  },
+  {
+   "strike": 200.3,
+   "callOi": 245,
    "putOi": 0
   },
   {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": NaN,
-   "callOi": 0,
-   "putOi": 0
-  },
-  {
-   "strike": NaN,
-   "callOi": 0,
+   "strike": 210.5,
+   "callOi": 170,
    "putOi": 0
   }
  ],
  "maxPain": 160.0,
  "trend": [
-  {
-   "date": "2026-11-14",
-   "score": 78,
-   "price": NaN
-  },
   {
    "date": "2026-11-17",
    "score": 41,
@@ -194,6 +189,11 @@
    "date": "2027-01-01",
    "score": 84,
    "price": NaN
+  },
+  {
+   "date": "2027-01-02",
+   "score": 83,
+   "price": 179.72
   }
  ]
 }
